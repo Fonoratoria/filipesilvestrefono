@@ -1994,6 +1994,25 @@ body.aval-todas #avaliacoes-grid .avaliacao-card { display: block; }
   .sanfona > summary { display: none; }
   .sanfona > .sanfona-corpo { display: block !important; padding: 0; }
 }
+/* --- 01/12/2026: TOQUE DE DEDO E TELA PEQUENA (medidor de celular) ------
+   Botões com menos de 44px de altura (o dedo erra) e a seção Formação
+   vazando pro lado em 320px. Só área de toque e largura: o visual e o
+   texto ficam iguais. Bloco ADITIVO, fácil de reverter. ------------------- */
+@media (max-width: 768px) {
+  /* "ou falar direto no WhatsApp" tinha 26px: a área cresce por fora, o sublinhado não mexe */
+  .hero-whats-direto { position: relative; }
+  .hero-whats-direto::before { content: ''; position: absolute; inset: -10px -8px; }
+  .nav-menu-btn { min-width: 44px; min-height: 44px; justify-content: center; align-items: center; }
+  .servico-link { padding: 13px 2px; }
+  .hero-google { min-height: 44px; }
+  .footer-links a { padding: 12px 2px; }
+  #cookie-banner button { min-height: 44px; }
+  /* a coluna da Formação ficava 307px num espaço de 232px e a página rolava pro lado */
+  .formacao-grid { grid-template-columns: minmax(0, 1fr); }
+  /* o "falar direto no WhatsApp" ficava embaixo do aviso de cookies na 1ª tela:
+     a foto encolhe um pouco (30vh → 26vh) e o link sobe pra cima do aviso */
+  .hero-foto { max-height: 26vh; }
+}
 </style>
 <script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","x0so945ueq");</script>
 <!-- SEO do Balbuu (15/09/2026): o Google liga o app ao criador, Filipe Silvestre. -->
