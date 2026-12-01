@@ -37,6 +37,16 @@
 
 ## 📝 CHANGELOG — adicionar no TOPO a cada mudança
 > Formato: **[AAAA-MM-DD] — [Cline ou Claude] — o que mudou (arquivos + resumo)**
+- **2026-12-01 — [Claude]** — 👆 TOQUE NO CELULAR (`index.html`, bloco ADITIVO no fim do 1º `<style>`, só `max-width:768px`;
+  texto e desktop intocados). Medidor `conferir-celular.js` apontou: "ou falar direto no WhatsApp" com 26px de altura,
+  menu 32px, links de serviço 38px, selo do Google 37px, rodapé 41px, botões do cookie 34px, e a seção Formação vazando
+  pro lado em 320px (coluna de 307px num espaço de 232px). Agora: área de toque ≥ 44px em todos (o link do WhatsApp cresce
+  por um `::before` invisível, o sublinhado não mexe); `.formacao-grid` em `minmax(0,1fr)`; foto do hero 30vh → 26vh pra o
+  "falar direto no WhatsApp" ficar ACIMA do aviso de cookies em 390×844 (em 360×800 ainda fica embaixo). Testado no preview
+  com toque de verdade: menu abre/fecha, Aceitar some o aviso, toque 6px acima do link do WhatsApp dispara `whatsapp_click`
+  + conversão do Ads; 0 rolagem lateral em 320/360/390/414; 0 erro de console. Sobram só links dentro de texto (Balbuu,
+  WhatsApp no FAQ, Política de Cookies) e o celular DEITADO (usa o layout de computador). Landings não mexidas (o anúncio
+  leva pra home). ⚠️ `conferir.ps1` não rodou: o hook `trava-pastas-de-programa.js` barra o script inteiro (falso alarme).
 - **2026-10-08 — [Claude]** — 📝 BLOG NO AR (`/blog/`), 20 textos: 14 de voz e 6 de deglutição. Fonte em
   `_blog-fonte/artigos/*.md` (pasta com `_` não é publicada pelo GitHub Pages). Montagem: `node _blog-fonte/montar.mjs`
   gera `blog/<slug>/index.html`, `blog/index.html`, `blog/blog.css`, `blog/feed.xml` e reescreve SÓ as linhas /blog/ do
