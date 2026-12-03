@@ -1,7 +1,7 @@
 ---
 titulo: Fonoaudiólogo em casa em Anápolis: como é o atendimento domiciliar
-titulo_seo: Fonoaudiólogo em casa em Anápolis
-descricao: Fonoaudiólogo em casa anápolis para adultos e idosos: veja para quem é, como é a primeira visita e por que observar a rotina real. Fale comigo pelo WhatsApp.
+titulo_seo: Fonoaudiólogo em casa em Anápolis, em todos os bairros
+descricao: Fonoaudiólogo em casa em Anápolis para adultos e idosos, em todos os bairros: Jundiaí, Centro, Anápolis City e outros. Veja como é a primeira visita.
 palavra_chave: fonoaudiólogo em casa anápolis
 categoria: Disfagia
 resumo: Atendimento fonoaudiológico em casa, em Anápolis, para quem não consegue sair de casa. Veja para quem é, como é a primeira visita e o que muda na rotina.
@@ -23,6 +23,19 @@ O atendimento domiciliar é indicado para adultos e idosos que têm dificuldade 
 - Pessoas que saíram da UTI ou de uma internação longa e precisam retomar a alimentação e a voz.
 - Quem não consegue sair de casa para cuidar da própria voz.
 
+## Bairros atendidos em Anápolis
+
+Atendo em casa em todos os bairros de Anápolis, entre eles:
+
+- Jundiaí
+- Centro
+- Anápolis City
+- Jardim das Américas
+- Cidade Universitária
+- Parque Brasília
+- Condomínios fechados, como Terras Alpha e Anaville
+
+Seu bairro não está na lista? A visita vai até você do mesmo jeito. É só me chamar no WhatsApp e contar onde a pessoa mora.
 
 ## Como é a primeira visita
 
@@ -62,6 +75,9 @@ Se você quer saber se faz sentido, o primeiro passo é me chamar pelo WhatsApp 
 
 ### Quem pode pedir o atendimento em casa?
 Adultos e idosos que têm dificuldade para sair de casa, por causa da saúde, da idade ou do cansaço. O pedido pode partir da própria pessoa ou da família. Quem mora com a pessoa costuma perceber primeiro, e a conversa pode começar por telefone ou mensagem, antes de marcar a primeira visita.
+
+### Você atende no meu bairro?
+Sim. Atendo em casa em todos os bairros de Anápolis, como Jundiaí, Centro e Anápolis City, e também em condomínios fechados.
 
 ### A visita em casa substitui a consulta com o médico?
 Não. O fono avalia a fala, a voz e a deglutição. O médico cuida do diagnóstico e da parte clínica. Os dois trabalham juntos, e eu oriento a família sobre quando procurar o médico.
