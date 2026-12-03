@@ -37,6 +37,14 @@
 
 ## 📝 CHANGELOG — adicionar no TOPO a cada mudança
 > Formato: **[AAAA-MM-DD] — [Cline ou Claude] — o que mudou (arquivos + resumo)**
+- **2026-12-03 — [Claude]** — 🔎 SEO DO SITE (OK dele: "faz tudo, publica já"). `index.html`: título agora começa por
+  "Fonoaudiologia em Anápolis/GO" (busca "fonoaudiologia anapolis" estava em 11º) + "em casa"; meta sem "Tratamento";
+  schema com `alternateName` igual ao nome do Perfil do Google, `sameAs` + `hasMap` = `maps?cid=7249943707975336885`
+  (o site não tinha NENHUM link pro perfil), horário 8–18h igual ao perfil, sem o CEP falso 75000-000; botão
+  "Ver todas as avaliações" leva ao perfil. `voz.html`/`disfagia.html`: seção "Leia também" com 6 textos do blog cada
+  (classe `.leia-card` no `estilo.css`), "Avaliações no Google" no rodapé, `estilo.css?v=20261203`. "tratamento" zerado
+  no site (16 trocas, inclusive legenda de vídeo). Blog: título/descrição de 5 textos ajustados às buscas que estavam
+  entre 8º e 22º no Search Console (gengibre/rouquidão, pólipo na garganta, nódulo/calo, idoso com voz fraca, voz sumiu do nada).
 - **2026-12-03 — [Claude]** — 📝 BLOG +3 (total 30), tirados das buscas reais (sugestões do Google + Search Console):
   `engasgo-idoso-acamado`, `dificuldade-para-engolir-a-saliva` (Disfagia) e `voz-rouca-e-falhando` (Voz). Mapa de
   termos que originou: Drive `SETORES\04_MARKETING\2026-12-03_Mapa-de-termos-Anapolis.md`. Em `dificuldade-para-engolir`

@@ -64,7 +64,7 @@ Se você quer saber se faz sentido, o primeiro passo é me chamar pelo WhatsApp 
 Adultos e idosos que têm dificuldade para sair de casa, por causa da saúde, da idade ou do cansaço. O pedido pode partir da própria pessoa ou da família. Quem mora com a pessoa costuma perceber primeiro, e a conversa pode começar por telefone ou mensagem, antes de marcar a primeira visita.
 
 ### A visita em casa substitui a consulta com o médico?
-Não. O fono avalia a fala, a voz e a deglutição. O médico cuida do diagnóstico e do tratamento clínico. Os dois trabalham juntos, e eu oriento a família sobre quando procurar o médico.
+Não. O fono avalia a fala, a voz e a deglutição. O médico cuida do diagnóstico e da parte clínica. Os dois trabalham juntos, e eu oriento a família sobre quando procurar o médico.
 
 ### O atendimento online funciona para disfagia?
 Em geral não, porque a deglutição precisa ser observada na refeição. O online é mais indicado para a voz, quando a pessoa consegue falar pela tela.

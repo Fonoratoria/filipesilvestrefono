@@ -1,7 +1,7 @@
 ---
 titulo: A voz sumiu de repente: o que pode ser e o que fazer
-titulo_seo: Perda de voz repentina: o que pode ser
-descricao: Perda de voz repentina: veja as causas mais comuns, os sinais que pedem o SAMU 192 e o que fazer nas primeiras 48 horas. Orientação de fono em Anápolis.
+titulo_seo: Voz sumiu do nada? Perda de voz repentina: o que fazer
+descricao: A voz sumiu do nada? Veja as causas mais comuns da perda de voz repentina, os sinais que pedem o SAMU 192 e o que fazer nas primeiras 48 horas.
 palavra_chave: perda de voz repentina
 categoria: Voz
 resumo: Acordou sem voz ou ela sumiu no meio de uma conversa? Veja as causas mais comuns, os sinais de urgência e os cuidados das primeiras 48 horas.

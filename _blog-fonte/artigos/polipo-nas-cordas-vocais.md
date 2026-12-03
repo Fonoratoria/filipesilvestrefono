@@ -1,7 +1,7 @@
 ---
 titulo: Voz rouca e áspera depois de um esforço: pode ser pólipo nas cordas vocais?
-titulo_seo: Pólipo nas cordas vocais: sintomas e tratamento
-descricao: Pólipo nas cordas vocais costuma aparecer de um lado só. Veja as causas comuns, quando a cirurgia entra na conversa e como a fono ajuda a voz.
+titulo_seo: Pólipo na garganta (cordas vocais): sintomas e o que fazer
+descricao: Pólipo na garganta, nas cordas vocais, costuma aparecer de um lado só. Veja as causas comuns, quando a cirurgia entra na conversa e como a fono ajuda a voz.
 palavra_chave: pólipo nas cordas vocais
 categoria: Voz
 resumo: Voz rouca e áspera que apareceu depois de um esforço pode ser pólipo. Veja as causas comuns, quando o otorrino indica cirurgia e como a fono ajuda.
