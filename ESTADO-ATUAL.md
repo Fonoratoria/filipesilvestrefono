@@ -37,6 +37,10 @@
 
 ## 📝 CHANGELOG — adicionar no TOPO a cada mudança
 > Formato: **[AAAA-MM-DD] — [Cline ou Claude] — o que mudou (arquivos + resumo)**
+- **2026-12-03 — [Claude]** — 🏘️ BAIRROS ATENDIDOS (commit `b719971`): seção `#bairros-atendidos-em-anapolis` no texto
+  `fonoaudiologo-em-casa-anapolis` (Jundiaí, Centro, Anápolis City, Jardim das Américas, Cidade Universitária, Parque
+  Brasília, condomínios Terras Alpha e Anaville; ele atende TODOS os bairros) + pergunta "Você atende no meu bairro?" +
+  link na pergunta frequente "O atendimento é em casa ou na clínica?" da home (texto e FAQ do schema). ⛔ Página por bairro, não.
 - **2026-12-03 — [Claude]** — 🔎 SEO DO SITE (OK dele: "faz tudo, publica já"). `index.html`: título agora começa por
   "Fonoaudiologia em Anápolis/GO" (busca "fonoaudiologia anapolis" estava em 11º) + "em casa"; meta sem "Tratamento";
   schema com `alternateName` igual ao nome do Perfil do Google, `sameAs` + `hasMap` = `maps?cid=7249943707975336885`
