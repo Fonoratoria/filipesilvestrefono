@@ -31,7 +31,7 @@ A lista é aberta, e cada caso tem a sua história. Algumas causas frequentes:
 - Mudanças da idade, que deixam a deglutição mais lenta.
 - AVC, mesmo os que deixaram poucas sequelas.
 - Parkinson, demência e outras doenças neurológicas.
-- Tratamento de câncer de cabeça e pescoço, como cirurgia e radioterapia.
+- Cirurgia ou radioterapia no câncer de cabeça e pescoço.
 - Intubação prolongada em UTI.
 - Remédios que secam a boca ou deixam a pessoa sonolenta.
 - Problemas no esôfago, quando a sensação é de comida parada no peito.

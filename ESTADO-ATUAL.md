@@ -37,6 +37,10 @@
 
 ## 📝 CHANGELOG — adicionar no TOPO a cada mudança
 > Formato: **[AAAA-MM-DD] — [Cline ou Claude] — o que mudou (arquivos + resumo)**
+- **2026-12-03 — [Claude]** — 📝 BLOG +3 (total 30), tirados das buscas reais (sugestões do Google + Search Console):
+  `engasgo-idoso-acamado`, `dificuldade-para-engolir-a-saliva` (Disfagia) e `voz-rouca-e-falhando` (Voz). Mapa de
+  termos que originou: Drive `SETORES\04_MARKETING\2026-12-03_Mapa-de-termos-Anapolis.md`. Em `dificuldade-para-engolir`
+  "Tratamento de câncer" → "Cirurgia ou radioterapia no câncer" (regra dele: nada de "tratamento" em texto de fora).
 - **2026-12-03 — [Claude]** — 🩺 TRIAGEM QUALIFICA O CONTATO (`index.html`, motor `TRIADORES`): 4ª pergunta em cada
   triador (voz: "Como prefere ser atendido?" em casa em Anápolis/online · deglutição: "Para quem é?" mim/familiar) e
   `mensagem` virou função das respostas → o WhatsApp chega com o caso escrito ("É para um familiar. Sinais: tosse ou
