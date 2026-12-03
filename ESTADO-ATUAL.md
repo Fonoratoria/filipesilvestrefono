@@ -37,6 +37,12 @@
 
 ## 📝 CHANGELOG — adicionar no TOPO a cada mudança
 > Formato: **[AAAA-MM-DD] — [Cline ou Claude] — o que mudou (arquivos + resumo)**
+- **2026-12-03 — [Claude]** — 🩺 TRIAGEM QUALIFICA O CONTATO (`index.html`, motor `TRIADORES`): 4ª pergunta em cada
+  triador (voz: "Como prefere ser atendido?" em casa em Anápolis/online · deglutição: "Para quem é?" mim/familiar) e
+  `mensagem` virou função das respostas → o WhatsApp chega com o caso escrito ("É para um familiar. Sinais: tosse ou
+  engasgo nas refeições, perda de peso sem querer."). Barra de progresso e textos "3 perguntas" → 4. Cálculo do
+  resultado intocado (usa r[0..2]). Testado com clique nas 2 triagens, celular 375px sem rolagem lateral, 0 erro.
+  Motivo: o anúncio leva pra home; antes a mensagem era sempre igual e ele não sabia o caso antes de responder.
 - **2026-12-03 — [Claude]** — 📝 BLOG +7 TEXTOS (total 27): `dificuldade-para-engolir`, `tosse-ao-beber-agua`,
   `voltar-a-comer-depois-da-sonda` (Disfagia) e `como-melhorar-a-diccao`, `voz-mais-grossa`, `voz-tremula`,
   `voz-depois-da-cirurgia-de-tireoide` (Voz). Temas tirados dos termos de busca do Google Ads e de casos da rotina.
