@@ -2248,7 +2248,7 @@ body.aval-todas #avaliacoes-grid .avaliacao-card { display: block; }
 
   <div class="triagem-cabecalho">
     <h2>Sinais de alerta: faça uma triagem rápida</h2>
-    <p>Responda 3 perguntas (leva ~30 segundos). O resultado aparece na hora e não substitui uma avaliação — só ajuda a entender se vale buscar atenção.</p>
+    <p>Responda 4 perguntas (leva ~30 segundos). O resultado aparece na hora e não substitui uma avaliação — só ajuda a entender se vale buscar atenção.</p>
   </div>
 
   <div class="triadores">
@@ -2262,10 +2262,10 @@ body.aval-todas #avaliacoes-grid .avaliacao-card { display: block; }
         </div>
         <div>
           <h3>Sua voz</h3>
-          <span>Triagem rápida · 3 perguntas</span>
+          <span>Triagem rápida · 4 perguntas</span>
         </div>
       </div>
-      <div class="triador-progresso"><i></i><i></i><i></i></div>
+      <div class="triador-progresso"><i></i><i></i><i></i><i></i></div>
       <!-- aria-live faz o leitor de tela anunciar pergunta/resultado -->
       <div class="triador-corpo" aria-live="polite"></div>
     </article>
@@ -2279,10 +2279,10 @@ body.aval-todas #avaliacoes-grid .avaliacao-card { display: block; }
         </div>
         <div>
           <h3>Sua deglutição</h3>
-          <span>Triagem rápida · 3 perguntas</span>
+          <span>Triagem rápida · 4 perguntas</span>
         </div>
       </div>
-      <div class="triador-progresso"><i></i><i></i><i></i></div>
+      <div class="triador-progresso"><i></i><i></i><i></i><i></i></div>
       <div class="triador-corpo" aria-live="polite"></div>
     </article>
 
@@ -3103,10 +3103,19 @@ if (!window.__convWhatsAtiva) {
         { texto: 'Há quanto tempo isso acontece?',
           opcoes: [ {rotulo: 'Menos de 15 dias', valor: 'recente'}, {rotulo: 'Mais de 15 dias', valor: 'persistente'} ] },
         { texto: 'Você usa muito a voz no trabalho? (professor, cantor, palestrante…)',
-          opcoes: [ {rotulo: 'Sim', valor: 'sim'}, {rotulo: 'Não', valor: 'nao'} ] }
+          opcoes: [ {rotulo: 'Sim', valor: 'sim'}, {rotulo: 'Não', valor: 'nao'} ] },
+        { texto: 'Como prefere ser atendido?',
+          opcoes: [ {rotulo: 'Em casa, em Anápolis', valor: 'casa'}, {rotulo: 'Online', valor: 'online'} ] }
       ],
       educativo: 'A avaliação de voz é completa: inclui anamnese, avaliação perceptivo-auditiva, análise acústica da voz com o software Voxmetria e um relatório detalhado — bem mais do que uma consulta simples.',
-      mensagem: 'Olá, Filipe! Fiz a triagem de voz no seu site e gostaria de agendar uma avaliação vocal.',
+      // a mensagem leva as respostas: o Filipe sabe o caso antes de responder
+      mensagem: function (r) {
+        return 'Olá, Filipe! Fiz a triagem de voz no seu site. '
+          + (r[0] === 'sim' ? 'Minha voz cansa ou fica rouca ao longo do dia, ' + (r[1] === 'persistente' ? 'há mais de 15 dias. ' : 'há menos de 15 dias. ') : 'Minha voz não costuma cansar, mas quero cuidar dela. ')
+          + (r[2] === 'sim' ? 'Uso muito a voz no trabalho. ' : '')
+          + (r[3] === 'online' ? 'Prefiro atendimento online. ' : 'Prefiro atendimento em casa, em Anápolis. ')
+          + 'Quero agendar uma avaliação.';
+      },
       resultado: function (r) {
         var sinais = (r[0] === 'sim' ? 1 : 0) + (r[1] === 'persistente' ? 1 : 0);
         var profissional = (r[2] === 'sim');
@@ -3133,10 +3142,21 @@ if (!window.__convWhatsAtiva) {
         { texto: 'Sente dificuldade para engolir líquidos ou sólidos?',
           opcoes: [ {rotulo: 'Sim', valor: 'sim'}, {rotulo: 'Não', valor: 'nao'} ] },
         { texto: 'Perdeu peso sem querer nos últimos meses?',
-          opcoes: [ {rotulo: 'Sim', valor: 'sim'}, {rotulo: 'Não', valor: 'nao'} ] }
+          opcoes: [ {rotulo: 'Sim', valor: 'sim'}, {rotulo: 'Não', valor: 'nao'} ] },
+        { texto: 'Para quem é a avaliação?',
+          opcoes: [ {rotulo: 'Para mim', valor: 'eu'}, {rotulo: 'Para um familiar', valor: 'familiar'} ] }
       ],
       educativo: 'A avaliação da deglutição é completa: inclui anamnese detalhada, avaliação clínica da deglutição e um relatório com orientações — bem mais do que uma consulta simples.',
-      mensagem: 'Olá, Filipe! Fiz a triagem de disfagia no seu site e gostaria de agendar uma avaliação da deglutição.',
+      mensagem: function (r) {
+        var sinais = [];
+        if (r[0] === 'sim') sinais.push('tosse ou engasgo nas refeições');
+        if (r[1] === 'sim') sinais.push('dificuldade para engolir');
+        if (r[2] === 'sim') sinais.push('perda de peso sem querer');
+        return 'Olá, Filipe! Fiz a triagem de deglutição no seu site. '
+          + (r[3] === 'familiar' ? 'É para um familiar. ' : 'É para mim. ')
+          + (sinais.length ? 'Sinais: ' + sinais.join(', ') + '. ' : 'Ainda sem sinais claros, mas quero tirar dúvidas. ')
+          + 'Quero agendar uma avaliação.';
+      },
       resultado: function (r) {
         var sinais = (r[0] === 'sim' ? 1 : 0) + (r[1] === 'sim' ? 1 : 0) + (r[2] === 'sim' ? 1 : 0);
         if (sinais >= 1) {
@@ -3193,7 +3213,7 @@ if (!window.__convWhatsAtiva) {
       html += '<p class="resultado-titulo">' + r.titulo + '</p>';
       html += '<p class="resultado-texto">' + r.texto + '</p>';
       html += '<p class="resultado-edu">' + cfg.educativo + '</p>';
-      html += '<a class="btn-whats" href="' + linkWhats(cfg.mensagem) + '" target="_blank" rel="noopener">'
+      html += '<a class="btn-whats" href="' + linkWhats(cfg.mensagem(estado.respostas)) + '" target="_blank" rel="noopener">'
             + iconeWhats() + ' Falar com o Filipe no WhatsApp</a>';
       html += '<button class="triador-refazer" type="button" data-acao="refazer">↺ Refazer triagem</button>';
       html += '</div>';
