@@ -37,6 +37,11 @@
 
 ## 📝 CHANGELOG — adicionar no TOPO a cada mudança
 > Formato: **[AAAA-MM-DD] — [Cline ou Claude] — o que mudou (arquivos + resumo)**
+- **2026-12-03 — [Claude]** — 📝 BLOG +2 (total 32) + "Leia também" na HOME: `perda-parcial-da-voz` (busca "perda parcial
+  da voz" estava em 54º) e `fonoaudiologo-pelo-plano-de-saude-reembolso` (busca "fonoaudiólogo que atende pela unimed";
+  atendimento do site é particular com nota fiscal, ⛔ sem preço). Home: seção `#leia-tambem` antes do contato, 6 textos,
+  CSS no `<style>` do próprio index (`.servico-card.leia-card`, 2 classes pra vencer o padding do celular). Site também
+  cadastrado no Bing Webmaster (importado do Search Console, conta 332017) com sitemap enviado.
 - **2026-12-03 — [Claude]** — 🏘️ BAIRROS ATENDIDOS (commit `b719971`): seção `#bairros-atendidos-em-anapolis` no texto
   `fonoaudiologo-em-casa-anapolis` (Jundiaí, Centro, Anápolis City, Jardim das Américas, Cidade Universitária, Parque
   Brasília, condomínios Terras Alpha e Anaville; ele atende TODOS os bairros) + pergunta "Você atende no meu bairro?" +
