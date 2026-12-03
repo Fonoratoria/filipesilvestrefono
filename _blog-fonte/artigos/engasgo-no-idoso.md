@@ -17,7 +17,7 @@ A lista de causas é aberta. Entre as mais conhecidas estão:
 
 - AVC, que pode atingir as áreas que comandam o movimento de engolir.
 - Parkinson e demência, que deixam o engolir mais lento ou menos coordenado.
-- Tratamento de câncer de cabeça e pescoço, que pode mexer com a boca e a garganta.
+- Cirurgia ou radioterapia de câncer de cabeça e pescoço, que pode mexer com a boca e a garganta.
 - Internação com tubo na garganta ou passagem longa pela UTI.
 - O próprio envelhecimento, que muda a força e o ritmo da deglutição.
 

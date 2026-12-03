@@ -1,7 +1,7 @@
 ---
 titulo: Voz rouca e cansada: pode ser nódulo (calo) nas cordas vocais?
-titulo_seo: Nódulo nas cordas vocais: sintomas e o que fazer
-descricao: Nódulo nas cordas vocais, o chamado calo, pode aparecer com voz rouca e cansada. Veja os sintomas, como é o diagnóstico e o que vem primeiro.
+titulo_seo: Nódulo ou calo nas cordas vocais: sintomas e o que fazer
+descricao: Nódulo nas cordas vocais (pregas vocais), o chamado calo, pode aparecer com voz rouca e cansada. Veja os sintomas, como é o diagnóstico e o que vem primeiro.
 palavra_chave: nódulo nas cordas vocais
 categoria: Voz
 resumo: Voz que cansa e fica rouca pode ser nódulo, o calo das cordas vocais. Entenda como ele aparece, por que se forma e quando procurar um otorrino.

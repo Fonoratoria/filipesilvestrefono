@@ -1,7 +1,7 @@
 ---
 titulo: Gengibre, mel e água gelada: o que é mito e o que cuida da voz
-titulo_seo: Gengibre para a voz: mito ou verdade
-descricao: Gengibre para a voz: mito ou verdade? Mel e água gelada aliviam a garganta, mas o que cuida das pregas vocais é outra coisa. Veja o que fazer.
+titulo_seo: Gengibre é bom para rouquidão? Mito ou verdade
+descricao: Gengibre é bom para rouquidão e voz rouca? Gengibre, mel e água gelada aliviam a garganta, mas não chegam às pregas vocais. Veja o que ajuda.
 palavra_chave: gengibre para a voz
 categoria: Voz
 resumo: O que você engole desce pelo esôfago e não passa pelas pregas vocais. Veja o que alivia a garganta, o que cuida da voz de verdade e o que é mito.

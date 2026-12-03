@@ -58,7 +58,7 @@ Procure avaliação com o médico e com o fono se houver:
 
 Eu avalio a deglutição em casa, em Anápolis, e oriento a família. Para entender os sinais mais comuns, veja [engasgo no idoso](/blog/engasgo-no-idoso/).
 
-O fono observa como a pessoa engole comprimidos, pães, sopas e líquidos, enquanto o médico cuida do tratamento clínico. Nada disso precisa esperar o próximo engasgo.
+O fono observa como a pessoa engole comprimidos, pães, sopas e líquidos, enquanto o médico cuida da parte clínica. Nada disso precisa esperar o próximo engasgo.
 
 ## Perguntas frequentes
 

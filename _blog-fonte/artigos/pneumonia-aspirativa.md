@@ -7,7 +7,7 @@ categoria: Disfagia
 resumo: Quando comida, líquido ou saliva vai para o pulmão, pode surgir pneumonia. Veja o que é aspiração, por que ela pode passar sem sinal e como reduzir o risco.
 ---
 
-Algumas famílias já viveram esse ciclo: pneumonia, tratamento, melhora, e meses depois a febre volta. Quando a pneumonia se repete sem causa clara, uma das possibilidades é a aspiração, que acontece quando comida, líquido ou saliva vai para o pulmão no lugar de descer para o estômago.
+Algumas famílias já viveram esse ciclo: pneumonia, antibiótico, melhora, e meses depois a febre volta. Quando a pneumonia se repete sem causa clara, uma das possibilidades é a aspiração, que acontece quando comida, líquido ou saliva vai para o pulmão no lugar de descer para o estômago.
 
 Isso não quer dizer que todo caso seja esse. A aspiração pode acontecer sem que a pessoa perceba, e por isso vale conhecer os sinais e os cuidados do dia a dia. Muitos desses cuidados cabem na rotina de casa.
 

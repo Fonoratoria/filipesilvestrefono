@@ -1,7 +1,7 @@
 ---
 titulo: Voz mais fraca e trêmula com a idade: o que ajuda
-titulo_seo: Voz do idoso: por que muda e o que ajuda
-descricao: Voz do idoso mais fraca, trêmula ou soprosa? Entenda por que ela muda com a idade, quando não é normal e quais exercícios com fono podem ajudar.
+titulo_seo: Idoso com voz fraca ou rouca: o que pode ser
+descricao: Idoso com voz fraca, rouca, trêmula ou soprosa? Entenda por que ela muda com a idade, quando não é normal e quais exercícios com fono podem ajudar.
 palavra_chave: voz do idoso
 categoria: Voz
 resumo: Voz mais fraca e trêmula com os anos é comum, mas nem tudo é normal da idade. Veja por que ela muda, o que ajuda e quando procurar avaliação.

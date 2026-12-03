@@ -33,11 +33,11 @@ Na prática, o gatilho costuma ser fácil de notar depois de alguns dias de obse
 
 ## Como a causa é investigada
 
-Na avaliação, o otorrino examina a laringe com um exame chamado laringoscopia ou videolaringoscopia. Com ele, o médico vê as pregas vocais e a região em volta, e indica o tratamento de cada causa.
+Na avaliação, o otorrino examina a laringe com um exame chamado laringoscopia ou videolaringoscopia. Com ele, o médico vê as pregas vocais e a região em volta, e indica o cuidado certo para cada causa.
 
 Eu, como fonoaudiólogo, observo o jeito de usar a voz: a respiração, a força que você faz para falar, o tom e o tempo de fala. Com as duas visões, dá para separar o que é hábito do que precisa de cuidado médico.
 
-Antes do exame, o médico costuma perguntar há quanto tempo o pigarro existe, se há azia, se você fuma, quantas horas fala por dia e se teve gripe ou alergia recentemente. Essas respostas orientam o exame e evitam tratamentos feitos no escuro.
+Antes do exame, o médico costuma perguntar há quanto tempo o pigarro existe, se há azia, se você fuma, quantas horas fala por dia e se teve gripe ou alergia recentemente. Essas respostas orientam o exame e evitam remédio tomado no escuro.
 
 ## Quando procurar ajuda
 
@@ -69,7 +69,7 @@ Não. O refluxo é uma das causas possíveis, mas o pigarro também aparece com 
 Pigarrear muitas vezes agride as pregas vocais, porque cada pigarro as faz bater com força. Por isso vale trocar o pigarro por engolir a saliva devagar ou dar um gole de água.
 
 ### Quando devo ir ao médico por causa do pigarro?
-Quando o pigarro dura mais de 15 dias, ou vem com rouquidão, vale procurar um otorrinolaringologista. Se houver sangue, dor para engolir ou falta de ar, não espere a data da consulta. Quanto antes a causa for investigada, mais fácil fica separar o que é hábito do que precisa de tratamento.
+Quando o pigarro dura mais de 15 dias, ou vem com rouquidão, vale procurar um otorrinolaringologista. Se houver sangue, dor para engolir ou falta de ar, não espere a data da consulta. Quanto antes a causa for investigada, mais fácil fica separar o que é hábito do que precisa de cuidado médico.
 
 ### A fonoaudiologia ajuda no pigarro?
 Pode ajudar bastante no dia a dia. A fono observa o jeito de usar a voz, ensina trocas que diminuem a irritação e orienta a rotina. Cada caso é diferente, e o acompanhamento junto com o médico faz parte do plano.

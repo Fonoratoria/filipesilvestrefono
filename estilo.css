@@ -1434,3 +1434,12 @@ footer a:hover { color: white; }
 /* fotos e blocos de mídia: canto alinhado ao sistema */
 .sobre-foto, .formacao-foto, .agendar-foto, .avaliacao-imagem { border-radius: 12px; }
 .hero-foto { border-radius: 12px; }
+
+/* Leia também: cards do blog nas landings (03/12) */
+#leia-tambem { padding: var(--secao-v) var(--secao-h); }
+.leia-card { display: block; padding: 24px; text-decoration: none; color: inherit; }
+.leia-card .servico-titulo { margin: 0 0 8px; }
+.leia-card .servico-texto { margin: 0; }
+.leia-card:hover .servico-titulo, .leia-card:focus-visible .servico-titulo { text-decoration: underline; }
+.leia-mais { text-align: center; margin-top: 32px; }
+.leia-mais a { display: inline-block; padding: 12px 0; }
