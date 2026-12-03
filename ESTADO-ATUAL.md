@@ -37,6 +37,12 @@
 
 ## 📝 CHANGELOG — adicionar no TOPO a cada mudança
 > Formato: **[AAAA-MM-DD] — [Cline ou Claude] — o que mudou (arquivos + resumo)**
+- **2026-12-03 — [Claude]** — 📝 BLOG +7 TEXTOS (total 27): `dificuldade-para-engolir`, `tosse-ao-beber-agua`,
+  `voltar-a-comer-depois-da-sonda` (Disfagia) e `como-melhorar-a-diccao`, `voz-mais-grossa`, `voz-tremula`,
+  `voz-depois-da-cirurgia-de-tireoide` (Voz). Temas tirados dos termos de busca do Google Ads e de casos da rotina.
+  Escritos e revisados por mim (clínica + compliance), montagem sem palavra proibida, `data: 2026-12-03` no
+  cabeçalho (🪤 sem o campo o texto sai com a data padrão 08/10). Testado no preview: link entre textos, data,
+  WhatsApp com o 9, celular 375px sem rolagem lateral, Rejeitar cookie, 0 erro de console. OK do Filipe pra publicar.
 - **2026-12-01 — [Claude]** — 👆 TOQUE NO CELULAR (`index.html`, bloco ADITIVO no fim do 1º `<style>`, só `max-width:768px`;
   texto e desktop intocados). Medidor `conferir-celular.js` apontou: "ou falar direto no WhatsApp" com 26px de altura,
   menu 32px, links de serviço 38px, selo do Google 37px, rodapé 41px, botões do cookie 34px, e a seção Formação vazando
