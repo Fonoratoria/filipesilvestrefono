@@ -2042,6 +2042,42 @@ body.aval-todas #avaliacoes-grid .avaliacao-card { display: block; }
   .porta       { padding: 14px 44px 14px 18px; }
   .hero-portas { margin: 0 0 12px; gap: 8px; }
 }
+/* --- 09/12/2026 (2ª leva da revisão): MENOS ROLAGEM E CAMINHO MAIS CURTO ---
+   A home tinha 20,8 telas no celular e só 7 de 33 pessoas chegavam ao fim.
+   Tudo aqui é ADITIVO; nenhum texto foi apagado do HTML. */
+/* card de serviço: UMA ação, e o card inteiro é o alvo do toque (o ::after do link já é a seta) */
+.servico-card { position: relative; }
+.servico-card > .servico-link::before { content: ''; position: absolute; inset: 0; }
+/* triagem: abas só no celular */
+.triagem-abas { display: none; }
+@media (max-width: 768px) {
+  :root { --secao-v: 56px; }
+  /* o texto do card parava no meio da frase com "..."; agora mostra a pergunta inteira e o resto fica pro computador */
+  .so-pc { display: none; }
+  .servico-texto { display: block; overflow: visible; }
+  .triagem-abas { display: flex; gap: 8px; max-width: 560px; margin: 0 auto 16px; }
+  .triagem-aba {
+    flex: 1; min-height: 44px; border: 1px solid rgba(0,110,180,.30); border-radius: 9999px;
+    background: var(--branco); color: var(--azul); cursor: pointer;
+    font-family: 'Sora', sans-serif; font-size: 14px; font-weight: 700;
+  }
+  .triagem-aba.ativa { background: var(--azul); border-color: var(--azul); color: var(--branco); }
+  .triadores[data-aba="voz"] .triador[data-tipo="disfagia"],
+  .triadores[data-aba="disfagia"] .triador[data-tipo="voz"] { display: none; }
+  /* avaliações logo depois da 1ª tela: 2 à vista, o resto no botão */
+  #avaliacoes-grid .avaliacao-card:nth-child(n+3) { display: none; }
+  /* fotos que só repetiam: o retrato do "Sobre" (o rosto já está no topo) e a arte com a lista escrita dentro
+     (a mesma lista vem logo abaixo, em texto) */
+  #sobre .sobre-foto, #avaliacao-vocal .avaliacao-imagem { display: none; }
+  /* flutuante do WhatsApp com NOME: só o ícone redondo não diz o que é pra quem tem mais idade.
+     Verde mais escuro pra letra branca passar no contraste (5,8:1). */
+  .whats-fab { width: auto; height: 48px; padding: 0 16px 0 12px; gap: 8px; border-radius: 9999px; background: #0B7265; box-shadow: none; }
+  .whats-fab svg { width: 24px; height: 24px; }
+  .whats-fab::after {
+    display: inline; content: "WhatsApp"; position: static; opacity: 1; transform: none;
+    background: none; padding: 0; color: #fff; font-size: 14px; font-weight: 700;
+  }
+}
 </style>
 <script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","x0so945ueq");</script>
 <!-- SEO do Balbuu (15/09/2026): o Google liga o app ao criador, Filipe Silvestre. -->
@@ -2210,6 +2246,27 @@ body.aval-todas #avaliacoes-grid .avaliacao-card { display: block; }
 
 
 <!-- =============================================
+     AVALIAÇÕES (Google Reviews) — subiu pra cá em 09/12/2026: ficava na 14ª tela do celular e quase ninguém chegava
+============================================= -->
+<section id="avaliacoes">
+  <div class="container">
+    <div class="avaliacoes-header">
+      <span class="secao-label">Avaliações</span>
+      <h2 class="titulo-secao">Quem já foi atendido</h2>
+      <p class="subtitulo-secao" id="avaliacoes-subtitulo">Relatos de pacientes — coletados no Google.</p>
+      <div class="divisor"></div>
+    </div>
+    <div class="avaliacoes-grid" id="avaliacoes-grid">
+      <!-- Cards inseridos pelo JS via reviews.json -->
+    </div>
+    <div style="text-align:center;margin-top:32px">
+      <a id="ver-google-btn" href="https://www.google.com/maps?cid=7249943707975336885" target="_blank" rel="noopener" class="btn-ver-google" style="display:none">Ver todas as avaliações no Google ★</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- =============================================
      SEÇÃO 2 — VOCÊ SE RECONHECE?
 ============================================= -->
 <section id="servicos">
@@ -2227,38 +2284,32 @@ body.aval-todas #avaliacoes-grid .avaliacao-card { display: block; }
         <h3 class="servico-titulo">Voz</h3>
         <p class="servico-texto">
           Sua voz fica rouca, vem aquele pigarro constante, cansa rápido ou falha na
-          hora mais importante? Ou quer aprimorar a voz para palco, sala de aula ou
-          liderança? Voz firme, saudável e com a projeção que sua profissão exige.
+          hora mais importante?<span class="so-pc"> Ou quer aprimorar a voz para palco, sala de aula ou
+          liderança? Voz firme, saudável e com a projeção que sua profissão exige.</span>
         </p>
-        <div style="display:flex; flex-direction:column; gap:10px; align-items:flex-start;">
-          <a href="voz.html" class="servico-link">Saiba mais sobre voz</a>
-          <a href="https://wa.me/5562998814511?text=Ol%C3%A1%20Filipe!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20voz." class="servico-link">Avaliar minha voz</a>
-        </div>
+        <a href="voz.html" class="servico-link">Saiba mais sobre voz</a>
       </div>
 
       <div class="servico-card">
         <div class="servico-numero">2</div>
         <h3 class="servico-titulo">Disfagia</h3>
         <p class="servico-texto">
-          Dificuldade para engolir? Tosse durante as refeições? Medo de se engasgar?
+          Dificuldade para engolir? Tosse durante as refeições? Medo de se engasgar?<span class="so-pc">
           Reabilitação para adultos e idosos — depois de AVC ou doença neurológica,
           de cirurgia ou radioterapia de cabeça e pescoço, de uma internação, ou pelo próprio
           avanço da idade.
-          Comer com segurança, dignidade e autonomia.
+          Comer com segurança, dignidade e autonomia.</span>
         </p>
-        <div style="display:flex; flex-direction:column; gap:10px; align-items:flex-start;">
-          <a href="disfagia.html" class="servico-link">Saiba mais sobre disfagia</a>
-          <a href="https://wa.me/5562998814511?text=Ol%C3%A1%20Filipe!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20disfagia%20(dificuldade%20para%20engolir)." class="servico-link">Avaliar minha deglutição</a>
-        </div>
+        <a href="disfagia.html" class="servico-link">Saiba mais sobre disfagia</a>
       </div>
 
       <div class="servico-card">
         <div class="servico-numero">3</div>
         <h3 class="servico-titulo">Comunicação</h3>
         <p class="servico-texto">
-          Dificuldade em se fazer entender? Fala confusa após AVC ou lesão?
+          Dificuldade em se fazer entender? Fala confusa após AVC ou lesão?<span class="so-pc">
           Reabilitação da fala e linguagem para pacientes neurológicos.
-          Reconectar-se com quem você ama.
+          Reconectar-se com quem você ama.</span>
         </p>
         <a href="https://wa.me/5562998814511?text=Ol%C3%A1%20Filipe!%20Vim%20pelo%20site%20e%20quero%20agendar%20uma%20avalia%C3%A7%C3%A3o%20de%20comunica%C3%A7%C3%A3o%20(fala%20e%20linguagem)." class="servico-link">Recuperar minha fala</a>
       </div>
@@ -2281,7 +2332,13 @@ body.aval-todas #avaliacoes-grid .avaliacao-card { display: block; }
     <p>Responda 4 perguntas (leva ~30 segundos). O resultado aparece na hora e não substitui uma avaliação — só ajuda a entender se vale buscar atenção.</p>
   </div>
 
-  <div class="triadores">
+  <!-- 09/12/2026: no celular as duas triagens ficavam empilhadas; viram abas (no computador seguem lado a lado) -->
+  <div class="triagem-abas" role="group" aria-label="Escolha a triagem">
+    <button type="button" class="triagem-aba ativa" data-aba="voz" aria-pressed="true">Minha voz</button>
+    <button type="button" class="triagem-aba" data-aba="disfagia" aria-pressed="false">Engolir</button>
+  </div>
+
+  <div class="triadores" data-aba="voz">
 
     <!-- ===================== TRIADOR DE VOZ ===================== -->
     <article class="triador" data-tipo="voz">
@@ -2628,25 +2685,6 @@ body.aval-todas #avaliacoes-grid .avaliacao-card { display: block; }
 </section>
 
 
-<!-- =============================================
-     SEÇÃO 8 — AVALIAÇÕES (Google Reviews)
-============================================= -->
-<section id="avaliacoes">
-  <div class="container">
-    <div class="avaliacoes-header">
-      <span class="secao-label">Avaliações</span>
-      <h2 class="titulo-secao">Quem já foi atendido</h2>
-      <p class="subtitulo-secao" id="avaliacoes-subtitulo">Relatos de pacientes — coletados no Google.</p>
-      <div class="divisor"></div>
-    </div>
-    <div class="avaliacoes-grid" id="avaliacoes-grid">
-      <!-- Cards inseridos pelo JS via reviews.json -->
-    </div>
-    <div style="text-align:center;margin-top:32px">
-      <a id="ver-google-btn" href="https://www.google.com/maps?cid=7249943707975336885" target="_blank" rel="noopener" class="btn-ver-google" style="display:none">Ver todas as avaliações no Google ★</a>
-    </div>
-  </div>
-</section>
 
 
 <!-- =============================================
@@ -2902,6 +2940,15 @@ body.aval-todas #avaliacoes-grid .avaliacao-card { display: block; }
           <span class="contato-valor">(62) 99881-4511</span>
         </span>
       </a>
+      <a class="contato-item" href="tel:+5562998814511" aria-label="Ligar para (62) 99881-4511">
+        <span class="contato-ico">
+          <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.36 11.36 0 003.57.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.25 1.02l-2.2 2.2z"/></svg>
+        </span>
+        <span class="contato-dados">
+          <span class="contato-rotulo">Prefere ligar?</span>
+          <span class="contato-valor">(62) 99881-4511</span>
+        </span>
+      </a>
 
       <a class="contato-item" href="https://instagram.com/filipesilvestrefono" target="_blank" rel="noopener" aria-label="Instagram: @filipesilvestrefono">
         <span class="contato-ico">
@@ -2927,7 +2974,7 @@ body.aval-todas #avaliacoes-grid .avaliacao-card { display: block; }
     <div class="horario-box">
       <div class="horario-titulo">Horário de funcionamento</div>
       <div class="horario-texto">
-        Segunda a sexta: 8:00 às 17:00<br>
+        Segunda a sexta: 8:00 às 18:00<br>
         Atendimento domiciliar e online em Anápolis/GO
       </div>
     </div>
@@ -3565,7 +3612,7 @@ header.encolhido .nav-logo{ height: 42px; }
   if (!grid) return;
   function montarBotao(){
     var total = grid.querySelectorAll('.avaliacao-card').length;
-    var visiveis = window.innerWidth > 768 ? 6 : 3;
+    var visiveis = window.innerWidth > 768 ? 6 : 2;
     if (total <= visiveis || grid.parentNode.querySelector('.btn-ver-mais-aval')) return;
     var b = document.createElement('button');
     b.className = 'btn-ver-mais-aval';
@@ -3595,6 +3642,20 @@ header.encolhido .nav-logo{ height: 42px; }
       b.textContent = cfg[2].replace('{n}', total - 1);
       b.addEventListener('click', function(){ grid.classList.add('mostrar-todos'); b.remove(); });
       grid.parentNode.insertBefore(b, grid.nextSibling);
+    });
+  });
+})();
+</script>
+<script>
+/* 09/12/2026 — abas da triagem (só aparecem no celular; no computador as duas ficam lado a lado). */
+(function(){
+  var caixa = document.querySelector('.triadores');
+  var abas = [].slice.call(document.querySelectorAll('.triagem-aba'));
+  if (!caixa || !abas.length) return;
+  abas.forEach(function(b){
+    b.addEventListener('click', function(){
+      caixa.setAttribute('data-aba', b.getAttribute('data-aba'));
+      abas.forEach(function(o){ o.classList.toggle('ativa', o === b); o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
     });
   });
 })();

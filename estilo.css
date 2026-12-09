@@ -1468,3 +1468,24 @@ footer a:hover { color: white; }
   #cookie-banner button { min-height: 44px; font-size: 12px; padding: 0 12px; white-space: nowrap; }
   #avaliacoes .avaliacoes-header { margin-bottom: 24px; }
 }
+
+/* --- 09/12/2026 (2ª leva): VÍDEOS COM "VER MAIS" E WHATSAPP COM NOME -----
+   Copiado da home: no celular os 4 vídeos em pé da voz.html ocupavam 3,5 telas;
+   agora aparece o 1º e o resto abre no botão (o JS fica no fim da voz.html). */
+.btn-ver-mais-aval {
+  display: block; margin: 20px auto 0; padding: 12px 22px;
+  font-family: 'Sora', sans-serif; font-weight: 700; font-size: 14px;
+  color: var(--azul); background: #fff; border: 1px solid rgba(0,110,180,0.30);
+  border-radius: 9999px; cursor: pointer; transition: all 200ms ease;
+}
+@media (max-width: 768px) {
+  .casos-grid .caso-card:nth-child(n+2) { display: none; }
+  .casos-grid.mostrar-todos .caso-card { display: block; }
+  /* flutuante do WhatsApp com NOME (igual à home): verde mais escuro pra letra branca passar no contraste */
+  .whats-fab { width: auto; height: 48px; padding: 0 16px 0 12px; gap: 8px; border-radius: 9999px; background: #0B7265; box-shadow: none; }
+  .whats-fab svg { width: 24px; height: 24px; }
+  .whats-fab::after {
+    display: inline; content: "WhatsApp"; position: static; opacity: 1; transform: none;
+    background: none; padding: 0; color: #fff; font-size: 14px; font-weight: 700;
+  }
+}
