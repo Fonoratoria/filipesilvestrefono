@@ -37,6 +37,25 @@
 
 ## 📝 CHANGELOG — adicionar no TOPO a cada mudança
 > Formato: **[AAAA-MM-DD] — [Cline ou Claude] — o que mudou (arquivos + resumo)**
+- **2026-12-09 — [Claude]** — 🎨 3ª LEVA DA REVISÃO DE UI/UX (ordem dele: "vc faz tudo" + "pensa bem no celular"; ✅ NO AR, OK dele: "faça tudo e publica" + "Pode").
+  Bloco "3ª leva" no fim do 1º `<style>` do `index.html` e no fim do `estilo.css`; nenhum texto apagado do HTML.
+  **Home 18,6 → 13,3 telas no celular (era 20,8 de manhã).** (a) VISUAL: somem as etiquetas em maiúscula de cada seção
+  (`section:not(#hero) .secao-label`, com !important por causa do style do Contato) e os números gigantes dos cards
+  (`.servico-numero`, `.diferencial-numero`) — home e landings. (b) FOTO DO TOPO sem a logo estampada: `foto-hero-rosto.jpg`
+  (recorte 720×935 da `foto-hero-preta.jpg`) em `index.html` e `voz.html`; `disfagia.html` usa `foto-hero-disfagia.jpg`
+  (foto real "04 - conversando com o paciente" do Drive 05_BRAND, paciente de costas). og:image e schema seguem `foto-hero.jpg`.
+  ❌ Tentei zoom por CSS (`transform:scale`) e tirei: o medidor acusa a imagem vazando; recorte de arquivo é o caminho.
+  (c) 1ª TELA EM CELULAR DE VERDADE (360×660 visíveis): somem as linhas de apoio das portas (`.porta-sub`) e as duas portas
+  + "Falar direto no WhatsApp" cabem sem rolar. `<body class="hero-na-tela">` nas 3 páginas: o flutuante nasce escondido
+  no topo (antes piscava por cima do botão); sem IntersectionObserver o script tira a classe. (d) NO CELULAR saem da home:
+  `#instagram`, `#parcerias` (Balbuu segue linkado no Sobre), `#avaliacao-vocal` e `#diferenciais` (os dois estão nas
+  landings), a foto da Formação; "Leia também" vira lista só de títulos (os 6 links ficam); vídeo 220px; `--secao-v` 48px.
+  No COMPUTADOR esses blocos continuam. (e) BLOG regerado (`node _blog-fonte/montar.mjs`): só o carimbo do `estilo.css`
+  mudou nas 33 páginas — o blog já puxava o flutuante do `estilo.css`, então ganha a pílula "WhatsApp" junto.
+  `estilo.css?v=20261209c`. Testado no painel em 360×660 e 390×844 com toque; 0 erro de console; 0 rolagem lateral;
+  `conferir.ps1`: os mesmos 119 alertas antigos. **Google Ads NÃO mexido de propósito:** os 61 cliques de 30 dias vieram
+  todos de 4 palavras genéricas (nenhuma só de voz ou de engolir) ⇒ o destino certo é a home com as duas portas.
+
 - **2026-12-09 — [Claude]** — 🧹 2ª LEVA DA REVISÃO DE UI/UX (ordem dele: "arruma de 1 ao 10"; publicada, OK dele: "publica tudo").
   Tudo ADITIVO (bloco "2ª leva" no fim do 1º `<style>` do `index.html` e no fim do `estilo.css`); nenhum texto apagado.
   **Home 20,8 → 18,6 telas no celular.** (a) `#avaliacoes` SUBIU pra logo depois da faixa "+3.000" (ficava na 14ª tela);

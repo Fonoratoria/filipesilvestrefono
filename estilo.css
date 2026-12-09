@@ -1489,3 +1489,12 @@ footer a:hover { color: white; }
     background: none; padding: 0; color: #fff; font-size: 14px; font-weight: 700;
   }
 }
+
+/* --- 09/12/2026 (3ª leva): VISUAL MAIS LIMPO (igual à home) -------------
+   Sai a etiqueta em MAIÚSCULA com bolinha de cada seção e o número gigante apagado dos cards.
+   A legenda do topo (#hero) fica. Só CSS, nada apagado do HTML. */
+section:not(#hero) .secao-label { display: none !important; }
+.servico-numero, .diferencial-numero { display: none; }
+@media (max-width: 768px) {
+  .casos-grid { max-width: 260px; }
+}
