@@ -37,6 +37,24 @@
 
 ## 📝 CHANGELOG — adicionar no TOPO a cada mudança
 > Formato: **[AAAA-MM-DD] — [Cline ou Claude] — o que mudou (arquivos + resumo)**
+- **2026-12-09 — [Claude]** — 🧹 2ª LEVA DA REVISÃO DE UI/UX (ordem dele: "arruma de 1 ao 10"; publicada, OK dele: "publica tudo").
+  Tudo ADITIVO (bloco "2ª leva" no fim do 1º `<style>` do `index.html` e no fim do `estilo.css`); nenhum texto apagado.
+  **Home 20,8 → 18,6 telas no celular.** (a) `#avaliacoes` SUBIU pra logo depois da faixa "+3.000" (ficava na 14ª tela);
+  no celular mostra 2 e o resto no botão (`visiveis` 3 → 2 no JS). (b) Cards de serviço: UMA ação por card e o card
+  inteiro clicável (`.servico-link::before` esticado; o `::after` já é a seta); saíram os links "Avaliar minha voz /
+  deglutição" (WhatsApp) dos cards 1 e 2 — o card leva à landing, que tem o botão. O "..." no meio da frase acabou: o
+  resto do texto fica em `<span class="so-pc">` (some só no celular). (c) Triagem em ABAS no celular (`.triagem-abas`,
+  `.triadores[data-aba]`, script de 10 linhas no fim); no computador segue lado a lado. Motor `TRIADORES` intocado.
+  (d) No celular somem 2 imagens que só repetiam: `#sobre .sobre-foto` e `#avaliacao-vocal .avaliacao-imagem`.
+  (e) `--secao-v` do celular 72 → 56px. (f) Flutuante do WhatsApp virou pílula COM NOME no celular (o `::after`
+  "Fale no WhatsApp" que já existia vira o rótulo "WhatsApp"; verde `#0B7265` pra letra branca passar no contraste) —
+  home e landings; ⏳ o blog (`_blog-fonte/site.mjs` + `blog.css`) ainda tem o redondo. (g) "Prefere ligar?" com
+  `tel:+5562998814511` no Contato das 3 páginas. (h) `voz.html`: 1 vídeo + "Ver mais 3 casos" no celular (JS e CSS
+  copiados da home). (i) Horário visível 17h → 18h nas 3 páginas, igual ao schema e ao Perfil do Google
+  (✅ confirmado por ele em 09/12: "o certo é as 18"). `estilo.css?v=20261209b`.
+  Testado no painel com toque (aba, triagem até o WhatsApp, card inteiro → voz.html, "ver mais" vídeos, 0 erro de
+  console, 0 rolagem lateral). `conferir.ps1`: os mesmos 119 alertas antigos, nenhum novo.
+  ⛔ NÃO mexi: seções Instagram, Parcerias (Balbuu), Anápolis e "Leia também" (links de SEO de 03/12 e 15/09).
 - **2026-12-09 — [Claude]** — 🩹 PACOTE RÁPIDO DA REVISÃO DE UI/UX, publicado (OK dele: "Sim, publica").
   Veio da revisão com números (Ads 30 dias: 56 de 61 cliques são de celular; Search Console 3 meses: 60 cliques).
   **(1) `disfagia.html`: a caixa de segurança estava INVISÍVEL** desde 12/08 (`class="caixa-seguranca reveal-init"` fixo
