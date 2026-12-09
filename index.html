@@ -2078,6 +2078,30 @@ body.aval-todas #avaliacoes-grid .avaliacao-card { display: block; }
     background: none; padding: 0; color: #fff; font-size: 14px; font-weight: 700;
   }
 }
+/* --- 09/12/2026 (3ª leva da revisão): VISUAL MAIS LIMPO E HOME ~12 TELAS ---
+   Ordem dele: "vc faz tudo". Nada foi apagado do HTML: é tudo CSS, fácil de reverter. */
+/* etiqueta em MAIÚSCULA com bolinha em toda seção e número gigante apagado nos cards: cara de modelo pronto.
+   A do topo (#hero) fica: é a legenda "Fonoaudiologia em Anápolis/GO". O !important vence o style="" do Contato. */
+section:not(#hero) .secao-label { display: none !important; }
+.servico-numero, .diferencial-numero { display: none; }
+@media (max-width: 768px) {
+  :root { --secao-v: 48px; }
+  /* blocos que saem da home NO CELULAR (no computador continuam): Instagram (o link segue no Contato e no rodapé),
+     Parcerias/Balbuu (o Balbuu segue citado e linkado no "Sobre") e Avaliação acústica (está inteira na voz.html) */
+  #instagram, #parcerias, #avaliacao-vocal, #diferenciais { display: none; } /* "Por que me escolher" está nas páginas de voz e disfagia */
+  #sobre .formacao-foto { display: none; }
+  /* "Leia também" vira lista enxuta: os 6 links ficam (são eles que empurram os textos no Google), sai o resumo */
+  #leia-tambem .leia-card .servico-texto { display: none; }
+  #leia-tambem .servico-card.leia-card { padding: 14px 16px; }
+  #leia-tambem .leia-card .servico-titulo { margin: 0; font-size: 16px; }
+  /* 1ª TELA DE CELULAR DE VERDADE (360×660 visíveis, com a barra do navegador): as duas portas E o botão de
+     WhatsApp têm que caber sem rolar. Sai a linha de apoio das portas (repetia o título) e a foto nova, que tem
+     muita borda preta, foi recortada no rosto (foto-hero-rosto.jpg). */
+  .porta .porta-sub { display: none; }
+  .hero-sub { margin-bottom: 8px; }
+  /* vídeo em pé ocupava a tela toda: um pouco menor */
+  .casos-grid { max-width: 220px; }
+}
 </style>
 <script type="text/javascript">(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","x0so945ueq");</script>
 <!-- SEO do Balbuu (15/09/2026): o Google liga o app ao criador, Filipe Silvestre. -->
@@ -2122,7 +2146,7 @@ body.aval-todas #avaliacoes-grid .avaliacao-card { display: block; }
 }
 </script>
 </head>
-<body>
+<body class="hero-na-tela"><!-- 09/12: nasce com a classe pra o flutuante do WhatsApp não piscar por cima do topo no celular; o script do fim liga e desliga -->
 
 <!-- =============================================
      HEADER / NAV
@@ -2168,7 +2192,7 @@ body.aval-todas #avaliacoes-grid .avaliacao-card { display: block; }
 ============================================= -->
 <section id="hero">
   <div class="hero-foto">
-    <img src="foto-hero.jpg" alt="Filipe Silvestre, fonoaudiólogo em Anápolis GO" fetchpriority="high" decoding="async">
+    <img src="foto-hero-rosto.jpg" alt="Filipe Silvestre, fonoaudiólogo em Anápolis GO" fetchpriority="high" decoding="async">
   </div>
 
   <div class="hero-conteudo">
@@ -3598,7 +3622,7 @@ header.encolhido .nav-logo{ height: 42px; }
    (na primeira tela já existem as portas e o link direto). Aditivo. */
 (function(){
   var h = document.getElementById('hero');
-  if (!h || !('IntersectionObserver' in window)) return;
+  if (!h || !('IntersectionObserver' in window)) { document.body.classList.remove('hero-na-tela'); return; }
   var b = document.body;
   new IntersectionObserver(function(e){
     b.classList.toggle('hero-na-tela', e[0].isIntersecting && e[0].intersectionRatio > 0.25);
