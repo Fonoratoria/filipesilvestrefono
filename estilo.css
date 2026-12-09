@@ -1443,3 +1443,28 @@ footer a:hover { color: white; }
 .leia-card:hover .servico-titulo, .leia-card:focus-visible .servico-titulo { text-decoration: underline; }
 .leia-mais { text-align: center; margin-top: 32px; }
 .leia-mais a { display: inline-block; padding: 12px 0; }
+
+/* --- 09/12/2026: TOQUE DE DEDO NAS LANDINGS + DEPOIMENTOS ---------------
+   O medidor de celular apontou menu com 32px, botões do cookie com 36px e
+   links do rodapé com 18–25px (na home isso foi arrumado em 01/12; aqui
+   faltava). E quem chegava do anúncio não via nenhuma avaliação: a seção
+   #avaliacoes (cards fixos no HTML) usa as classes que já existiam acima.
+   Bloco ADITIVO, fácil de reverter. ------------------------------------ */
+.btn-ver-google {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; padding: 0 24px; border-radius: 9999px;
+  border: 1px solid var(--azul); background: var(--branco); color: var(--azul);
+  font-family: 'Sora', sans-serif; font-size: 14px; font-weight: 700; text-decoration: none;
+}
+.avaliacoes-mais { text-align: center; margin-top: 24px; }
+@media (max-width: 768px) {
+  .nav-menu-btn { min-width: 44px; min-height: 44px; justify-content: center; align-items: center; }
+  .footer-links a { padding: 12px 2px; }
+  .hero-google { min-height: 44px; }
+  /* aviso de cookies em UMA linha, copiado da home: aqui ele quebrava em duas e cobria ~100px da 1ª tela */
+  #cookie-banner.mostrar { flex-wrap: nowrap; }
+  #cookie-banner p { flex: 1 1 auto; }
+  #cookie-banner .ck-botoes { flex: 0 0 auto; gap: 6px; flex-wrap: nowrap; }
+  #cookie-banner button { min-height: 44px; font-size: 12px; padding: 0 12px; white-space: nowrap; }
+  #avaliacoes .avaliacoes-header { margin-bottom: 24px; }
+}

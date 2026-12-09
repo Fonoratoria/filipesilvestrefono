@@ -37,6 +37,20 @@
 
 ## 📝 CHANGELOG — adicionar no TOPO a cada mudança
 > Formato: **[AAAA-MM-DD] — [Cline ou Claude] — o que mudou (arquivos + resumo)**
+- **2026-12-09 — [Claude]** — 🩹 PACOTE RÁPIDO DA REVISÃO DE UI/UX, publicado (OK dele: "Sim, publica").
+  Veio da revisão com números (Ads 30 dias: 56 de 61 cliques são de celular; Search Console 3 meses: 60 cliques).
+  **(1) `disfagia.html`: a caixa de segurança estava INVISÍVEL** desde 12/08 (`class="caixa-seguranca reveal-init"` fixo
+  na tag; o JS só revela quem está na lista `SEL` dele) → tirei o `reveal-init` da tag. Virou regra 83 do `conferir.ps1`
+  e lição 83 do `_MOLDE\CONFERIR.md`. **(2) `estilo.css` (bloco ADITIVO no fim):** toque ≥ 44px nas landings (menu,
+  botões do cookie, rodapé, selo do Google) e aviso de cookies em UMA linha, copiado da home (quebrava em duas e cobria
+  ~100px). **(3) Depoimentos nas landings:** seção `#avaliacoes` com 2 cards FIXOS em `voz.html` (depois dos serviços) e
+  `disfagia.html` (depois da caixa de segurança), texto copiado do `reviews.json`; o selo "5,0" do topo agora desce pra
+  ela (`#avaliacoes`) em vez de mandar pra home. 🪤 Mudou o `reviews.json`? Trocar à mão nas duas. **(4) `index.html`:**
+  o link "ou falar direto no WhatsApp" virou BOTÃO (pílula com contorno + ícone, 48px), bloco aditivo no fim do 1º
+  `<style>`; as portas perderam 4px de padding pra ele caber acima do aviso de cookies em 390×844 (em 360×800 ainda fica
+  atrás do aviso até a pessoa escolher, como o link antigo). Testado no painel: toque no botão dispara `whatsapp_click`
+  + conversão do Ads com o número certo; Rejeitar some o aviso; selo desce pros depoimentos; caixa com `opacity:1`;
+  0 erro de console; 0 rolagem lateral em 320/360/390/414. `conferir.ps1`: só alertas antigos.
 - **2026-12-03 — [Claude]** — 📝 BLOG +2 (total 32) + "Leia também" na HOME: `perda-parcial-da-voz` (busca "perda parcial
   da voz" estava em 54º) e `fonoaudiologo-pelo-plano-de-saude-reembolso` (busca "fonoaudiólogo que atende pela unimed";
   atendimento do site é particular com nota fiscal, ⛔ sem preço). Home: seção `#leia-tambem` antes do contato, 6 textos,
