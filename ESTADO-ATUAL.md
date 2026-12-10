@@ -37,6 +37,12 @@
 
 ## 📝 CHANGELOG — adicionar no TOPO a cada mudança
 > Formato: **[AAAA-MM-DD] — [Cline ou Claude] — o que mudou (arquivos + resumo)**
+- **2026-12-10 — [Claude]** — 🐦 BALBUU SÓ NO FINAL (palavra dele: "no meu site podemos divulgar o Balbuu no final, tipo
+  criador do Balbuu, sem ser no principal"). Saiu do "Quem sou eu?" a frase "Sou também o criador do Balbuu…" (e o CSS
+  `.link-balbuu`, que ficou sem uso); entrou o link "Criador do Balbuu" no rodapé (`.footer-links`, mesmo estilo dos
+  outros, `utm_medium=rodape`). Cartão "Parcerias" mantido (fim da página, só no computador). Landings e blog não citam
+  o Balbuu. Testado no painel em 390×844 e 1280×800: toque no link abre balbuu.com.br, 49px de altura, 0 rolagem
+  lateral, 0 erro de console. `conferir.ps1`: 51 [FALTA] / 51 [!], os mesmos de antes.
 - **2026-12-10 — [Claude]** — ↩️ YouTube SAIU dos dados escondidos (`sameAs` do negócio e da pessoa). Palavra dele: "em
   perfil profissional meu não tem YouTube; só tem YT no perfil do Balbuu". O canal `@filipesilvestrefono` só hospeda os
   vídeos de casos que aparecem no site; não é perfil da clínica. ⛔ Não pôr YouTube em `sameAs`, rodapé ou Perfil do Google.
