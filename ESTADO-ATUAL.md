@@ -37,6 +37,9 @@
 
 ## 📝 CHANGELOG — adicionar no TOPO a cada mudança
 > Formato: **[AAAA-MM-DD] — [Cline ou Claude] — o que mudou (arquivos + resumo)**
+- **2026-12-10 — [Claude]** — ↩️ YouTube SAIU dos dados escondidos (`sameAs` do negócio e da pessoa). Palavra dele: "em
+  perfil profissional meu não tem YouTube; só tem YT no perfil do Balbuu". O canal `@filipesilvestrefono` só hospeda os
+  vídeos de casos que aparecem no site; não é perfil da clínica. ⛔ Não pôr YouTube em `sameAs`, rodapé ou Perfil do Google.
 - **2026-12-10 — [Claude]** — 🔎 DADOS ESCONDIDOS DA HOME (JSON-LD), chat "SEO local". Só `index.html`, nada visível muda.
   Negócio: `@type` ganhou `MedicalOrganization` (é o tipo que aceita especialidade; `MedicalBusiness` sozinho não aceita,
   conferido no schema.org) + `medicalSpecialty: https://schema.org/SpeechPathology`; `sameAs` sem o próprio site e com o
