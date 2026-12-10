@@ -1,7 +1,7 @@
 ---
 titulo: Dá pra deixar a voz mais grossa?
-titulo_seo: Como deixar a voz mais grossa: o que dá pra mudar
-descricao: Quer uma voz mais grave e firme? Veja o que define a altura da voz, o que dá pra treinar com segurança e o risco de forçar a voz para baixo.
+titulo_seo: Como deixar a voz mais grossa e grave sem forçar a garganta
+descricao: Dá pra engrossar a voz? Voz grossa é a voz grave. Veja o que vem do corpo, o que dá pra treinar com segurança e por que forçar pra baixo machuca.
 palavra_chave: como deixar a voz mais grossa
 categoria: Voz
 data: 2026-12-03
@@ -37,7 +37,7 @@ Se falar grave está doendo ou cansando, não é o caminho.
 
 ## Quando a voz ficou fina demais
 
-Em alguns homens jovens, a voz continua fina depois da adolescência, mesmo com a laringe já adulta. Depois que o otorrino examina e não encontra alteração, esse padrão costuma responder bem ao trabalho com fono, porque é jeito de usar a voz, não defeito da laringe.
+Em alguns homens jovens, a voz continua fina depois da adolescência, mesmo com a laringe já adulta. Depois que o otorrino examina e não encontra alteração, esse padrão costuma responder bem ao trabalho com fono, porque é jeito de usar a voz, não defeito da laringe. Explico com mais detalhes em [voz fina em homem adulto](/blog/voz-fina-em-homem-adulto/).
 
 ## Como funciona a avaliação
 
@@ -46,6 +46,10 @@ Eu escuto a sua voz, faço análise acústica no computador e vejo como você us
 Sou especialista em voz (título verificável no cadastro do Conselho). Atendo em casa, em Anápolis, e online. Mais detalhes na [página sobre voz](/voz.html).
 
 ## Perguntas frequentes
+
+### Voz grossa é grave ou aguda?
+
+Voz grossa é a voz grave, de som mais baixo. Voz fina é a voz aguda, de som mais alto. Quando alguém diz que quer engrossar a voz, quer deixá-la mais grave.
 
 ### Existe exercício pra engrossar a voz em casa?
 
