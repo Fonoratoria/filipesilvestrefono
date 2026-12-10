@@ -37,6 +37,14 @@
 
 ## 📝 CHANGELOG — adicionar no TOPO a cada mudança
 > Formato: **[AAAA-MM-DD] — [Cline ou Claude] — o que mudou (arquivos + resumo)**
+- **2026-12-10 — [Claude]** — 📝 BLOG +2 DE VOZ (total 34; OK dele: "Pode publicar"). Ele prefere paciente de VOZ (palavra
+  dele, 10/12) e o Search Console mostrou que quase todo clique grátis do blog vem de texto de voz. Novos:
+  `voz-fina-em-homem-adulto` (voz que não engrossou com a laringe adulta; sinal da tosse; otorrino primeiro) e
+  `voz-anasalada` (fanhosa × nariz entupido, teste do nariz tampado, sinais que pedem médico logo). `voz-mais-grossa`:
+  título do Google e descrição novos ("engrossar", "grave": as buscas reais da página, 1.006 aparições e 5 cliques em
+  3 meses, posição ~9) + pergunta "Voz grossa é grave ou aguda?" + link pro texto de voz fina. Capas por `capas.mjs`,
+  montagem sem palavra proibida. Testado no painel 390×844 (toque no link entre textos, WhatsApp com o 9, 0 rolagem
+  lateral, 0 erro). `conferir.ps1`: 53/53 (eram 51/51; +1 de cada nas 2 páginas novas, o mesmo aviso antigo de todo o blog).
 - **2026-12-10 — [Claude]** — 🐦 BALBUU SÓ NO FINAL (palavra dele: "no meu site podemos divulgar o Balbuu no final, tipo
   criador do Balbuu, sem ser no principal"). Saiu do "Quem sou eu?" a frase "Sou também o criador do Balbuu…" (e o CSS
   `.link-balbuu`, que ficou sem uso); entrou o link "Criador do Balbuu" no rodapé (`.footer-links`, mesmo estilo dos
