@@ -37,6 +37,13 @@
 
 ## 📝 CHANGELOG — adicionar no TOPO a cada mudança
 > Formato: **[AAAA-MM-DD] — [Cline ou Claude] — o que mudou (arquivos + resumo)**
+- **2026-12-10 — [Claude]** — 🔎 DADOS ESCONDIDOS DA HOME (JSON-LD), chat "SEO local". Só `index.html`, nada visível muda.
+  Negócio: `@type` ganhou `MedicalOrganization` (é o tipo que aceita especialidade; `MedicalBusiness` sozinho não aceita,
+  conferido no schema.org) + `medicalSpecialty: https://schema.org/SpeechPathology`; `sameAs` sem o próprio site e com o
+  YouTube `@filipesilvestrefono`; `founder` ligado à pessoa `#filipe`. Pessoa `#filipe`: `sameAs` + YouTube + página do
+  CFFa (`fonoaudiologia.org.br/especialista/filipe-silva-silvestre-de-paiva/`, responde 200). Motivo: as IAs (Pergunte ao
+  Maps, ChatGPT pelo Bing) ligam site, Perfil e título do Conselho por esses links; não mexe no mapa. Testado no painel:
+  os 3 blocos JSON-LD leem sem erro, 0 erro de console. `conferir.ps1`: nenhum alerta ligado ao schema (só os antigos).
 - **2026-12-09 — [Claude]** — 🎨 3ª LEVA DA REVISÃO DE UI/UX (ordem dele: "vc faz tudo" + "pensa bem no celular"; ✅ NO AR, OK dele: "faça tudo e publica" + "Pode").
   Bloco "3ª leva" no fim do 1º `<style>` do `index.html` e no fim do `estilo.css`; nenhum texto apagado do HTML.
   **Home 18,6 → 13,3 telas no celular (era 20,8 de manhã).** (a) VISUAL: somem as etiquetas em maiúscula de cada seção
