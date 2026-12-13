@@ -8,3 +8,13 @@ backup-imagens-orig/
 
 # protótipos de review (não são o site, não publicar)
 preview-*.html
+
+# Notas internas e dados pessoais: NUNCA no repositório público (vazou em 13/12/2026)
+CLAUDE.md
+ESTADO-ATUAL.md
+LEMBRETES.md
+QUADRO*.md
+.clinerules
+Planilha*/
+*.csv
+*.xlsx
