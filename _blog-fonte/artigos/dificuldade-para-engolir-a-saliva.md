@@ -54,7 +54,7 @@ Se a dificuldade também aparece com comida, leia sobre [dificuldade para engoli
 
 ### Engasgar com a saliva dormindo é normal?
 
-De vez em quando, pode acontecer com qualquer pessoa. Quando é frequente, ou vem com tosse noturna e pigarro, vale avaliar.
+De vez em quando, pode acontecer com qualquer pessoa. Quando é frequente, ou vem com tosse noturna e pigarro, vale avaliar. Veja o texto sobre [engasgar com a saliva dormindo](/blog/engasgar-com-saliva-dormindo/).
 
 ### Saliva escorrendo no idoso tem jeito?
 

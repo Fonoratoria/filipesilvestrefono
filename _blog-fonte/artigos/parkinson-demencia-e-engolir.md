@@ -17,7 +17,7 @@ Algumas mudanças fazem parte do processo de cada doença, mas nem por isso prec
 
 ### No Parkinson
 
-Engolir costuma ficar mais lento. A saliva pode acumular na boca, a voz fica mais baixa e a pessoa precisa de mais tempo entre uma colherada e outra. Muitas vezes, a dificuldade aparece sem que a pessoa perceba, porque o movimento vai ficando devagar. Quem convive com a doença costuma notar que a fala e a deglutição variam ao longo do dia. Anotar esses horários ajuda o neurologista e o fono a entender o padrão.
+Engolir costuma ficar mais lento. A saliva pode acumular na boca, a [voz fica mais baixa](/blog/voz-baixa-no-parkinson/) e a pessoa precisa de mais tempo entre uma colherada e outra. Muitas vezes, a dificuldade aparece sem que a pessoa perceba, porque o movimento vai ficando devagar. Quem convive com a doença costuma notar que a fala e a deglutição variam ao longo do dia. Anotar esses horários ajuda o neurologista e o fono a entender o padrão.
 
 ### Na demência
 
