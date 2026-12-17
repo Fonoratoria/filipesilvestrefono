@@ -22,7 +22,7 @@ Mudanças na fala e na voz aparecem em cerca de 89% das pessoas com Parkinson. N
 
 O Parkinson deixa os movimentos menores e mais fracos. Isso vale para andar e para escrever, e vale também para respirar, fechar as pregas vocais e abrir a boca. A voz sai com menos força.
 
-Tem um detalhe que confunde a família: a pessoa costuma se ouvir mais alto do que de fato está falando. Por isso o pedido "fala mais alto" funciona por uma frase e logo some. Não é teimosia. O cérebro ajustou o volume para baixo e passou a achar isso normal.
+Tem um detalhe que confunde a família: a pessoa se ouve de um jeito diferente e nem sempre percebe que a voz ficou baixa. Por isso o pedido "fala mais alto" funciona por uma frase e logo some. Não é teimosia.
 
 ## O que o treino de voz faz
 
@@ -68,7 +68,7 @@ Quanto antes começa, mais fácil é manter a voz. Também vale ler sobre a [voz
 
 ### Pedir para falar mais alto adianta?
 
-Funciona por um momento e logo some, porque a pessoa se ouve mais alto do que está falando. O treino serve justamente para ajustar esse volume por dentro.
+Funciona por um momento e logo some, porque a pessoa se ouve de um jeito diferente e nem sempre percebe que a voz ficou baixa. O treino ensina a reconhecer e manter a voz forte.
 
 ### Quanto tempo leva o treino de voz?
 
