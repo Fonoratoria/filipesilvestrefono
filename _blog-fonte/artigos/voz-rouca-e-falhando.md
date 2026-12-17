@@ -1,7 +1,7 @@
 ---
 titulo: Voz rouca e falhando: o que pode ser
-titulo_seo: Voz rouca e falhando: o que pode ser
-descricao: A voz sai rouca e falha no meio da frase? Veja as causas mais comuns, o que fazer em casa e quando a avaliação não pode esperar.
+titulo_seo: Voz rouca e falhando: o que pode ser e quando se preocupar
+descricao: A voz sai rouca e falha no meio da frase? Veja as causas mais comuns, o que fazer enquanto isso e os 5 sinais que pedem exame antes dos 15 dias.
 palavra_chave: voz rouca e falhando
 categoria: Voz
 data: 2026-12-03

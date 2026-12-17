@@ -1,7 +1,7 @@
 ---
 titulo: Como melhorar a dicção: exercícios simples para falar mais claro
-titulo_seo: Como melhorar a dicção: exercícios simples
-descricao: Pedem pra você repetir o que disse? Veja por que a fala sai embolada e exercícios simples de dicção pra fazer em casa, com o celular como juiz.
+titulo_seo: Como melhorar a dicção: 5 exercícios de 10 minutos
+descricao: Pedem pra você repetir o que disse? Veja por que a fala sai embolada e 5 exercícios de dicção de 10 minutos por dia, com o celular como juiz.
 palavra_chave: como melhorar a dicção
 categoria: Voz
 data: 2026-12-03

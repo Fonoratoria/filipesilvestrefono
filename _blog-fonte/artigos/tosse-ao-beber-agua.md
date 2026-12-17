@@ -1,7 +1,7 @@
 ---
 titulo: Tosse ao beber água: o que esse sinal quer dizer
-titulo_seo: Tosse ao beber água: quando é sinal de alerta
-descricao: Tossir quando bebe água pode ser sinal de que o líquido está indo para o caminho do ar. Entenda por quê, o que observar e quando procurar avaliação.
+titulo_seo: Tosse ao beber água: 5 sinais para observar em casa
+descricao: Tossir ao beber água pode ser sinal de que o líquido vai para o caminho do ar. Veja os 5 sinais para observar, o que ajuda e quando procurar avaliação.
 palavra_chave: tosse ao beber água
 categoria: Disfagia
 data: 2026-12-03

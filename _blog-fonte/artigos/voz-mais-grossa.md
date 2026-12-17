@@ -1,7 +1,7 @@
 ---
 titulo: Dá pra deixar a voz mais grossa?
-titulo_seo: Como deixar a voz mais grossa e grave sem forçar a garganta
-descricao: Dá pra engrossar a voz? Voz grossa é a voz grave. Veja o que vem do corpo, o que dá pra treinar com segurança e por que forçar pra baixo machuca.
+titulo_seo: Como deixar a voz mais grossa sem forçar: 4 ajustes
+descricao: Voz grossa é a voz grave. Veja o que vem do corpo, 4 ajustes que dão mais corpo à voz de adulto e por que forçar pra baixo machuca.
 palavra_chave: como deixar a voz mais grossa
 categoria: Voz
 data: 2026-12-03
