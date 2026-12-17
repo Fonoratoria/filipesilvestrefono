@@ -388,7 +388,7 @@ export default {
     const disf = art.categoria === 'Disfagia';
     return `<aside class="cta-meio">
   <p class="cta-meio-tit">${disf ? 'Quer que eu veja como está a hora de comer aí na sua casa?' : 'Quer que eu escute a sua voz de perto?'}</p>
-  <p>${disf ? 'Atendo em casa, em Anápolis: observo a refeição na rotina real e oriento quem cuida.' : 'Atendo em casa, em Anápolis, e online. A conversa começa pelo WhatsApp.'}</p>
+  <p>${disf ? 'Atendo em casa, em Anápolis: observo a refeição na rotina real e oriento quem cuida.' : 'Atendo online, por videochamada, de qualquer cidade do Brasil. Em Anápolis, também vou até a sua casa. A conversa começa pelo WhatsApp.'}</p>
   <a class="cta-btn" href="${wa(msgDe(art))}">${ICO_WA}Conversar no WhatsApp</a>
 </aside>`;
   },
@@ -412,7 +412,7 @@ ${art.corpo.html}
     ${caixaAutor()}
     <section class="cta-fim">
       <h2>${disf ? 'Engolir com mais segurança começa por uma avaliação' : 'A sua voz merece uma avaliação de verdade'}</h2>
-      <p>${disf ? 'Vou até a sua casa, em Anápolis, vejo a refeição acontecendo e combino com a família o que muda já. Sem pressa e com explicação em linguagem simples.' : 'Avaliação completa da voz, com análise acústica no computador, em casa (Anápolis) ou online. Você sai sabendo o que está acontecendo e o que fazer.'}</p>
+      <p>${disf ? 'Vou até a sua casa, em Anápolis, vejo a refeição acontecendo e combino com a família o que muda já. Sem pressa e com explicação em linguagem simples.' : 'Avaliação completa da voz, com análise acústica no computador, online por videochamada, de qualquer cidade do Brasil. Em Anápolis, também em casa. Você sai sabendo o que está acontecendo e o que fazer.'}</p>
       <div class="cta-fim-botoes">
         <a class="cta-btn cta-btn-claro" href="${wa(msgDe(art))}">${ICO_WA}Conversar no WhatsApp</a>
         <a class="cta-link" href="${cat.pagina.href}">${esc(cat.pagina.txt)} ›</a>
