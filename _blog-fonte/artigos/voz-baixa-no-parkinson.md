@@ -41,7 +41,7 @@ Um estudo recente mostrou também ganho em parte do engolir com o treino de voz.
 
 ## Funciona por videochamada?
 
-Funciona. A mesma revisão comparou o treino presencial com o online e não encontrou diferença no ganho de voz. Para quem tem dificuldade de sair de casa, isso faz muita diferença.
+Funciona. Nos estudos com o LSVT LOUD, o treino online deu o mesmo ganho de voz que o presencial. Para quem tem dificuldade de sair de casa, isso faz muita diferença.
 
 Atendo em casa, em Anápolis, e online, por videochamada, de qualquer cidade do Brasil. Mais detalhes na [página sobre voz](/voz.html).
 
@@ -72,11 +72,11 @@ Funciona por um momento e logo some, porque a pessoa se ouve mais alto do que es
 
 ### Quanto tempo leva o treino de voz?
 
-O método mais estudado tem uma fase intensa de um mês, com 4 sessões por semana. Depois vem a manutenção, com prática curta em casa.
+O LSVT LOUD, método mais estudado, tem uma fase intensa de um mês, com 4 sessões por semana. Depois vem a manutenção, com prática curta em casa.
 
 ### Dá para fazer o treino online?
 
-Dá. Os estudos que compararam o treino online com o presencial encontraram ganho de voz parecido nos dois.
+Dá. Nos estudos com o LSVT LOUD, o treino online e o presencial deram ganho de voz parecido.
 
 ### O remédio do Parkinson melhora a voz?
 
