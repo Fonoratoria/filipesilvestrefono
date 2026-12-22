@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://filipesilvestrefono.com/blog/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -255,6 +255,18 @@
   <url>
     <loc>https://filipesilvestrefono.com/blog/voltar-a-comer-depois-da-sonda/</loc>
     <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://filipesilvestrefono.com/blog/fala-enrolada-depois-do-avc/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://filipesilvestrefono.com/blog/como-conversar-com-quem-tem-afasia/</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

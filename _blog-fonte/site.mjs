@@ -99,7 +99,7 @@ const CATEGORIAS = [
     titulo: 'Fala depois do AVC',
     sub: 'Quando a palavra não sai ou a fala enrola: como entender, conversar e ajudar em casa.',
     pagina: { href: '/fala.html', txt: 'Como é o atendimento de fala' },
-    ordem: [],
+    ordem: ["fala-enrolada-depois-do-avc", "como-conversar-com-quem-tem-afasia"],
   },
 ];
 // o que muda na página conforme o assunto do texto
@@ -108,7 +108,7 @@ const POR_AREA = {
     cta: ['Quer que eu escute a sua voz de perto?', 'Atendo online, por videochamada, de qualquer cidade do Brasil. Em Anápolis, também vou até a sua casa. A conversa começa pelo WhatsApp.'] },
   Disfagia: { servico: 'disfagia', quem: 'fonoaudiólogo pós-graduado em Disfagia', convite: 'Me conta como estão as refeições.',
     cta: ['Quer que eu veja como está a hora de comer aí na sua casa?', 'Atendo em casa, em Anápolis: observo a refeição na rotina real e oriento quem cuida.'] },
-  Fala: { servico: 'comunicacao', quem: 'fonoaudiólogo, atende adultos e idosos', convite: 'Me conta como está a fala.',
+  Fala: { servico: 'comunicacao', quem: 'fonoaudiólogo de adultos e idosos', convite: 'Me conta como está a fala.',
     cta: ['Quer ajuda para voltar a conversar em casa?', 'Atendo em casa, em Anápolis, com a família junto: avalio a fala e mostro como treinar no dia a dia.'] },
 };
 const caixaAutor = () => `<aside class="art-autor" aria-label="Quem escreveu">

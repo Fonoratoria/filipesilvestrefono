@@ -259,6 +259,10 @@ const fala = pagina({
     <p>A inteligência e as lembranças costumam estar ali. Falar com a pessoa como adulta, sem pressa, já ajuda desde hoje.</p>
   </div>
 </div></section>
+<section class="secao"><div class="caixa duas">
+  <h2>Para ler com a família</h2>
+  <div>${sintomas([['como-conversar-com-quem-tem-afasia', 'Como conversar quando a palavra não vem'], ['fala-enrolada-depois-do-avc', 'Fala enrolada: o que pode ser'], ['dificuldade-para-engolir-depois-do-avc', 'Engolir depois do AVC']])}</div>
+</div></section>
 <section class="secao" id="como-funciona"><div class="caixa duas">
   <div><h2>Como é o atendimento</h2><img class="foto-lado" style="--foco:32%" src="/foto-hero-disfagia.jpg" alt="Filipe Silvestre conversa com um paciente no consultório" width="1000" height="1334" loading="lazy"></div>
   ${passos([
@@ -269,7 +273,7 @@ const fala = pagina({
 <section class="secao" id="perguntas"><div class="caixa duas">
   <h2>Perguntas sobre fala</h2>
   ${perguntas([
-    ['Faz tempo que foi o AVC. Ainda adianta?', 'Vale avaliar. Começar cedo é melhor, mas um estudo com pessoas que tinham afasia havia seis meses ou mais mostrou melhora na comunicação do dia a dia com treino intensivo. <a href="#fontes">Veja a fonte</a>.'],
+    ['Faz tempo que foi o AVC. Ainda adianta?', 'Vale avaliar. O recomendado é começar cedo, mas um estudo com pessoas que tinham afasia havia seis meses ou mais mostrou melhora, ainda que pequena, na comunicação do dia a dia com treino intensivo, de cerca de dez horas por semana. <a href="#fontes">Veja a fonte</a>.'],
     ['A pessoa engasga também. Dá para cuidar dos dois?', 'Dá. Fala e deglutição usam músculos parecidos, e depois do AVC é comum as duas mudarem. <a href="/blog/dificuldade-para-engolir-depois-do-avc/">Leia sobre engolir depois do AVC</a>.'],
     ['O atendimento é em casa?', 'Pode ser em casa, em qualquer bairro de Anápolis, ou no consultório com hora marcada. <a href="/blog/fonoaudiologo-em-casa-anapolis/">Veja como é a visita</a>.']])}
 </div></section>

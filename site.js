@@ -177,7 +177,7 @@ if (!window.__convWhatsAtiva) {
         { texto: 'Como prefere ser atendido?',
           opcoes: [ {rotulo: 'Em casa ou no consultório, em Anápolis', valor: 'casa'}, {rotulo: 'Online', valor: 'online'} ] }
       ],
-      educativo: 'A avaliação de voz é completa: inclui anamnese, avaliação perceptivo-auditiva, análise acústica da voz com o software Voxmetria e um relatório detalhado — bem mais do que uma consulta simples.',
+      educativo: 'A avaliação de voz é completa: inclui anamnese, avaliação perceptivo-auditiva, análise acústica da voz com o software Voxmetria e um relatório detalhado.',
       // a mensagem leva as respostas: o Filipe sabe o caso antes de responder
       mensagem: function (r) {
         return 'Olá, Filipe! Fiz a triagem de voz no seu site. '
@@ -192,7 +192,7 @@ if (!window.__convWhatsAtiva) {
         if (sinais >= 1) {
           return {
             tom: 'atencao', tag: 'Vale uma avaliação', titulo: 'Esses sinais merecem atenção.',
-            texto: 'Alterações na voz que se repetem — ou que duram mais de duas semanas — podem ter várias causas. Uma avaliação fonoaudiológica pode esclarecer o que está acontecendo.'
+            texto: 'Alterações na voz que se repetem, ou que duram mais de duas semanas, podem ter várias causas. Uma avaliação fonoaudiológica pode esclarecer o que está acontecendo.'
                  + (profissional ? ' Como você usa muito a voz no trabalho, esse cuidado é ainda mais importante.' : '')
           };
         }
@@ -216,7 +216,7 @@ if (!window.__convWhatsAtiva) {
         { texto: 'Para quem é a avaliação?',
           opcoes: [ {rotulo: 'Para mim', valor: 'eu'}, {rotulo: 'Para um familiar', valor: 'familiar'} ] }
       ],
-      educativo: 'A avaliação da deglutição é completa: inclui anamnese detalhada, avaliação clínica da deglutição e um relatório com orientações — bem mais do que uma consulta simples.',
+      educativo: 'A avaliação da deglutição é completa: inclui anamnese detalhada, avaliação clínica da deglutição e um relatório com orientações.',
       mensagem: function (r) {
         var sinais = [];
         if (r[0] === 'sim') sinais.push('tosse ou engasgo nas refeições');
