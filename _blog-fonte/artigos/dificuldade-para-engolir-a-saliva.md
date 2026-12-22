@@ -5,6 +5,7 @@ descricao: Saliva acumulando na boca, engasgo com a própria saliva ou saliva es
 palavra_chave: dificuldade para engolir a saliva
 categoria: Disfagia
 data: 2026-12-03
+atualizado: 2026-12-22
 resumo: Engasgar com a própria saliva ou sentir que ela acumula na boca tem várias causas. Veja quais são e quando procurar avaliação.
 ---
 
@@ -44,7 +45,7 @@ O fonoaudiólogo avalia como a pessoa engole e trabalha o que dá pra treinar: e
 ## O que ajuda no dia a dia
 
 - Manter os lábios fechados quando não está falando nem comendo.
-- Engolir de propósito de tempos em tempos. Um lembrete no celular ajuda quem esquece.
+- Engolir de propósito de tempos em tempos. Um lembrete no celular pode ajudar quem esquece.
 - Dormir com a cabeceira um pouco elevada, se o engasgo aparece deitado.
 - Escovar dentes e língua todo dia. Saliva limpa é mais segura se for para o lugar errado.
 

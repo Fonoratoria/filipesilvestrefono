@@ -5,6 +5,7 @@ descricao: O espessante deixa água, suco e café mais grossos para engolir com 
 palavra_chave: espessante para líquidos
 categoria: Disfagia
 data: 2026-12-17
+atualizado: 2026-12-22
 resumo: O espessante ajuda quem engasga com água, mas o ponto certo vem da avaliação. Veja como preparar e os cuidados que mais passam despercebidos.
 ---
 
@@ -66,3 +67,10 @@ Nem sempre. Depende da causa e de como a deglutição responde aos exercícios. 
 ### Qual marca de espessante é a certa?
 
 A marca importa menos do que acertar o ponto. Siga a medida indicada para o espessante que você tem em casa e faça o teste da seringa com a fono.
+
+## Fontes
+
+- Steele C. M. e colaboradores. Consistência dos líquidos e segurança ao engolir, revisão de estudos. Dysphagia, 2015. [doi.org/10.1007/s00455-014-9578-x](https://doi.org/10.1007/s00455-014-9578-x)
+- Hansen T. e colaboradores. Líquidos engrossados e comida adaptada na disfagia de adultos, revisão. Clinical Nutrition ESPEN, 2022. [doi.org/10.1016/j.clnesp.2022.03.039](https://doi.org/10.1016/j.clnesp.2022.03.039)
+- Flynn E. e colaboradores. Mudar a consistência de comidas e líquidos na demência, revisão Cochrane. Cochrane Database of Systematic Reviews, 2018. [doi.org/10.1002/14651858.CD011077.pub2](https://doi.org/10.1002/14651858.CD011077.pub2)
+- Cichero J. A. e colaboradores. A escala internacional IDDSI de comidas e líquidos. Dysphagia, 2017. [doi.org/10.1007/s00455-016-9758-y](https://doi.org/10.1007/s00455-016-9758-y)

@@ -5,6 +5,7 @@ descricao: A voz treme ao falar ou cantar? Veja as causas mais comuns, de nervos
 palavra_chave: voz trêmula
 categoria: Voz
 data: 2026-12-03
+atualizado: 2026-12-22
 resumo: Voz que treme pode ser nervosismo, cansaço ou um sinal que pede exame. Veja as causas comuns e quem procurar.
 ---
 
@@ -59,3 +60,8 @@ Sim. Na ansiedade, a respiração fica curta e os músculos ficam tensos, e a vo
 ### Quem canta e tem a voz trêmula precisa parar de cantar?
 
 Não necessariamente. O vibrato é uma oscilação controlada e faz parte do canto. O tremor é diferente: aparece sem querer, também na fala. Na dúvida, a avaliação mostra qual é qual. O texto sobre [voz cansada depois de cantar](/blog/voz-cansada-depois-de-cantar/) também pode ajudar.
+
+## Fontes
+
+- Barkmeier-Kraemer J. M. e Clark H. M. Avaliação e cuidado da fala e do engolir nos tremores e outros movimentos involuntários. Tremor and Other Hyperkinetic Movements, 2017. [doi.org/10.7916/D8Z32B30](https://doi.org/10.7916/D8Z32B30)
+- Sociedade Brasileira de Fonoaudiologia. Respostas para perguntas frequentes na área de voz. [sbfa.org.br](https://www.sbfa.org.br/2025/arquivos/faqs/faq_voz.pdf)

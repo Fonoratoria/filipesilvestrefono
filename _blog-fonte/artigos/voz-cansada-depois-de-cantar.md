@@ -67,3 +67,9 @@ O ideal é não forçar. Cantar com rouquidão aumenta o esforço das pregas e p
 ### Aquecer a voz faz diferença mesmo?
 
 Ajuda a voz a entrar no esforço com mais preparo. Não substitui a técnica nem o descanso, mas faz a voz começar o ensaio com menos tensão.
+
+## Fontes
+
+- Sebastião T. F. e colaboradores. Efeito imediato do aquecimento na voz de quem canta. Journal of Voice, 2026. [doi.org/10.1016/j.jvoice.2026.02.036](https://doi.org/10.1016/j.jvoice.2026.02.036)
+- Ribeiro V. V. e colaboradores. Aquecimento e desaquecimento da voz, revisão de estudos. Revista CEFAC, 2016. [doi.org/10.1590/1982-0216201618617215](https://doi.org/10.1590/1982-0216201618617215)
+- Sociedade Brasileira de Fonoaudiologia. Respostas para perguntas frequentes na área de voz. [sbfa.org.br](https://www.sbfa.org.br/2025/arquivos/faqs/faq_voz.pdf)

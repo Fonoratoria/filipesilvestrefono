@@ -31,7 +31,7 @@ Muitas vezes, não é uma causa só. Quando eu atendo, pergunto sobre a rotina d
 
 Nem todo pólipo precisa de cirurgia. Quem decide é o otorrino, depois de ver o tamanho, o formato e o que a voz está fazendo. Em alguns casos, a cirurgia é a opção indicada para retirar a lesão.
 
-Antes do procedimento, o trabalho com o fono ajuda a voz a chegar em condições mais favoráveis. Depois, a fono orienta o retorno da voz: quando voltar a falar, como voltar a cantar ou a dar aula sem forçar.
+Antes do procedimento, o fono ensina a usar a voz com menos esforço e já combina como vai ser a volta. Depois, a fono orienta o retorno da voz: quando voltar a falar, como voltar a cantar ou a dar aula sem forçar.
 
 O repouso vocal é orientado pelo otorrino. Ele não significa ficar calado o tempo todo. Na prática, a orientação costuma ser falar só o necessário, sem sussurrar nem gritar.
 
@@ -68,4 +68,10 @@ Pode, principalmente se a causa continua, como gritar muito ou fumar. Por isso a
 
 ### Como é a fono antes da cirurgia?
 
-A fono ajuda a voz a chegar ao procedimento em condições mais favoráveis. Ela ensina o uso da voz, reduz o esforço e orienta o pós-operatório. Tudo isso acontece em conjunto com a orientação do médico.
+A fono ensina a usar a voz com menos esforço e prepara o pós-operatório: o repouso, a volta da fala e os cuidados do dia a dia. Tudo isso acontece em conjunto com a orientação do médico.
+
+## Fontes
+
+- Toptas G. e colaboradores. Fono depois da cirurgia de pólipo na prega vocal, estudo com 40 pessoas. Folia Phoniatrica et Logopaedica, 2025. [doi.org/10.1159/000545213](https://doi.org/10.1159/000545213)
+- Raju T. e colaboradores. Repouso da voz e volta com o fono depois da cirurgia da laringe. Journal of Voice, 2024. [doi.org/10.1016/j.jvoice.2021.12.004](https://doi.org/10.1016/j.jvoice.2021.12.004)
+- Stachler R. J. e colaboradores. Diretriz americana sobre rouquidão, com a hora de examinar a laringe. Otolaryngology–Head and Neck Surgery, 2018. [doi.org/10.1177/0194599817751030](https://doi.org/10.1177/0194599817751030)

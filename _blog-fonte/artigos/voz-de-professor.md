@@ -69,3 +69,8 @@ Pigarrear com frequência irrita as pregas vocais. Trocar o pigarro por um gole 
 ### Voz rouca no fim do dia é normal?
 
 Pode acontecer em dias de muito uso, mas não deve virar rotina. Se a rouquidão volta todos os dias e persiste por mais de 15 dias, vale procurar avaliação.
+
+## Fontes
+
+- Masson M. L. V. e colaboradores. Aquecer e desaquecer a voz de professores. CoDAS, 2019. [doi.org/10.1590/2317-1782/20182018143](https://doi.org/10.1590/2317-1782/20182018143)
+- Sociedade Brasileira de Fonoaudiologia. Respostas para perguntas frequentes na área de voz. [sbfa.org.br](https://www.sbfa.org.br/2025/arquivos/faqs/faq_voz.pdf)

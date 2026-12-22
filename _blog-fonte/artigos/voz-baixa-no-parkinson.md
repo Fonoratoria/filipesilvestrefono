@@ -5,6 +5,7 @@ descricao: Voz baixa, monótona ou que some no fim da frase? No Parkinson isso �
 palavra_chave: voz baixa no parkinson
 categoria: Voz
 data: 2026-12-17
+atualizado: 2026-12-22
 resumo: A voz baixa é uma das mudanças mais comuns do Parkinson. Veja por que acontece, o que o treino de voz faz e como a família pode ajudar.
 ---
 
@@ -81,3 +82,9 @@ Dá. Nos estudos com o LSVT LOUD, o treino online e o presencial deram ganho de 
 ### O remédio do Parkinson melhora a voz?
 
 O remédio ajuda o movimento, e é o neurologista quem acerta a dose. A voz costuma precisar do treino junto.
+
+## Fontes
+
+- Yuan F. e colaboradores. LSVT na fala de pessoas com Parkinson, revisão de 8 estudos. European Journal of Neurology, 2020. [doi.org/10.1111/ene.14399](https://doi.org/10.1111/ene.14399)
+- Kratz E. e colaboradores. LSVT LOUD presencial e online no Parkinson, estudo piloto. BMC Neurology, 2025. [doi.org/10.1186/s12883-025-04161-0](https://doi.org/10.1186/s12883-025-04161-0)
+- Saleem S. e colaboradores. LSVT LOUD e treino de força para expirar no Parkinson. International Journal of Speech-Language Pathology, 2026. [doi.org/10.1080/17549507.2025.2455635](https://doi.org/10.1080/17549507.2025.2455635)

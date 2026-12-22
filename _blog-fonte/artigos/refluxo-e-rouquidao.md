@@ -71,3 +71,9 @@ Não dá para dizer sem avaliação. Ajustar qualquer remédio é conversa para 
 ### Preciso fazer exame para saber se é refluxo?
 
 Quem define os exames é o médico. Ele pode pedir avaliações do estômago ou da laringe, conforme o caso. Enquanto isso, anotar os sinais do dia a dia ajuda muito na consulta.
+
+## Fontes
+
+- Yadlapati R. e colaboradores. Consenso sobre sintomas de garganta e refluxo. American Journal of Gastroenterology, 2026. [doi.org/10.14309/ajg.0000000000003482](https://doi.org/10.14309/ajg.0000000000003482)
+- Moraes-Filho J. P. P. e colaboradores. Diretriz brasileira sobre refluxo, da Federação Brasileira de Gastroenterologia. Arquivos de Gastroenterologia, 2024. [doi.org/10.1590/S0004-2803.24612023-154](https://doi.org/10.1590/S0004-2803.24612023-154)
+- Katz P. O. e colaboradores. Diretriz americana sobre refluxo. American Journal of Gastroenterology, 2022. [doi.org/10.14309/ajg.0000000000001538](https://doi.org/10.14309/ajg.0000000000001538)

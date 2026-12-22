@@ -5,6 +5,7 @@ descricao: Voz rouca, fraca ou sem agudos depois da cirurgia de tireoide? Entend
 palavra_chave: voz depois da cirurgia de tireoide
 categoria: Voz
 data: 2026-12-03
+atualizado: 2026-12-22
 resumo: Rouquidão e voz fraca depois da cirurgia de tireoide são comuns. Veja o que costuma melhorar sozinho e quando procurar avaliação.
 ---
 
@@ -57,3 +58,9 @@ Quando o cirurgião liberar. Em muitos casos dá pra começar cedo, com exercíc
 ### Posso cantar depois da cirurgia de tireoide?
 
 Converse com o cirurgião sobre o tempo de recuperação. Depois de liberado, volte aos poucos e observe se os agudos e o fôlego voltaram. Se não voltaram, vale uma avaliação.
+
+## Fontes
+
+- Lang B. H. e colaboradores. A voz depois da cirurgia de tireoide sem complicação, revisão de estudos. The Laryngoscope, 2016. [doi.org/10.1002/lary.25452](https://doi.org/10.1002/lary.25452)
+- Merchavy S. e colaboradores. Nervo da laringe na cirurgia de tireoide, revisão de 103 estudos. Biomedicines, 2025. [doi.org/10.3390/biomedicines13102516](https://doi.org/10.3390/biomedicines13102516)
+- Longobardi Y. e colaboradores. Exercícios logo depois da cirurgia de tireoide quando uma prega vocal não se move. Journal of Voice, 2025. [doi.org/10.1016/j.jvoice.2025.04.022](https://doi.org/10.1016/j.jvoice.2025.04.022)

@@ -9,7 +9,7 @@ resumo: Acordou com a voz rouca depois da UTI? Entenda o que pode acontecer nos 
 
 Depois de uma intubação, quando um tubo é colocado pela boca ou pelo nariz para ajudar a respirar, pode acontecer de a pessoa acordar com a voz rouca, fraca ou quase sem som. A rouquidão após intubação é uma possibilidade conhecida nos primeiros dias, porque o tubo irrita as pregas vocais durante o tempo em que ficou ali.
 
-Nem toda rouquidão depois da intubação pede ação imediata, mas nenhuma deve ser ignorada. O que importa observar é o tempo e os sinais que vêm junto. Se a voz não volta em poucas semanas, ou se aparece engasgo, o caso precisa de um otorrino e de um fonoaudiólogo.
+Nem toda rouquidão depois da intubação pede ação imediata, mas nenhuma deve ser ignorada. O que importa observar é o tempo e os sinais que vêm junto. Se a voz não volta em 15 dias, ou se aparece engasgo, o caso precisa de um otorrino e de um fonoaudiólogo.
 
 ## O que é esperado nos primeiros dias
 
@@ -25,7 +25,7 @@ Esses sinais costumam diminuir à medida que a irritação passa. Enquanto isso,
 
 Procure avaliação se:
 
-- A rouquidão não volta ao normal em poucas semanas.
+- A rouquidão dura mais de 15 dias.
 - A voz some de vez ou fica muito fraca e não recupera.
 - A pessoa tosse ou engasga ao beber água ou ao comer.
 - A voz fica molhada ou gargarejada depois de engolir.
@@ -65,7 +65,7 @@ Para entender a voz de quem já tinha mudanças com a idade, veja [voz do idoso]
 
 ### A rouquidão depois da UTI vai passar?
 
-Ela pode ficar mais leve com o tempo, mas não dá para prever o prazo de cada pessoa. Se não volta ao normal em poucas semanas, o caminho é a avaliação com o otorrino. Quanto antes a avaliação acontecer, mais cedo o médico entende o que está acontecendo.
+Ela pode ficar mais leve com o tempo, mas não dá para prever o prazo de cada pessoa. Se passa de 15 dias, o caminho é a avaliação com o otorrino. Quanto antes a avaliação acontecer, mais cedo o médico entende o que está acontecendo.
 
 ### Preciso de otorrino ou de fono?
 
@@ -74,3 +74,8 @@ Em geral, os dois. O otorrino examina a laringe e as pregas vocais, e o fono cui
 ### Engasgar com água depois da intubação é normal?
 
 Não deve ser ignorado. Engasgo com água pode indicar que o engolir está alterado, e o caso precisa de avaliação. Enquanto isso, siga a orientação da equipe e avise sobre qualquer tosse ao beber.
+
+## Fontes
+
+- Stachler R. J. e colaboradores. Diretriz americana sobre rouquidão, com a hora de examinar a laringe. Otolaryngology–Head and Neck Surgery, 2018. [doi.org/10.1177/0194599817751030](https://doi.org/10.1177/0194599817751030)
+- Sociedade Brasileira de Fonoaudiologia. Respostas para perguntas frequentes na área de voz. [sbfa.org.br](https://www.sbfa.org.br/2025/arquivos/faqs/faq_voz.pdf)

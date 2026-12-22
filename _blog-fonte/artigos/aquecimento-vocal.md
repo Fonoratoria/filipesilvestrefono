@@ -70,3 +70,9 @@ Pode fazer a rotina geral, desde que não haja dor. Exercícios específicos par
 
 ### Quem canta precisa de uma rotina diferente?
 Quem canta costuma precisar de uma rotina mais longa e ajustada ao repertório. Esse plano sai depois de ouvir a voz da pessoa. Como Especialista em Voz, eu monto esse acompanhamento com quem canta, dá aula ou prega.
+
+## Fontes
+
+- Ribeiro V. V. e colaboradores. Aquecimento e desaquecimento da voz, revisão de estudos. Revista CEFAC, 2016. [doi.org/10.1590/1982-0216201618617215](https://doi.org/10.1590/1982-0216201618617215)
+- Sebastião T. F. e colaboradores. Efeito imediato do aquecimento na voz de quem canta. Journal of Voice, 2026. [doi.org/10.1016/j.jvoice.2026.02.036](https://doi.org/10.1016/j.jvoice.2026.02.036)
+- Masson M. L. V. e colaboradores. Aquecer e desaquecer a voz de professores. CoDAS, 2019. [doi.org/10.1590/2317-1782/20182018143](https://doi.org/10.1590/2317-1782/20182018143)

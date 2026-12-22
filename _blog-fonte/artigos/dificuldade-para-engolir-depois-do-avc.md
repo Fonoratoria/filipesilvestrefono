@@ -74,3 +74,8 @@ Em geral, sim. A consistência é ajustada conforme o que a pessoa engole com se
 
 ### Quem decide quando a comida volta a ser pela boca?
 A equipe de saúde, a partir da avaliação e da evolução da pessoa. A família deve seguir as orientações e levar ao médico qualquer dúvida sobre a sonda ou a alimentação.
+
+## Fontes
+
+- Dziewas R. e colaboradores. Diretriz europeia sobre dificuldade para engolir depois do AVC. European Stroke Journal, 2021. [doi.org/10.1177/23969873211039721](https://doi.org/10.1177/23969873211039721)
+- Wilkinson G. e colaboradores. Reabilitação do engolir nos primeiros meses depois do AVC, revisão Cochrane. Cochrane Database of Systematic Reviews, 2026. [doi.org/10.1002/14651858.CD000323.pub4](https://doi.org/10.1002/14651858.CD000323.pub4)

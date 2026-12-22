@@ -78,3 +78,8 @@ Se a voz não voltar em poucos dias, marque uma consulta. Se houver falta de ar,
 
 ### A fonoaudiologia pode ajudar depois da perda de voz?
 Pode, principalmente depois da avaliação com o médico. A fono orienta o uso da voz, a respiração e a rotina do dia. Como Especialista em Voz, eu faço esse acompanhamento com cada pessoa, de forma individualizada.
+
+## Fontes
+
+- Stachler R. J. e colaboradores. Diretriz americana sobre rouquidão, com a hora de examinar a laringe. Otolaryngology–Head and Neck Surgery, 2018. [doi.org/10.1177/0194599817751030](https://doi.org/10.1177/0194599817751030)
+- Sociedade Brasileira de Fonoaudiologia. Respostas para perguntas frequentes na área de voz. [sbfa.org.br](https://www.sbfa.org.br/2025/arquivos/faqs/faq_voz.pdf)

@@ -5,6 +5,7 @@ descricao: A voz não sumiu, mas saiu fraca, com ar ou sem força? Veja o que po
 palavra_chave: perda parcial da voz
 categoria: Voz
 data: 2026-12-03
+atualizado: 2026-12-22
 resumo: Voz fraca, com ar ou sem o volume de antes: veja as causas mais comuns da perda parcial da voz e quando procurar ajuda.
 ---
 
@@ -74,3 +75,9 @@ Pode acontecer nos primeiros dias. Mesmo assim, avise o cirurgião e procure ava
 ### Falar baixinho ajuda a voz a descansar?
 
 Falar baixo e devagar ajuda. Cochichar, não: o cochicho aperta a garganta e cansa a voz.
+
+## Fontes
+
+- Longobardi Y. e colaboradores. Exercícios logo depois da cirurgia de tireoide quando uma prega vocal não se move. Journal of Voice, 2025. [doi.org/10.1016/j.jvoice.2025.04.022](https://doi.org/10.1016/j.jvoice.2025.04.022)
+- Stachler R. J. e colaboradores. Diretriz americana sobre rouquidão, com a hora de examinar a laringe. Otolaryngology–Head and Neck Surgery, 2018. [doi.org/10.1177/0194599817751030](https://doi.org/10.1177/0194599817751030)
+- Sociedade Brasileira de Fonoaudiologia. Respostas para perguntas frequentes na área de voz. [sbfa.org.br](https://www.sbfa.org.br/2025/arquivos/faqs/faq_voz.pdf)

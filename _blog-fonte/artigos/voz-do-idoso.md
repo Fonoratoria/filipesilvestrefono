@@ -68,3 +68,8 @@ Indiretamente, sim. Quando a pessoa ouve com mais clareza, a conversa fica mais 
 ### Dá para fazer fono em casa?
 
 Sim. O atendimento domiciliar em Anápolis existe, e também atendo online. A primeira conversa define o que é preciso e se os exercícios são seguros para aquela voz.
+
+## Fontes
+
+- Saccente-Kennedy B. e colaboradores. Fonoaudiologia na voz do idoso, revisão de estudos. Journal of Voice, 2026. [doi.org/10.1016/j.jvoice.2023.12.010](https://doi.org/10.1016/j.jvoice.2023.12.010)
+- Sociedade Brasileira de Fonoaudiologia. Respostas para perguntas frequentes na área de voz. [sbfa.org.br](https://www.sbfa.org.br/2025/arquivos/faqs/faq_voz.pdf)

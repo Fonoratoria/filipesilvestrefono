@@ -71,3 +71,8 @@ O objetivo não é nunca cansar, e sim não chegar ao fim do dia no limite. Paus
 ### Quando o fono entra nessa história?
 
 Quando a voz cansa com frequência, mesmo com esses cuidados, o fonoaudiólogo ajuda a entender como você usa a voz no trabalho. Em Anápolis, eu atendo em casa. Também atendo online, e mais informações estão na [página sobre voz](/voz.html).
+
+## Fontes
+
+- Alves M. e colaboradores. Hidratação e qualidade da voz em adultos, revisão de estudos. Journal of Voice, 2019. [doi.org/10.1016/j.jvoice.2017.10.001](https://doi.org/10.1016/j.jvoice.2017.10.001)
+- Sociedade Brasileira de Fonoaudiologia. Respostas para perguntas frequentes na área de voz. [sbfa.org.br](https://www.sbfa.org.br/2025/arquivos/faqs/faq_voz.pdf)

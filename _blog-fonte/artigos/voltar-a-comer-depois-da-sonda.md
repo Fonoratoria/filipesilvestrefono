@@ -5,6 +5,7 @@ descricao: A sonda saiu e a família quer voltar com a comida pela boca? Veja os
 palavra_chave: voltar a comer depois da sonda
 categoria: Disfagia
 data: 2026-12-03
+atualizado: 2026-12-22
 resumo: A sonda saiu e a família quer dar comida pela boca. Veja os cuidados, os sinais de alerta e por que avaliar antes faz diferença.
 ---
 
@@ -61,3 +62,7 @@ Enquanto a deglutição não foi avaliada, o mais seguro é esperar, porque a á
 ### A gastrostomia pode ser retirada um dia?
 
 Em muitos casos, sim, quando a pessoa volta a comer o suficiente pela boca. Quem decide a retirada é a equipe médica, junto com a avaliação da fono e da nutrição.
+
+## Fontes
+
+- Steele C. M. e colaboradores. Consistência dos líquidos e segurança ao engolir, revisão de estudos. Dysphagia, 2015. [doi.org/10.1007/s00455-014-9578-x](https://doi.org/10.1007/s00455-014-9578-x)

@@ -73,3 +73,9 @@ Não. Ficar em silêncio total não é a orientação. O que ajuda é falar meno
 ### Posso cantar com nódulo?
 
 Depende do caso e do que o otorrino disser. Cantar exige técnica, e a voz cansada não aguenta forçar. Enquanto o exame não acontece, evite cantar forte ou por muito tempo.
+
+## Fontes
+
+- Mansuri B. e colaboradores. Cuidado sem cirurgia nos nódulos das pregas vocais, revisão de 21 estudos. Journal of Voice, 2018. [doi.org/10.1016/j.jvoice.2017.08.023](https://doi.org/10.1016/j.jvoice.2017.08.023)
+- Stachler R. J. e colaboradores. Diretriz americana sobre rouquidão, com a hora de examinar a laringe. Otolaryngology–Head and Neck Surgery, 2018. [doi.org/10.1177/0194599817751030](https://doi.org/10.1177/0194599817751030)
+- Sociedade Brasileira de Fonoaudiologia. Respostas para perguntas frequentes na área de voz. [sbfa.org.br](https://www.sbfa.org.br/2025/arquivos/faqs/faq_voz.pdf)

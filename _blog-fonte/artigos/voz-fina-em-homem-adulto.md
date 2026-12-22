@@ -5,6 +5,7 @@ descricao: Passou da adolescência e a voz continua fina? Veja por que isso acon
 palavra_chave: voz fina em homem
 categoria: Voz
 data: 2026-12-10
+atualizado: 2026-12-22
 resumo: A laringe cresceu, mas a voz continuou fina. Entenda por que isso acontece, o sinal da tosse e como funciona o trabalho com fono.
 ---
 
@@ -82,3 +83,7 @@ A testosterona age no crescimento da laringe. Se a laringe já é adulta e os ex
 ### Voz grossa é grave ou aguda?
 
 Voz grossa é a voz grave, de som mais baixo. Voz fina é a voz aguda, de som mais alto.
+
+## Fontes
+
+- Adabi Mohazzab F. Z. e colaboradores. Trabalho de voz no falsete depois da mudança de voz, revisão de estudos. Journal of Voice, 2026. [doi.org/10.1016/j.jvoice.2026.04.026](https://doi.org/10.1016/j.jvoice.2026.04.026)

@@ -80,3 +80,7 @@ Se ela consegue tossir ou falar, incentive a tosse e fique por perto. Se não co
 
 ### Preciso de exame para descobrir a causa?
 Às vezes sim. O médico pode pedir a videofluoroscopia ou a videoendoscopia da deglutição, exames que mostram como a comida passa. O fono avalia a refeição, orienta a família e acompanha a evolução.
+
+## Fontes
+
+- Steele C. M. e colaboradores. Consistência dos líquidos e segurança ao engolir, revisão de estudos. Dysphagia, 2015. [doi.org/10.1007/s00455-014-9578-x](https://doi.org/10.1007/s00455-014-9578-x)

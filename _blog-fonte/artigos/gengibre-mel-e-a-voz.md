@@ -76,3 +76,8 @@ Pode ser uma sensação agradável antes de cantar, mas não substitui o aquecim
 
 ### Preciso parar de tomar água gelada?
 Não necessariamente. Ela refresca, mas não é o que decide o estado da voz. O que pesa é a quantidade de água ao longo do dia, o descanso e o jeito de falar. Se a água gelada incomoda os dentes ou a garganta, a temperatura ambiente também funciona bem.
+
+## Fontes
+
+- Alves M. e colaboradores. Hidratação e qualidade da voz em adultos, revisão de estudos. Journal of Voice, 2019. [doi.org/10.1016/j.jvoice.2017.10.001](https://doi.org/10.1016/j.jvoice.2017.10.001)
+- Sociedade Brasileira de Fonoaudiologia. Respostas para perguntas frequentes na área de voz. [sbfa.org.br](https://www.sbfa.org.br/2025/arquivos/faqs/faq_voz.pdf)

@@ -79,3 +79,8 @@ Depende de cada pessoa e de quanto a voz foi forçada. Se ela volta com poucos d
 ### Posso cantar no louvor com a voz cansada?
 
 O ideal é não forçar. Cantar com a voz cansada aumenta o esforço das pregas. Se a voz estiver no limite, prefira cantar em volume baixo e deixar o microfone fazer o trabalho.
+
+## Fontes
+
+- Alves M. e colaboradores. Hidratação e qualidade da voz em adultos, revisão de estudos. Journal of Voice, 2019. [doi.org/10.1016/j.jvoice.2017.10.001](https://doi.org/10.1016/j.jvoice.2017.10.001)
+- Sociedade Brasileira de Fonoaudiologia. Respostas para perguntas frequentes na área de voz. [sbfa.org.br](https://www.sbfa.org.br/2025/arquivos/faqs/faq_voz.pdf)

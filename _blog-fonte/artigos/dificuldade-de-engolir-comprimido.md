@@ -29,7 +29,7 @@ Muitas vezes, mais de um fator se soma. Um comprimido grande, com a boca seca e 
 
 Sente-se bem reta. Depois, incline a cabeça levemente para frente, com o queixo um pouco para baixo. Só então coloque o comprimido na boca e engula com um gole de água.
 
-Com o queixo um pouco para baixo, a passagem costuma ficar mais fácil e o caminho do ar fica mais protegido. Se você não tosse nem se engasga com líquido, um gole de água antes costuma ajudar a conduzir. Quem se engasga com água não deve tentar isso e precisa de avaliação. Se, mesmo com a postura certa, o comprimido continuar travando, não insista com goles grandes de água nem com repetidas tentativas. Isso aumenta o risco de engasgo e não ajuda.
+Com o queixo um pouco para baixo, a passagem fica mais fácil para muita gente. Se você não tosse nem se engasga com líquido, um gole de água antes costuma ajudar a conduzir. Quem se engasga com água não deve tentar isso e precisa de avaliação. Se, mesmo com a postura certa, o comprimido continuar travando, não insista com goles grandes de água nem com repetidas tentativas. Isso aumenta o risco de engasgo e não ajuda.
 
 ## Comprimido com alimento: só com liberação
 
@@ -73,3 +73,7 @@ Depende. Um gole pequeno costuma ajudar quem não tosse com líquido. Quem se en
 
 ### Quem decide a forma de tomar o remédio?
 O médico ou o farmacêutico. Eles sabem se o remédio pode ser partido, aberto ou misturado com alimento. Leve essa dúvida para a consulta ou para a farmácia. Na farmácia, o farmacêutico pode orientar sobre a forma correta de tomar cada remédio.
+
+## Fontes
+
+- Schiele J. T. e colaboradores. Duas técnicas para facilitar engolir comprimidos e cápsulas, estudo com 151 adultos. Annals of Family Medicine, 2014. [doi.org/10.1370/afm.1693](https://doi.org/10.1370/afm.1693)

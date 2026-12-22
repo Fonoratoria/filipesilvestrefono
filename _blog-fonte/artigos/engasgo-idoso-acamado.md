@@ -5,6 +5,7 @@ descricao: Idoso acamado engasgando na hora de comer ou de tomar remédio? Veja 
 palavra_chave: engasgo idoso acamado
 categoria: Disfagia
 data: 2026-12-03
+atualizado: 2026-12-22
 resumo: Engasgo em quem passa o dia na cama pede cuidados especiais. Veja a posição para comer, a limpeza da boca e quando chamar ajuda.
 ---
 
@@ -62,3 +63,7 @@ Ajuda muitas pessoas, mas a consistência certa muda de um caso para outro, e a 
 ### A fono atende quem não sai da cama?
 
 Sim. Em Anápolis, o atendimento é em casa, no quarto da pessoa se for preciso.
+
+## Fontes
+
+- Cao Y. e colaboradores. Cuidado com a boca e pneumonia em casas de idosos: o que já se sabe e o que falta provar, revisão Cochrane. Cochrane Database of Systematic Reviews, 2022. [doi.org/10.1002/14651858.CD012416.pub3](https://doi.org/10.1002/14651858.CD012416.pub3)

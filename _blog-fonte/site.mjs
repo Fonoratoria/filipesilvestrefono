@@ -60,8 +60,8 @@ const CSS = `/* blog.css — GERADO pelo _blog-fonte/site.mjs (não editar aqui)
   .artigo{padding-top:36px}
   .cta-meio{padding:32px}
   .destaque{padding:24px 28px}
-  .lista-textos{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}
-  .lista-textos.tres{grid-template-columns:repeat(3,1fr);column-gap:40px}
+  .lista-textos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:56px}
+  .lista-textos.tres{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:40px}
 }
 `;
 

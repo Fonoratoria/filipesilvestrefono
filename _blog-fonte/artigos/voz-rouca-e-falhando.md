@@ -5,6 +5,7 @@ descricao: A voz sai rouca e falha no meio da frase? Veja as causas mais comuns,
 palavra_chave: voz rouca e falhando
 categoria: Voz
 data: 2026-12-03
+atualizado: 2026-12-22
 resumo: Voz rouca que falha no meio da frase é sinal de que as pregas vocais estão com dificuldade de vibrar. Veja causas e cuidados.
 ---
 
@@ -65,3 +66,8 @@ Pode ajudar, desde que seja o exercício certo para o seu caso. Feito com força
 ### Gengibre ou mel ajudam na voz falhando?
 
 Podem aliviar a garganta, mas não chegam às pregas vocais. O texto sobre [gengibre, mel e a voz](/blog/gengibre-mel-e-a-voz/) explica por quê.
+
+## Fontes
+
+- Sociedade Brasileira de Fonoaudiologia. Respostas para perguntas frequentes na área de voz. [sbfa.org.br](https://www.sbfa.org.br/2025/arquivos/faqs/faq_voz.pdf)
+- Stachler R. J. e colaboradores. Diretriz americana sobre rouquidão, com a hora de examinar a laringe. Otolaryngology–Head and Neck Surgery, 2018. [doi.org/10.1177/0194599817751030](https://doi.org/10.1177/0194599817751030)

@@ -5,6 +5,7 @@ descricao: Engasgo, tosse ao comer ou comida que parece parar na garganta? Veja 
 palavra_chave: dificuldade para engolir
 categoria: Disfagia
 data: 2026-12-03
+atualizado: 2026-12-22
 resumo: Engasgo, tosse ao comer, comida parada na garganta. Veja as causas mais comuns, os sinais que não podem esperar e como a avaliação funciona.
 ---
 
@@ -82,3 +83,7 @@ No atendimento particular, não. Quando aparece suspeita de outra doença, eu en
 ### Você atende em casa?
 
 Sim, em Anápolis o atendimento é em casa. Assim eu avalio com a comida, os talheres e a rotina da própria família.
+
+## Fontes
+
+- Mari A. e colaboradores. Recomendações europeias sobre dificuldade para engolir na garganta e no esôfago. United European Gastroenterology Journal, 2025. [doi.org/10.1002/ueg2.70062](https://doi.org/10.1002/ueg2.70062)

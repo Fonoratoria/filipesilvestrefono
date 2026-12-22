@@ -75,3 +75,7 @@ Não. Oferecer líquido para testar pode levar à aspiração, e ela pode aconte
 
 ### A fono consegue reduzir esse risco?
 Pode ajudar bastante no cuidado do dia a dia, com postura, ritmo, consistência e orientação para a família. Cada pessoa precisa de um plano próprio, e o acompanhamento junto com o médico faz parte dele.
+
+## Fontes
+
+- Cao Y. e colaboradores. Cuidado com a boca e pneumonia em casas de idosos: o que já se sabe e o que falta provar, revisão Cochrane. Cochrane Database of Systematic Reviews, 2022. [doi.org/10.1002/14651858.CD012416.pub3](https://doi.org/10.1002/14651858.CD012416.pub3)

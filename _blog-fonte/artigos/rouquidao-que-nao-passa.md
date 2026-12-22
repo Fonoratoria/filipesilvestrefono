@@ -72,3 +72,8 @@ Quando a rouquidão passa de 15 dias ou vem com algum sinal de alerta, o ideal �
 ### Você atende fora de Anápolis?
 
 Sim, online, para quem mora em outra cidade. Em Anápolis, o atendimento é em casa. Nos dois casos, a primeira conversa é sobre a sua voz e a sua rotina.
+
+## Fontes
+
+- Sociedade Brasileira de Fonoaudiologia. Respostas para perguntas frequentes na área de voz. [sbfa.org.br](https://www.sbfa.org.br/2025/arquivos/faqs/faq_voz.pdf)
+- Stachler R. J. e colaboradores. Diretriz americana sobre rouquidão, com a hora de examinar a laringe. Otolaryngology–Head and Neck Surgery, 2018. [doi.org/10.1177/0194599817751030](https://doi.org/10.1177/0194599817751030)

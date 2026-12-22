@@ -73,3 +73,7 @@ Quando o pigarro dura mais de 15 dias, ou vem com rouquidão, vale procurar um o
 
 ### A fonoaudiologia ajuda no pigarro?
 Pode ajudar bastante no dia a dia. A fono observa o jeito de usar a voz, ensina trocas que diminuem a irritação e orienta a rotina. Cada caso é diferente, e o acompanhamento junto com o médico faz parte do plano.
+
+## Fontes
+
+- Yadlapati R. e colaboradores. Consenso sobre sintomas de garganta e refluxo. American Journal of Gastroenterology, 2026. [doi.org/10.14309/ajg.0000000000003482](https://doi.org/10.14309/ajg.0000000000003482)

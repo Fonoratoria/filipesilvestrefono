@@ -5,6 +5,7 @@ descricao: Acorda engasgado com a própria saliva, tossindo ou sem conseguir pux
 palavra_chave: engasgar com a saliva dormindo
 categoria: Disfagia
 data: 2026-12-17
+atualizado: 2026-12-22
 resumo: Acordar engasgado com a saliva assusta. Veja o que pode estar por trás, o que fazer na hora e os sinais que pedem avaliação.
 ---
 
@@ -69,3 +70,8 @@ Pode ter ligação. Ronco alto, pausas na respiração percebidas por quem dorme
 ### Idoso que engasga com saliva à noite precisa de fono?
 
 Se o engasgo também aparece nas refeições ou durante o dia, sim. Vale avaliar a deglutição antes que apareça uma pneumonia.
+
+## Fontes
+
+- Thurnheer R. e colaboradores. Espasmo da laringe durante o sono, estudo com 10 pessoas. European Respiratory Journal, 1997. [doi.org/10.1183/09031936.97.10092084](https://doi.org/10.1183/09031936.97.10092084)
+- Katz P. O. e colaboradores. Diretriz americana sobre refluxo. American Journal of Gastroenterology, 2022. [doi.org/10.14309/ajg.0000000000001538](https://doi.org/10.14309/ajg.0000000000001538)

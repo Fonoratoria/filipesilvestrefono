@@ -5,6 +5,7 @@ descricao: Tossir ao beber água pode ser sinal de que o líquido vai para o cam
 palavra_chave: tosse ao beber água
 categoria: Disfagia
 data: 2026-12-03
+atualizado: 2026-12-22
 resumo: Tossir com água de vez em quando acontece. Tossir sempre, não. Entenda o que esse sinal mostra e o que fazer em casa.
 ---
 
@@ -63,3 +64,7 @@ Pode contribuir, quando o líquido vai para o pulmão com frequência. Nem toda 
 ### Tosse ao beber é sempre problema de deglutição?
 
 Nem sempre. Pressa, conversa durante o gole ou uma gripe também causam tosse. O sinal de alerta é a tosse que se repete quase todo dia.
+
+## Fontes
+
+- Steele C. M. e colaboradores. Consistência dos líquidos e segurança ao engolir, revisão de estudos. Dysphagia, 2015. [doi.org/10.1007/s00455-014-9578-x](https://doi.org/10.1007/s00455-014-9578-x)
