@@ -44,10 +44,10 @@ O fonoaudiólogo avalia como a pessoa engole e trabalha o que dá pra treinar: e
 
 ## O que ajuda no dia a dia
 
-- Manter os lábios fechados quando não está falando nem comendo.
-- Engolir de propósito de tempos em tempos. Um lembrete no celular pode ajudar quem esquece.
 - Dormir com a cabeceira um pouco elevada, se o engasgo aparece deitado.
 - Escovar dentes e língua todo dia. Saliva limpa é mais segura se for para o lugar errado.
+
+Exercício e treino de engolir ficam para depois da avaliação, porque mudam de pessoa para pessoa.
 
 Se a dificuldade também aparece com comida, leia sobre [dificuldade para engolir](/blog/dificuldade-para-engolir/).
 

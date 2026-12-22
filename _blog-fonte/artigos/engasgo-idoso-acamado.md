@@ -17,14 +17,14 @@ Para a família, a hora de comer vira tensão. Alguns cuidados simples costumam 
 
 - Nunca ofereça comida ou água com a pessoa deitada.
 - Eleve a cabeceira o máximo possível ou, se der, sente a pessoa na poltrona, com as costas bem apoiadas.
-- A cabeça fica alinhada com o corpo, nunca jogada para trás.
+- A cabeça fica apoiada e alinhada com o corpo.
 - Depois de comer, mantenha a pessoa sentada ou com a cabeceira elevada por cerca de 30 minutos.
 
 ## Na hora de comer
 
 - Só ofereça comida com a pessoa bem acordada. Sonolenta, não.
 - Colheradas pequenas, e a próxima só depois de engolir a anterior.
-- Quem ajuda fica sentado, na altura dos olhos da pessoa. Em pé, a pessoa levanta o queixo para olhar, e isso atrapalha o engolir.
+- Quem ajuda fica sentado, na altura dos olhos da pessoa. Assim ela não precisa olhar para cima enquanto come.
 - Ambiente calmo, sem TV alta nem conversa paralela.
 - Remédio: pergunte ao médico ou ao farmacêutico se pode ser triturado ou se existe outra forma. Alguns remédios não podem ser partidos. O texto sobre [dificuldade de engolir comprimido](/blog/dificuldade-de-engolir-comprimido/) explica os cuidados.
 

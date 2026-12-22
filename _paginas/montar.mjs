@@ -114,7 +114,7 @@ const home = pagina({
 <section class="secao" id="anapolis"><div class="caixa duas">
   <div>
     <h2>Fonoaudiólogo em Anápolis, para adultos e idosos</h2>
-    <p class="apoio">Muita gente acha que fono é só para criança. Voz rouca, engasgo e fala difícil em adulto também têm avaliação e acompanhamento.</p>
+    <p class="apoio">Muita gente acha que fono é só para criança. Voz rouca, engasgo e fala difícil em adulto também têm avaliação e acompanhamento. <a href="/blog/o-que-o-fonoaudiologo-avalia-no-adulto/">Veja o que o fono avalia no adulto</a>.</p>
     <p class="bairros">Vou até você em todos os bairros: Jundiaí, Centro, Anápolis City, Jardim das Américas, Cidade Universitária, Parque Brasília e condomínios.</p>
     <a class="seta" href="/blog/fonoaudiologo-em-casa-anapolis/">Como é o atendimento em casa</a>
   </div>
@@ -150,6 +150,7 @@ const voz = pagina({
   <p class="apoio">Toque no que parece com o seu caso.</p>
   <article class="area"><h3>Rouca ou falhando</h3><div>${sintomas([['rouquidao-que-nao-passa', 'Rouquidão que não passa'], ['voz-rouca-e-falhando', 'Voz rouca e falhando'], ['perda-de-voz-repentina', 'A voz sumiu de repente'], ['perda-parcial-da-voz', 'Voz fraca, com ar ou sem força'], ['pigarro-na-garganta', 'Pigarro que não para'], ['refluxo-e-rouquidao', 'Rouca pela manhã: refluxo?'], ['nodulo-nas-cordas-vocais', 'Nódulo (calo) nas cordas vocais'], ['polipo-nas-cordas-vocais', 'Pólipo nas cordas vocais']])}</div></article>
   <article class="area"><h3>De quem vive da voz</h3><div>${sintomas([['voz-cansada-de-quem-fala-o-dia-todo', 'Quem fala o dia todo no trabalho'], ['voz-de-professor', 'Professores'], ['voz-de-pastor-e-pregador', 'Pastores e pregadores'], ['voz-cansada-depois-de-cantar', 'Quem canta'], ['aquecimento-vocal', 'Aquecimento vocal'], ['como-melhorar-a-diccao', 'Dicção: falar mais claro']])}</div></article>
+  <article class="area"><h3>Faz mal para a voz?</h3><div>${sintomas([['ar-condicionado-faz-mal-para-a-voz', 'Ar-condicionado'], ['agua-gelada-faz-mal-para-a-voz', 'Água gelada e sorvete'], ['pastilha-para-garganta-e-a-voz', 'Pastilha para garganta'], ['cigarro-e-bebida-fazem-mal-para-a-voz', 'Cigarro e bebida alcoólica'], ['tempo-seco-em-anapolis-e-a-voz', 'Tempo seco em Anápolis'], ['gengibre-mel-e-a-voz', 'Gengibre e mel']])}</div></article>
   <article class="area"><h3>Que não combina com você</h3><div>${sintomas([['voz-fina-em-homem-adulto', 'Voz fina em homem adulto'], ['voz-mais-grossa', 'Deixar a voz mais grossa'], ['voz-anasalada', 'Voz anasalada']])}</div></article>
   <article class="area"><h3>Depois de uma doença, cirurgia ou com a idade</h3><div>${sintomas([['voz-do-idoso', 'Voz fraca ou trêmula do idoso'], ['voz-baixa-no-parkinson', 'Voz baixa no Parkinson'], ['voz-tremula', 'Voz trêmula'], ['voz-depois-da-cirurgia-de-tireoide', 'Depois da cirurgia de tireoide'], ['rouquidao-depois-da-intubacao', 'Depois da UTI e da intubação']])}</div></article>
 </div></section>
@@ -158,7 +159,7 @@ const voz = pagina({
   <div><h2>A avaliação da voz</h2><p class="apoio">Tudo em um atendimento só.</p><img class="foto-lado" style="--foco:30%" src="/foto-formacao.jpg" alt="Filipe Silvestre lendo um livro sobre voz" width="1192" height="1400" loading="lazy"></div>
   ${passos([
     ['Sua história', 'Quando começou, como você usa a voz no dia, o que já tentou, exames que já fez.'],
-    ['Escuta e gravação', 'Escuto a sua voz em várias tarefas e gravo com microfone profissional. O programa Voxmetria mede o que o ouvido sozinho não mede.'],
+    ['Escuta e gravação', 'Escuto a sua voz em várias tarefas e gravo com microfone profissional. O programa Voxmetria mede o que o ouvido sozinho não mede. <a href="/blog/avaliacao-acustica-da-voz/">O que é a avaliação acústica</a>.'],
     ['Explicação e primeiro exercício', 'Mostro o que apareceu, entrego o relatório completo e você já sai com um exercício feito para o seu caso.']])}
 </div></section>
 
@@ -206,14 +207,14 @@ const disfagia = pagina({
   <p class="apoio">Toque no que parece com o caso do seu familiar, ou com o seu.</p>
   <article class="area"><h3>Sinais ao comer e beber</h3><div>${sintomas([['tosse-ao-beber-agua', 'Tosse ao beber água'], ['engasgo-no-idoso', 'Idoso que engasga nas refeições'], ['dificuldade-para-engolir', 'Dificuldade para engolir'], ['dificuldade-para-engolir-a-saliva', 'Dificuldade para engolir a saliva'], ['engasgar-com-saliva-dormindo', 'Engasgo com a saliva dormindo'], ['dificuldade-de-engolir-comprimido', 'Comprimido que trava na garganta'], ['pneumonia-aspirativa', 'Pneumonia que volta']])}</div></article>
   <article class="area"><h3>Depois de uma doença ou internação</h3><div>${sintomas([['dificuldade-para-engolir-depois-do-avc', 'Engolir depois do AVC'], ['parkinson-demencia-e-engolir', 'Parkinson ou demência'], ['voltar-a-comer-depois-da-sonda', 'Voltar a comer depois da sonda'], ['engasgo-idoso-acamado', 'Quem está acamado']])}</div></article>
-  <article class="area"><h3>Cuidados em casa</h3><div>${sintomas([['espessante-para-liquidos', 'Espessante: como usar'], ['fonoaudiologo-em-casa-anapolis', 'Como é a visita em casa'], ['fonoaudiologo-pelo-plano-de-saude-reembolso', 'Plano de saúde e reembolso']])}</div></article>
+  <article class="area"><h3>Cuidados em casa</h3><div>${sintomas([['disfagia-em-anapolis', 'Quem procurar em Anápolis'], ['espessante-para-liquidos', 'Espessante: como usar'], ['fonoaudiologo-em-casa-anapolis', 'Como é a visita em casa'], ['fonoaudiologo-pelo-plano-de-saude-reembolso', 'Plano de saúde e reembolso']])}</div></article>
 </div></section>
 <section class="secao" id="como-funciona"><div class="caixa duas">
   <div><h2>A avaliação da deglutição</h2><p class="apoio">Em casa, na mesa da pessoa, com a comida e o copo que ela usa todo dia.</p><img class="foto-lado" style="--foco:68%" src="/foto-agendar.jpg" alt="Filipe mostra no tablet, para um paciente, como funciona a garganta" width="1050" height="1400" loading="lazy"></div>
   ${passos([
     ['A história e a rotina', 'Doenças, remédios, internações, o que a pessoa come, em que posição e quem ajuda.'],
     ['Avaliação clínica da deglutição', 'Observo a boca, a força, a tosse e como ela engole diferentes texturas, com segurança.'],
-    ['Plano e orientação da família', 'Vocês recebem o relatório, os ajustes de postura e de consistência e os exercícios. Quando ajuda, uso recursos como eletroestimulação e bandagem elástica.']])}
+    ['Plano e orientação da família', 'Vocês recebem o relatório e os ajustes de postura e de consistência. Nas sessões entram exercícios, técnicas e manobras de deglutição. Quando indicado, uso também eletroestimulação (TENS e FES), estimulação tátil-vibratória, bandagem elástica e técnicas para fortalecer a tosse.']])}
 </div></section>
 <section class="secao" id="casos-reais"><div class="caixa duas">
   <div class="fita uma" style="margin:0;padding:0">${VIDEOS.canto}</div>

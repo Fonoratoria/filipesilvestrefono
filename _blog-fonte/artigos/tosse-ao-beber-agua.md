@@ -39,7 +39,6 @@ Anote em quais bebidas a tosse aparece e em que hora do dia. Essas anotações a
 
 - Beba sentado, com as costas retas.
 - Goles pequenos, um de cada vez, sem pressa.
-- Não jogue a cabeça para trás para terminar o copo. Um copo mais cheio evita esse movimento.
 - Evite falar ou rir com líquido na boca.
 - Não comece espessante por conta própria. A consistência certa depende da avaliação.
 

@@ -47,10 +47,6 @@ Ajuda, com um limite que vale saber. Treinar palavras em folhas ou aplicativo me
 
 Na prática, eu escolho com a família palavras que fazem falta naquela casa: nomes dos netos, o remédio, o time, a comida preferida. E treino junto quem convive com a pessoa.
 
-## Cuide também do humor
-
-A afasia isola. Cerca de uma em cada três pessoas com afasia tem depressão, e nem sempre ela consegue contar. Fique de olho em choro frequente, irritação, sono ruim, recusa de comida ou desinteresse por tudo. Se aparecer, converse com o médico que acompanha.
-
 ## Quando procurar um fono
 
 - A fala mudou depois do AVC e ainda não houve avaliação.
@@ -80,4 +76,3 @@ Não há motivo para esconder esses apoios. As diretrizes mandam oferecer recurs
 
 - Simmons-Mackie N. e colaboradores. Treino de quem conversa com a pessoa com afasia, revisão de estudos. Archives of Physical Medicine and Rehabilitation, 2016. [doi.org/10.1016/j.apmr.2016.03.023](https://doi.org/10.1016/j.apmr.2016.03.023)
 - Richards e colaboradores. Diretriz de reabilitação do AVC em adultos, AHA/ASA. Stroke, 2026. [doi.org/10.1161/STR.0000000000000536](https://doi.org/10.1161/STR.0000000000000536)
-- Vogel-Eyny e colaboradores. Depressão em pessoas com afasia, análise de 16 estudos. BMC Neurology, 2025. [doi.org/10.1186/s12883-025-04570-1](https://doi.org/10.1186/s12883-025-04570-1)

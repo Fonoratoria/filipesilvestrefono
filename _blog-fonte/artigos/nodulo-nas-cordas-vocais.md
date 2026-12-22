@@ -20,13 +20,24 @@ As pregas vocais se encontram e batem uma na outra a cada vez que você fala ou 
 
 Por causa desse atrito, os nódulos costumam aparecer dos dois lados das pregas. Eles costumam aparecer em quem usa a voz muito e com força, como professores, pastores, cantores, vendedores e atendentes de telefone. Quem usa a voz de forma inadequada, mesmo sem uma rotina pesada, também pode ter o problema. Se você dá aula, vale ler [voz de professor](/blog/voz-de-professor/).
 
+## Calo, nódulo, pólipo, cisto e inchaço: é tudo a mesma coisa?
+
+Não. Calo é o nome popular do nódulo. Os outros são diferentes, e a voz pode ficar parecida em todos:
+
+- **Nódulo (calo):** engrossamento, quase sempre dos dois lados, ligado ao atrito repetido.
+- **Pólipo:** uma bolinha, em geral de um lado só. Às vezes aparece depois de um grito ou de um esforço grande.
+- **Cisto:** uma pequena bolsa por dentro da prega vocal.
+- **Edema de Reinke:** inchaço das pregas, muito ligado ao [cigarro](/blog/cigarro-e-bebida-fazem-mal-para-a-voz/). A voz fica grossa.
+
+De fora, ninguém separa um do outro só ouvindo, nem o fono. É o exame da laringe que mostra.
+
 ## Sintomas e como o diagnóstico é feito
 
 Os sinais mais comuns são a voz rouca ou com ar, o cansaço para falar, a voz que falha no meio de uma frase e a dificuldade para alcançar as notas mais agudas. Muita gente também sente vontade de pigarrear o tempo todo.
 
 Nesses casos, a voz costuma ficar mais leve depois de um descanso e volta a cansar quando o uso volta a ser intenso. Esse padrão ajuda a entender o quadro, mas não substitui o exame.
 
-O diagnóstico é feito pelo otorrino, com a laringoscopia ou a videolaringoscopia, que mostram a laringe por dentro. Depois, a avaliação com o fonoaudiólogo mostra como a voz é usada no dia a dia. Nessa avaliação, eu também faço análise acústica da voz no computador, com o programa Voxmetria. Se a alteração for de um lado só, o caso pode ser outro, como o [pólipo nas cordas vocais](/blog/polipo-nas-cordas-vocais/).
+O diagnóstico é feito pelo otorrino, com a laringoscopia ou a videolaringoscopia, que mostram a laringe por dentro. Depois, a avaliação com o fonoaudiólogo mostra como a voz é usada no dia a dia. Nessa avaliação, eu também faço a [avaliação acústica da voz](/blog/avaliacao-acustica-da-voz/), no computador, com o programa Voxmetria. Se a alteração for de um lado só, o caso pode ser outro, como o [pólipo nas cordas vocais](/blog/polipo-nas-cordas-vocais/).
 
 ## Pode virar câncer?
 
@@ -59,6 +70,10 @@ Nada disso significa, sozinho, que é grave. Significa que é hora de olhar a la
 
 ## Perguntas frequentes
 
+### Calo na corda vocal e nódulo são a mesma coisa?
+
+São. Calo é o jeito popular de falar, e nódulo é o nome que aparece no laudo do otorrino.
+
 ### Dá para tratar nódulo sem cirurgia?
 
 Muitas vezes, o primeiro passo é o trabalho com o fono e a mudança no uso da voz. Não dá para prometer nada antes do exame e da avaliação. Quem decide o caminho é o otorrino, junto com o fono.
@@ -77,6 +92,7 @@ Depende do caso e do que o otorrino disser. Cantar exige técnica, e a voz cansa
 
 ## Fontes
 
+- Naunheim M. R. e Carroll T. L. Lesões benignas das pregas vocais: nomes, causas e exame. Current Opinion in Otolaryngology & Head and Neck Surgery, 2017. [doi.org/10.1097/MOO.0000000000000408](https://doi.org/10.1097/MOO.0000000000000408)
 - Mansuri B. e colaboradores. Cuidado sem cirurgia nos nódulos das pregas vocais, revisão de 21 estudos. Journal of Voice, 2018. [doi.org/10.1016/j.jvoice.2017.08.023](https://doi.org/10.1016/j.jvoice.2017.08.023)
 - Stachler R. J. e colaboradores. Diretriz americana sobre rouquidão, com a hora de examinar a laringe. Otolaryngology–Head and Neck Surgery, 2018. [doi.org/10.1177/0194599817751030](https://doi.org/10.1177/0194599817751030)
 - Sociedade Brasileira de Fonoaudiologia. Respostas para perguntas frequentes na área de voz. [sbfa.org.br](https://www.sbfa.org.br/2025/arquivos/faqs/faq_voz.pdf)

@@ -36,15 +36,15 @@ Estas são as práticas que mais pesam para a voz no dia a dia:
 - **Pouca gritaria.** Gritar, falar alto em ambiente barulhento ou cantar sem aquecer sobrecarrega a voz.
 - **Aquecimento antes de usar a voz com força.** A rotina completa está em [aquecimento vocal](/blog/aquecimento-vocal/).
 
-Cigarro e álcool ressecam e irritam a mucosa. Por isso pesam contra a voz, mesmo quando a pessoa sente alívio logo depois de uma bebida ou de um chá.
+Cigarro e álcool irritam a laringe e pesam contra a voz. Expliquei o porquê em [cigarro, bebida e a voz](/blog/cigarro-e-bebida-fazem-mal-para-a-voz/).
 
-Outro ponto que passa despercebido é o ar seco, seja de casa, seja do ar-condicionado. Quando o ar está muito seco, a mucosa perde umidade, e a garganta responde com pigarro e sensação de arranhado. Um copo de água por perto e pausas ao longo do dia ajudam a manter o conforto.
+Outro ponto que passa despercebido é o ar seco, seja de casa, seja do [ar-condicionado](/blog/ar-condicionado-faz-mal-para-a-voz/). Quando o ar está muito seco, a mucosa perde umidade, e a garganta responde com pigarro e sensação de arranhado. Um copo de água por perto e pausas ao longo do dia ajudam a manter o conforto.
 
 ## Os mitos mais repetidos
 
 - **Cochichar poupa a voz.** Não poupa: o cochicho força as pregas mais do que a fala normal.
-- **Água gelada estraga a voz.** Não há motivo para cortar a água gelada. Ela refresca, mas não decide o estado da voz. O que pesa é a quantidade de água que você bebe no dia.
-- **Pastilha faz a voz voltar de uma vez.** Ela alivia a garganta por um tempo, e só.
+- **Água gelada estraga a voz.** Não há estudo que mostre isso, a não ser que você seja sensível ao frio. Veja [água gelada e a voz](/blog/agua-gelada-faz-mal-para-a-voz/).
+- **Pastilha faz a voz voltar de uma vez.** Ela alivia a garganta por um tempo, e a que tem anestésico pede cuidado. Veja [pastilha e a voz](/blog/pastilha-para-garganta-e-a-voz/).
 
 Nenhuma dessas receitas é vilã. Elas só não sustentam a voz sozinhas.
 
