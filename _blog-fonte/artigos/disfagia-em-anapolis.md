@@ -48,7 +48,7 @@ Vale anotar os engasgos por uma semana: dia, comida e o que aconteceu. Esse pape
 
 ## Como eu avalio
 
-Vou até a casa, em todos os bairros de Anápolis. Vejo a pessoa na mesa dela, com a comida, o copo e a cadeira de todo dia. Observo como ela engole, converso com quem cuida e deixo as orientações por escrito.
+Vou até a casa, em todos os bairros de Anápolis. Vejo a pessoa na mesa dela, com a comida, o copo e a cadeira de todo dia. Observo como ela engole, converso com quem cuida e oriento a família.
 
 Sou pós-graduado em disfagia e trabalho junto com o médico que acompanha a pessoa. Quando o caso pede exame com imagem, eu explico qual é e por quê. Veja [como é a visita em casa](/blog/fonoaudiologo-em-casa-anapolis/) e a [página de disfagia](/disfagia.html).
 

@@ -90,7 +90,7 @@ const home = pagina({
   ${passos([
     ['Você me chama no WhatsApp', 'Conta o que está sentindo, ou o que acontece com seu familiar. A gente combina o dia e o lugar: sua casa, o consultório ou uma chamada de vídeo.'],
     ['Eu avalio', 'Ouço sua história e faço os testes. Na voz, gravo com microfone profissional e analiso no computador, com o programa Voxmetria. Na deglutição, observo como a pessoa come e bebe.'],
-    ['Você sai com um caminho', 'Explico o que encontrei em palavras simples, entrego um relatório e já ensino o primeiro exercício ou cuidado.']])}
+    ['Você recebe um caminho', 'Explico o que encontrei em palavras simples, entrego o relatório e combinamos os próximos passos.']])}
 </div></section>
 
 <section class="secao clara" id="triagem"><div class="caixa duas">
@@ -156,11 +156,11 @@ const voz = pagina({
 </div></section>
 
 <section class="secao" id="como-funciona"><div class="caixa duas">
-  <div><h2>A avaliação da voz</h2><p class="apoio">Tudo em um atendimento só.</p><img class="foto-lado" style="--foco:30%" src="/foto-formacao.jpg" alt="Filipe Silvestre lendo um livro sobre voz" width="1192" height="1400" loading="lazy"></div>
+  <div><h2>A avaliação da voz</h2><p class="apoio">É uma avaliação só, em duas partes. Você paga uma vez.</p><img class="foto-lado" style="--foco:30%" src="/foto-formacao.jpg" alt="Filipe Silvestre lendo um livro sobre voz" width="1192" height="1400" loading="lazy"></div>
   ${passos([
-    ['Sua história', 'Quando começou, como você usa a voz no dia, o que já tentou, exames que já fez.'],
-    ['Escuta e gravação', 'Escuto a sua voz em várias tarefas e gravo com microfone profissional. O programa Voxmetria mede o que o ouvido sozinho não mede. <a href="/blog/avaliacao-acustica-da-voz/">O que é a avaliação acústica</a>.'],
-    ['Explicação e primeiro exercício', 'Mostro o que apareceu, entrego o relatório completo e você já sai com um exercício feito para o seu caso.']])}
+    ['Primeira parte: sua história', 'Quando começou, como você usa a voz no dia, o que já tentou, exames que já fez.'],
+    ['Primeira parte: escuta e gravação', 'Escuto a sua voz em várias tarefas e gravo com microfone profissional. O programa Voxmetria mede o que o ouvido sozinho não mede. <a href="/blog/avaliacao-acustica-da-voz/">O que é a avaliação acústica</a>.'],
+    ['Segunda parte: explicação e relatório', 'Em outro dia, mostro o que apareceu, entrego o relatório completo e combinamos o plano para o seu caso.']])}
 </div></section>
 
 <section class="secao" id="casos-reais">
@@ -332,7 +332,7 @@ const vozOnline = pagina({
   <h2>Perguntas sobre o online</h2>
   ${perguntas([
     ['Dá para fazer pelo celular?', 'Dá. Apoie o celular na altura do rosto, use fone de ouvido e escolha um lugar sem eco e sem barulho.'],
-    ['Recebo relatório e nota fiscal?', 'Sim, os dois. O atendimento é particular, e com a nota você pode <a href="/blog/fonoaudiologo-pelo-plano-de-saude-reembolso/">pedir reembolso ao seu plano</a>, se o contrato tiver.'],
+    ['Recebo relatório e nota fiscal?', 'Sim, os dois. O relatório sai na segunda parte da avaliação. O atendimento é particular, e com a nota você pode <a href="/blog/fonoaudiologo-pelo-plano-de-saude-reembolso/">pedir reembolso ao seu plano</a>, se o contrato tiver.'],
     ['Moro em Anápolis. Posso escolher o online?', 'Pode, e pode misturar: avaliação em casa ou no consultório e os retornos por vídeo. <a href="/voz.html">Veja a página de voz</a>.'],
     ['Quem é o fono?', 'Eu mesmo, Filipe Silvestre, do primeiro ao último encontro. Meu título de Especialista em Voz está no <a href="' + CONSELHO + '" target="_blank" rel="noopener">cadastro do Conselho Federal</a>.']])}
 </div></section>`,

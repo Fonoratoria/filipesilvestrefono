@@ -36,7 +36,7 @@ Os números também não falam sozinhos. Cansaço, gripe, barulho na sala e até
 2. **Escuta.** Você fala, lê e conta números enquanto eu presto atenção na qualidade da voz.
 3. **Gravação.** Você segura um "a" e um "i", fala uma frase e lê um trecho curto, com microfone profissional, em lugar silencioso.
 4. **Medida.** Eu uso o programa Voxmetria para analisar a gravação.
-5. **Explicação.** Mostro o que apareceu, em palavras simples, e entrego por escrito.
+5. **Explicação.** Na segunda parte da avaliação, em outro dia, mostro o que apareceu em palavras simples e entrego o relatório.
 
 A gravação fica guardada como retrato daquele dia. Mais para a frente, dá para gravar de novo do mesmo jeito e comparar.
 
@@ -72,9 +72,9 @@ Não. O otorrino olha a laringe e dá o diagnóstico. O fono avalia como a voz f
 
 Venha descansado, se der, e evite gritar no dia anterior. Leve os exames que já tiver e a lista dos remédios que usa.
 
-### Saio com alguma coisa por escrito?
+### Recebo um relatório?
 
-Sim. Você recebe um relatório, que pode mostrar ao seu médico.
+Sim, na segunda parte da avaliação. É uma avaliação só, em dois encontros, e você paga uma vez. O relatório você pode mostrar ao seu médico.
 
 ## Fontes
 

@@ -34,7 +34,7 @@ Procure o médico sem esperar se houver falta de ar, sangue ao tossir, caroço n
 
 1. **Conversa.** Seu trabalho, sua rotina, o que você já tentou.
 2. **Avaliação.** Escuto e gravo a sua voz com microfone profissional, e meço no computador. Veja [avaliação acústica da voz](/blog/avaliacao-acustica-da-voz/).
-3. **Plano.** Exercícios escolhidos para o seu caso e ajustes que cabem no seu dia.
+3. **Explicação e plano.** Na segunda parte da avaliação, em outro dia, mostro o que apareceu, entrego o relatório e combinamos o plano. As duas partes são uma avaliação só, paga uma vez.
 
 Pode ser em casa, em qualquer bairro de Anápolis, no consultório ou por vídeo, de segunda a sexta, das 8h às 18h.
 
