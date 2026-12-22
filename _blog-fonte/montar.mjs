@@ -1,10 +1,10 @@
 // =====================================================================================
 //  MONTAR O BLOG — transforma os textos de `_blog-fonte/artigos/*.md` em páginas prontas.
-//  Criado em 08/10/2026. O MESMO arquivo mora no site da clínica e no site do Balbuu;
-//  o que muda de um site pro outro (visual, menu, medição, chamada) mora no `site.mjs` ao lado.
+//  Criado em 08/10/2026. Nasceu igual ao do site do Balbuu
+//  (22/12/2026: aqui ganhou "## Fontes" e `atualizado:`); o que muda de um site pro outro (visual, menu, medição, chamada) mora no `site.mjs` ao lado.
 //
 //  Uso (na pasta do site):   node _blog-fonte/montar.mjs
-//  Gera:  blog/index.html · blog/<slug>/index.html · blog/blog.css · blog/feed.xml
+//  Gera:  blog/index.html · blog/<slug>/index.html · blog/feed.xml
 //         e reescreve SÓ as linhas /blog/ do sitemap.xml (o resto do sitemap fica como está).
 //
 //  ⛔ Não editar as páginas de `blog/` à mão: a próxima montagem apaga. Muda o .md ou o site.mjs.
@@ -35,7 +35,6 @@ function slugify(t) {
 }
 const MESES = ['janeiro', 'fevereiro', 'março', 'abril', 'maio', 'junho', 'julho', 'agosto', 'setembro', 'outubro', 'novembro', 'dezembro'];
 function dataExtenso(iso) { const [a, m, d] = iso.split('-').map(Number); return `${d} de ${MESES[m - 1]} de ${a}`; }
-const jsonLd = (obj) => `<script type="application/ld+json">${JSON.stringify(obj).replace(/</g, '\\u003c')}</script>`;
 
 // ---------- ler os artigos ----------
 function lerArtigo(arq) {
@@ -55,6 +54,7 @@ function lerArtigo(arq) {
   }
   meta.titulo_seo = meta.titulo_seo || meta.titulo;
   meta.data = meta.data || site.dataPadrao;
+  meta.atualizado = meta.atualizado || meta.data; // só quando o CONTEÚDO mudou de verdade
   return meta;
 }
 
@@ -117,6 +117,9 @@ function tokens(md, art) {
 
 function montarCorpo(art) {
   const tk = tokens(art.corpoMd, art);
+  // "## Fontes" (último bloco do .md) sai do corpo e ganha seção própria
+  const iFontes = tk.findIndex((x) => x.t === 'h' && /^fontes$/i.test(x.txt));
+  const fontes = iFontes < 0 ? '' : tk.splice(iFontes).slice(1).map((x) => x.html).join('');
   const ids = new Set();
   const idUnico = (txt) => { let b = slugify(txt) || 'secao', id = b, n = 2; while (ids.has(id)) id = `${b}-${n++}`; ids.add(id); return id; };
   const ehFaq = (x) => x.t === 'h' && x.nivel === 2 && /perguntas frequentes/i.test(x.txt);
@@ -171,7 +174,7 @@ function montarCorpo(art) {
 
   const textoTodo = tk.map((x) => (x.t === 'h' ? x.txt : x.texto)).join(' ');
   const palavras = textoTodo.split(/\s+/).filter(Boolean).length;
-  return { html: partes.join('\n') + '\n' + faqHtml, faq, palavras, textoTodo };
+  return { html: partes.join('\n') + '\n' + faqHtml, faq, fontes, palavras, textoTodo };
 }
 
 // ---------- conferências (compliance + links) ----------
@@ -215,6 +218,7 @@ for (const art of artigos) {
   art.url = `${site.dominio}/blog/${art.slug}/`;
   art.minutos = Math.max(2, Math.round(art.corpo.palavras / 200));
   art.dataExtenso = dataExtenso(art.data);
+  art.atualizadoExtenso = dataExtenso(art.atualizado);
   art.capa = fs.existsSync(path.join(DIR_BLOG, art.slug, 'capa.jpg')) ? `${site.dominio}/blog/${art.slug}/capa.jpg` : site.capaPadrao;
   art.temCapa = art.capa !== site.capaPadrao;
   conferir(art, art.corpo, slugs);
@@ -228,14 +232,14 @@ if (erros.length) {
 
 fs.mkdirSync(DIR_BLOG, { recursive: true });
 
-// relacionados: mesma categoria, os próximos na ordem (dá a volta)
+// relacionados: primeiro os textos que citam este (assunto vizinho de verdade), depois os próximos da mesma categoria
 function relacionados(art) {
   const mesma = artigos.filter((a) => a.categoria === art.categoria);
   const i = mesma.indexOf(art);
-  const lista = [];
+  const lista = artigos.filter((a) => a !== art && a.corpoMd.includes(`/blog/${art.slug}/`)).slice(0, 3);
   for (let k = 1; k <= mesma.length && lista.length < 3; k++) {
     const x = mesma[(i + k) % mesma.length];
-    if (x !== art) lista.push(x);
+    if (x !== art && !lista.includes(x)) lista.push(x);
   }
   return lista;
 }
@@ -250,7 +254,7 @@ for (const art of artigos) {
         description: art.descricao,
         image: art.capa,
         datePublished: art.data,
-        dateModified: art.data,
+        dateModified: art.atualizado,
         inLanguage: 'pt-BR',
         mainEntityOfPage: art.url,
         url: art.url,
@@ -280,7 +284,7 @@ for (const art of artigos) {
       })),
     });
   }
-  const html = site.paginaArtigo({ art, relacionados: relacionados(art), schema: jsonLd(schema), MARCA, esc, inline: (t) => inline(t, art) });
+  const html = site.paginaArtigo({ art, relacionados: relacionados(art), schema, MARCA, esc, inline: (t) => inline(t, art) });
   const dir = path.join(DIR_BLOG, art.slug);
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'index.html'), html);
@@ -298,8 +302,7 @@ const indiceSchema = {
   publisher: site.publisherSchema,
   blogPost: artigos.map((a) => ({ '@type': 'BlogPosting', headline: a.titulo, url: a.url, datePublished: a.data })),
 };
-fs.writeFileSync(path.join(DIR_BLOG, 'index.html'), site.paginaIndice({ artigos, schema: jsonLd(indiceSchema), MARCA, esc }));
-fs.writeFileSync(path.join(DIR_BLOG, 'blog.css'), site.css);
+fs.writeFileSync(path.join(DIR_BLOG, 'index.html'), site.paginaIndice({ artigos, schema: indiceSchema, MARCA, esc }));
 
 // feed RSS (leitores de notícia e o Google Discover leem)
 const rss = `<?xml version="1.0" encoding="UTF-8"?>
@@ -331,9 +334,9 @@ const smArq = path.join(RAIZ, 'sitemap.xml');
 if (fs.existsSync(smArq)) {
   let sm = fs.readFileSync(smArq, 'utf8');
   sm = sm.replace(/\s*<url>\s*<loc>[^<]*\/blog\/[^<]*<\/loc>[\s\S]*?<\/url>/g, '');
-  const hoje = artigos.reduce((m, a) => (a.data > m ? a.data : m), site.dataPadrao);
+  const hoje = artigos.reduce((m, a) => (a.atualizado > m ? a.atualizado : m), site.dataPadrao);
   const novas = [`  <url>\n    <loc>${site.dominio}/blog/</loc>\n    <lastmod>${hoje}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>`]
-    .concat(artigos.map((a) => `  <url>\n    <loc>${a.url}</loc>\n    <lastmod>${a.data}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>`));
+    .concat(artigos.map((a) => `  <url>\n    <loc>${a.url}</loc>\n    <lastmod>${a.atualizado}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>`));
   sm = sm.replace(/\s*<\/urlset>/, '\n' + novas.join('\n') + '\n</urlset>');
   fs.writeFileSync(smArq, sm);
 }
