@@ -5,6 +5,7 @@ descricao: Gengibre, mel e bala aliviam a garganta, mas não chegam às pregas v
 palavra_chave: gengibre para a voz
 categoria: Voz
 resumo: O que você engole desce pelo esôfago e não passa pelas pregas vocais. Veja o que alivia a garganta, o que cuida da voz de verdade e o que é mito.
+atualizado: 2026-12-22
 ---
 
 Quem fala o dia todo já ouviu a receita da vovó: gengibre com mel, limão e um copo de água. Ela alivia a sensação de garganta arranhando, e isso é bom. Só que ela não age dentro da laringe, onde ficam as pregas vocais.

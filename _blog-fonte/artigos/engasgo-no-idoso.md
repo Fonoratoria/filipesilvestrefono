@@ -5,6 +5,7 @@ descricao: Engasgo idoso na hora de comer ou beber? Veja os sinais de alerta de 
 palavra_chave: engasgo idoso
 categoria: Disfagia
 resumo: Tosse, voz molhada e engasgo com água podem indicar dificuldade para engolir. Veja os sinais de alerta, o que a família observa e quando procurar avaliação.
+atualizado: 2026-12-22
 ---
 
 Engasgar de vez em quando acontece com qualquer pessoa. Quando o engasgo vira rotina na hora de comer ou beber, ele pode indicar dificuldade para engolir, e isso merece atenção da família e de um profissional. Muitas vezes, os primeiros sinais aparecem na mesa, sem alarde.

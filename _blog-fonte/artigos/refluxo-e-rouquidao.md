@@ -5,6 +5,7 @@ descricao: Refluxo e rouquidão podem andar juntos, mesmo sem azia. Veja os sina
 palavra_chave: refluxo e rouquidão
 categoria: Voz
 resumo: Pigarro e voz rouca pela manhã podem vir do refluxo, mesmo sem azia. Veja quais sinais observar, quem cuida do refluxo e o que o fonoaudiólogo faz.
+atualizado: 2026-12-22
 ---
 
 Pigarro logo cedo, voz mais rouca de manhã e a sensação de bolo na garganta podem ter relação com o refluxo. Refluxo e rouquidão podem aparecer juntos quando o conteúdo do estômago sobe até a garganta. Pode ser uma das causas possíveis, mas só a avaliação diz se é esse o caso.

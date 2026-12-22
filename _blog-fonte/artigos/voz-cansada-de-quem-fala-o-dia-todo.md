@@ -5,6 +5,7 @@ descricao: Voz cansada no fim do dia de quem atende, vende ou fala ao telefone o
 palavra_chave: voz cansada
 categoria: Voz
 resumo: Atendente, vendedor, corretor ou advogado com a voz no limite no fim do expediente? Veja o que mexe na voz no trabalho e como poupar sem parar de trabalhar.
+atualizado: 2026-12-22
 ---
 
 A voz cansada no fim do expediente é muito comum em quem atende, vende ou fala ao telefone o dia inteiro. Em geral, o desgaste vem do volume alto, do ar seco do ambiente e da falta de pausa, e não necessariamente de uma lesão na garganta.

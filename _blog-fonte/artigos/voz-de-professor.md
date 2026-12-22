@@ -5,6 +5,7 @@ descricao: Voz de professor cansada no fim da aula? Veja estratégias práticas 
 palavra_chave: voz de professor
 categoria: Voz
 resumo: Professor com a voz no limite no fim do dia? Veja a rotina da sala de aula, estratégias simples para poupar a voz e os sinais que pedem avaliação.
+atualizado: 2026-12-22
 ---
 
 Se a sua voz falha no fim da aula, na chamada ou nas instruções de uma atividade, o problema costuma ser o volume alto por horas seguidas, e não a voz em si. A voz de professor sofre porque é usada o dia todo, em um ambiente que quase nunca ajuda: barulho, ventilador ligado e giz soltando pó.

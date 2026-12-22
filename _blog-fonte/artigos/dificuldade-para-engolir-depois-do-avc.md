@@ -5,6 +5,7 @@ descricao: Disfagia após AVC: engolir ficou difícil? Veja o que muda na deglut
 palavra_chave: disfagia após avc
 categoria: Disfagia
 resumo: Depois do AVC, engolir pode ficar difícil nos primeiros dias ou semanas. Entenda o que acontece, quais são os sinais e como a reabilitação com fono ajuda.
+atualizado: 2026-12-22
 ---
 
 Na hora do pão francês de manhã, a família percebe que a pessoa demora, tosse no meio e perde a vontade de comer. Depois de um AVC, essa dificuldade é comum nos primeiros dias e semanas, e avaliar cedo faz diferença no caminho.

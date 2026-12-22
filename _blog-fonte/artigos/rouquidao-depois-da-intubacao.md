@@ -5,6 +5,7 @@ descricao: Rouquidão após intubação pode acontecer nos primeiros dias. Veja 
 palavra_chave: rouquidão após intubação
 categoria: Voz
 resumo: Acordou com a voz rouca depois da UTI? Entenda o que pode acontecer nos primeiros dias, os sinais que pedem avaliação e como a família ajuda.
+atualizado: 2026-12-22
 ---
 
 Depois de uma intubação, quando um tubo é colocado pela boca ou pelo nariz para ajudar a respirar, pode acontecer de a pessoa acordar com a voz rouca, fraca ou quase sem som. A rouquidão após intubação é uma possibilidade conhecida nos primeiros dias, porque o tubo irrita as pregas vocais durante o tempo em que ficou ali.

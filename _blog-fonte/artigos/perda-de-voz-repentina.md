@@ -5,6 +5,7 @@ descricao: A voz sumiu do nada? Veja as causas mais comuns da perda de voz repen
 palavra_chave: perda de voz repentina
 categoria: Voz
 resumo: Acordou sem voz ou ela sumiu no meio de uma conversa? Veja as causas mais comuns, os sinais de urgência e os cuidados das primeiras 48 horas.
+atualizado: 2026-12-22
 ---
 
 Acordar sem voz, ou perdê-la no meio de uma conversa, assusta qualquer pessoa. Muitas vezes a causa é inflamação das pregas vocais ou excesso de uso da voz, e a voz volta sozinha em poucos dias, com cuidado.

@@ -5,6 +5,7 @@ descricao: Pigarro na garganta o dia todo? Veja as causas possíveis, por que pi
 palavra_chave: pigarro na garganta
 categoria: Voz
 resumo: Pigarro que volta a todo instante pode ter várias causas, de refluxo a secreção no nariz. Veja por que ele se repete e o que fazer no lugar de pigarrear.
+atualizado: 2026-12-22
 ---
 
 Pigarro que não para costuma ter causas comuns: secreção que desce do nariz, refluxo, uso intenso da voz ou simples hábito. Quando ele dura mais de 15 dias, vale uma avaliação com otorrinolaringologista, o médico que examina a laringe.

@@ -5,6 +5,7 @@ descricao: Pneumonia aspirativa pode ter ligação com o engolir quando a pneumo
 palavra_chave: pneumonia aspirativa
 categoria: Disfagia
 resumo: Quando comida, líquido ou saliva vai para o pulmão, pode surgir pneumonia. Veja o que é aspiração, por que ela pode passar sem sinal e como reduzir o risco.
+atualizado: 2026-12-22
 ---
 
 Algumas famílias já viveram esse ciclo: pneumonia, antibiótico, melhora, e meses depois a febre volta. Quando a pneumonia se repete sem causa clara, uma das possibilidades é a aspiração, que acontece quando comida, líquido ou saliva vai para o pulmão no lugar de descer para o estômago.

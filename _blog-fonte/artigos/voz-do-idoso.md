@@ -5,6 +5,7 @@ descricao: A voz do idoso ficou fraca, rouca ou trêmula? Veja por que ela muda 
 palavra_chave: voz do idoso
 categoria: Voz
 resumo: Voz mais fraca e trêmula com os anos é comum, mas nem tudo é normal da idade. Veja por que ela muda, o que ajuda e quando procurar avaliação.
+atualizado: 2026-12-22
 ---
 
 A voz do idoso costuma ficar mais fraca, trêmula ou com um som de sopro. Essa mudança é comum com o envelhecimento e tem nome: presbifonia. Ela acontece porque as pregas vocais e os músculos ligados à fala perdem firmeza ao longo dos anos.

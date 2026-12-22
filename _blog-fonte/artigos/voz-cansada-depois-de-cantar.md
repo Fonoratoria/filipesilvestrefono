@@ -5,6 +5,7 @@ descricao: Voz cansada ao cantar no coral, na banda ou no karaokê? Veja aquecim
 palavra_chave: voz cansada ao cantar
 categoria: Voz
 resumo: Cantou no culto, no ensaio ou no karaokê e a voz ficou cansada? Veja o que ajuda no aquecimento, na água e quando procurar um otorrino e um fonoaudiólogo.
+atualizado: 2026-12-22
 ---
 
 Voz cansada ao cantar costuma ser sinal de esforço acima do que a garganta aguenta naquele dia. Na maioria das vezes, o cansaço passa com descanso e cuidados simples. Quando não passa, ou quando vem com dor, o caso pede avaliação.

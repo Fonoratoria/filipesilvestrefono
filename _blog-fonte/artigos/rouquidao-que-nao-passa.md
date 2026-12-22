@@ -5,6 +5,7 @@ descricao: Rouquidão que não passa em 15 dias pede exame. Veja quando procurar
 palavra_chave: rouquidão que não passa
 categoria: Voz
 resumo: Rouca há mais de duas semanas? Saiba quando procurar otorrino e fonoaudiólogo, quais sinais não podem esperar e o que fazer em casa enquanto isso.
+atualizado: 2026-12-22
 ---
 
 Se a sua voz está rouca há mais de 15 dias, o caminho é procurar um otorrinolaringologista, o médico do nariz, do ouvido e da garganta. Ele examina a laringe, a caixa da voz, e consegue dizer o que está acontecendo.

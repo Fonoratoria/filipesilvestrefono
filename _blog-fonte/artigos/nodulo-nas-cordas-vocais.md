@@ -5,6 +5,7 @@ descricao: Nódulo nas cordas vocais (pregas vocais), o chamado calo, pode apare
 palavra_chave: nódulo nas cordas vocais
 categoria: Voz
 resumo: Voz que cansa e fica rouca pode ser nódulo, o calo das cordas vocais. Entenda como ele aparece, por que se forma e quando procurar um otorrino.
+atualizado: 2026-12-22
 ---
 
 Voz que cansa no meio do dia, falha quando você fala por muito tempo e volta ao normal depois de um descanso pode ter relação com um nódulo nas cordas vocais. O nódulo é uma pequena lesão que se forma nas pregas vocais, geralmente por uso intenso ou inadequado da voz. As pessoas costumam chamar de calo, e o nome ajuda a entender o que acontece.

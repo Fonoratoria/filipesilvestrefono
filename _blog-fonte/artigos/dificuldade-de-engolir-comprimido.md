@@ -5,6 +5,7 @@ descricao: Dificuldade de engolir comprimido? Entenda por que ele trava na garga
 palavra_chave: dificuldade de engolir comprimido
 categoria: Disfagia
 resumo: Comprimido que fica preso na garganta pode ser só questão de postura, mas também pode ser sinal de dificuldade para engolir. Veja o que fazer com segurança.
+atualizado: 2026-12-22
 ---
 
 Alguém engole o comprimido, sente aquele nó na garganta e começa a tossir. Muitas vezes, o problema é de postura ou de jeito de engolir, e algumas mudanças simples ajudam. Quando o comprimido trava sempre, ou vem com tosse e engasgo, pode ser sinal de dificuldade para engolir.

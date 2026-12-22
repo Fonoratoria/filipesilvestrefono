@@ -5,6 +5,7 @@ descricao: Aquecimento vocal em poucos minutos: passo a passo com vibração, mm
 palavra_chave: aquecimento vocal
 categoria: Voz
 resumo: Uma rotina curta de exercícios para preparar a voz antes de dar aula, cantar ou pregar, com passo a passo, cuidados e sinais de que é hora de avaliar.
+atualizado: 2026-12-22
 ---
 
 Pense numa professora que começa a aula cedo e só para no recreio. Ao fim de uma semana assim, a voz pode estar cansada, rouca ou falhando no fim do dia. O aquecimento vocal é uma rotina curta de exercícios suaves que prepara a voz antes de usá-la com força.
