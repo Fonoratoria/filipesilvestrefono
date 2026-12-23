@@ -46,6 +46,8 @@ Remédio ou cirurgia, quando forem necessários, são decisões do médico. O me
 
 Se o pigarro vem junto e a rouquidão aparece mais de manhã, vale ler sobre [refluxo e rouquidão](/blog/refluxo-e-rouquidao/). Se a voz falha mais no fim do dia, o texto sobre [nódulo nas cordas vocais](/blog/nodulo-nas-cordas-vocais/) explica uma das causas possíveis.
 
+Mora em Anápolis e não sabe se começa pelo posto, pelo otorrino ou pelo fono? Veja [rouquidão em Anápolis](/blog/rouquidao-em-anapolis/).
+
 Em Anápolis, eu atendo em casa. Também atendo online, para quem prefere ou mora em outra cidade. Mais detalhes estão na [página sobre voz](/voz.html).
 
 ## O que você pode fazer hoje
