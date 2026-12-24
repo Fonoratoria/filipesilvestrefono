@@ -5,7 +5,7 @@ descricao: Engasgo idoso na hora de comer ou beber? Veja os sinais de alerta de 
 palavra_chave: engasgo idoso
 categoria: Disfagia
 resumo: Tosse, voz molhada e engasgo com água podem indicar dificuldade para engolir. Veja os sinais de alerta, o que a família observa e quando procurar avaliação.
-atualizado: 2026-12-22
+atualizado: 2026-12-24
 ---
 
 Engasgar de vez em quando acontece com qualquer pessoa. Quando o engasgo vira rotina na hora de comer ou beber, ele pode indicar dificuldade para engolir, e isso merece atenção da família e de um profissional. Muitas vezes, os primeiros sinais aparecem na mesa, sem alarde.
@@ -53,7 +53,7 @@ Algumas mudanças simples já tornam a refeição mais segura, e você pode come
 
 Algumas famílias se perguntam se a pessoa pode comer de tudo. A resposta depende da avaliação: a consistência certa é a que a pessoa consegue engolir com segurança, e isso muda de um caso para outro. Por isso, evite testar alimentos sozinho e leve as dúvidas para a consulta.
 
-> Se a pessoa não consegue tossir, falar nem respirar, é emergência. Faça a manobra de Heimlich e ligue para o SAMU 192.
+> Se a pessoa não consegue tossir, falar nem respirar, é emergência. Peça pra alguém ligar 192. Dê 5 tapas fortes no meio das costas e depois 5 compressões na barriga (a manobra de Heimlich). Repita até desengasgar. Se a pessoa desmaiar, avise o 192 e siga as orientações deles. Depois, mesmo que ela melhore, leve ao médico.
 
 ## Quando procurar ajuda
 
@@ -77,7 +77,7 @@ Não é sempre, mas quando acontece com frequência, principalmente com líquido
 O envelhecimento pode mudar a forma de engolir, mas não é regra. Nem todo idoso tem dificuldade, e nem toda dificuldade vem só da idade. A avaliação ajuda a separar uma coisa da outra. Muitas vezes, uma mudança simples na rotina de refeições já deixa o cuidado mais seguro, e a orientação vem junto com a avaliação.
 
 ### O que faço se a pessoa engasgar agora?
-Se ela consegue tossir ou falar, incentive a tosse e fique por perto. Se não consegue tossir, falar nem respirar, é emergência: faça a manobra de Heimlich e ligue para o SAMU 192.
+Se ela consegue tossir ou falar, incentive a tosse e fique por perto. Se ela não consegue tossir, falar nem respirar, é emergência. Peça pra alguém ligar 192. Dê 5 tapas fortes no meio das costas e depois 5 compressões na barriga (a manobra de Heimlich). Repita até desengasgar. Se a pessoa desmaiar, avise o 192 e siga as orientações deles. Depois, mesmo que ela melhore, leve ao médico.
 
 ### Preciso de exame para descobrir a causa?
 Às vezes sim. O médico pode pedir a videofluoroscopia ou a videoendoscopia da deglutição, exames que mostram como a comida passa. O fono avalia a refeição, orienta a família e acompanha a evolução.
