@@ -84,4 +84,9 @@ Se ela consegue tossir ou falar, incentive a tosse e fique por perto. Se ela nã
 
 ## Fontes
 
+- O passo a passo do engasgo grave segue as diretrizes de 2025 dos Estados Unidos e do Reino Unido, que começam pelos tapas nas costas. Os documentos brasileiros mais recentes que encontrei, de 2016 e 2019, indicam a manobra de Heimlich desde o início. Fontes conferidas em 24 de dezembro de 2026.
+- American Heart Association, Estados Unidos. Suporte básico de vida no adulto, parte 7 das diretrizes de 2025, itens 10.1 a 10.3, sobre engasgo. Revista Circulation, outubro de 2025. [Orientação completa, em inglês](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/adult-basic-life-support). [doi.org/10.1161/CIR.0000000000001369](https://doi.org/10.1161/CIR.0000000000001369)
+- Resuscitation Council UK, Reino Unido. Diretriz de primeiros socorros, 27 de outubro de 2025. [Orientação completa, em inglês](https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines)
+- Sociedade Brasileira de Cardiologia. Atualização da diretriz de ressuscitação cardiopulmonar e cuidados de emergência, item 19.5. Arquivos Brasileiros de Cardiologia, outubro de 2019. [Orientação completa, em português](https://doi.org/10.5935/abc.20190203)
+- Ministério da Saúde. Protocolos de intervenção para o SAMU 192, suporte básico de vida, 2016. Engasgo no protocolo BC3, página 33 do PDF, revisado em abril de 2015. [Orientação completa, em português (PDF)](https://bvsms.saude.gov.br/bvs/publicacoes/protocolo_suporte_basico_vida.pdf)
 - Steele C. M. e colaboradores. Consistência dos líquidos e segurança ao engolir, revisão de estudos. Dysphagia, 2015. [doi.org/10.1007/s00455-014-9578-x](https://doi.org/10.1007/s00455-014-9578-x)
