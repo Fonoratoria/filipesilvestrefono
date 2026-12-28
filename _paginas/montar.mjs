@@ -192,12 +192,13 @@ const disfagia = pagina({
   <!-- ⚠️ TEXTO CLÍNICO: só o Filipe altera. É encaminhamento, não conduta. -->
   <div class="urgencia">
     <h2>Engasgou agora?</h2>
+    <p><strong>Se a pessoa não consegue tossir, falar nem respirar, aja agora.</strong> Peça pra alguém ligar 192. Dê 5 tapas fortes no meio das costas e depois 5 compressões na barriga. Repita até desengasgar. Veja o passo a passo em <a href="/blog/engasgo-no-idoso/">engasgo no idoso</a>.</p>
     <p>Esta página não faz diagnóstico e não substitui atendimento de urgência. A diferença prática é esta:</p>
     <div class="lados">
       <div><p><strong>Procure atendimento médico imediato (SAMU 192 ou pronto-socorro) se houver:</strong></p>
-      <ul><li>engasgo com falta de ar, dificuldade para respirar ou lábios e rosto arroxeados;</li><li>perda de consciência durante ou logo depois da refeição;</li><li>febre, tosse que não passa ou falta de ar nos dias seguintes a um engasgo.</li></ul></div>
+      <ul><li>engasgo com falta de ar, dificuldade para respirar ou lábios e rosto arroxeados;</li><li>perda de consciência durante ou logo depois da refeição;</li><li>não consegue engolir nem a própria saliva;</li><li>febre, tosse que não passa ou falta de ar nos dias seguintes a um engasgo.</li></ul></div>
       <div><p><strong>Me chame no WhatsApp para agendar uma avaliação quando:</strong></p>
-      <ul><li>a pessoa tosse ou engasga com frequência nas refeições;</li><li>a comida parece ficar presa na garganta;</li><li>as refeições estão demorando muito, ou ela está comendo cada vez menos;</li><li>engolir ficou difícil depois de uma doença, cirurgia, internação ou com o avançar da idade.</li></ul></div>
+      <ul><li>a pessoa tosse ou engasga com frequência nas refeições;</li><li>a comida parece ficar presa na garganta (procure também o médico, e logo, se houver dor ao engolir, perda de peso ou piora);</li><li>as refeições estão demorando muito, ou ela está comendo cada vez menos;</li><li>engolir ficou difícil depois de uma doença, cirurgia, internação ou com o avançar da idade.</li></ul></div>
     </div>
     <p>Na dúvida sobre a gravidade, procure primeiro o serviço médico. A avaliação fonoaudiológica entra depois, para cuidar da deglutição no dia a dia.</p>
   </div>
@@ -214,7 +215,7 @@ const disfagia = pagina({
   ${passos([
     ['A história e a rotina', 'Doenças, remédios, internações, o que a pessoa come, em que posição e quem ajuda.'],
     ['Avaliação clínica da deglutição', 'Observo a boca, a força, a tosse e como ela engole diferentes texturas, com segurança.'],
-    ['Plano e orientação da família', 'Vocês recebem o relatório e os ajustes de postura e de consistência. Nas sessões entram exercícios, técnicas e manobras de deglutição. Quando indicado, uso também eletroestimulação (TENS e FES), estimulação tátil-vibratória, bandagem elástica e técnicas para fortalecer a tosse.']])}
+    ['Plano e orientação da família', 'Vocês recebem o relatório e os ajustes de postura e de consistência. Nas sessões entram exercícios, técnicas e manobras de deglutição. Em alguns casos, depois da avaliação, outros recursos podem entrar junto com os exercícios.']])}
 </div></section>
 <section class="secao" id="casos-reais"><div class="caixa duas">
   <div class="fita uma" style="margin:0;padding:0">${VIDEOS.canto}</div>
@@ -257,7 +258,7 @@ const fala = pagina({
   <div class="texto">
     <p>O AVC é a causa mais comum, mas não é a única: pancada na cabeça, tumor, Parkinson e outras doenças neurológicas também mudam a fala.</p>
     <p>Quando o difícil é achar as palavras ou entender o que ouve, o nome é <strong>afasia</strong>. Quando a pessoa sabe a palavra, mas a boca e a voz não obedecem bem, é <strong>disartria</strong>. As duas podem aparecer juntas, e a avaliação mostra qual é o caso.</p>
-    <p>A inteligência e as lembranças costumam estar ali. Falar com a pessoa como adulta, sem pressa, já ajuda desde hoje.</p>
+    <p>Dificuldade para falar não quer dizer perda de inteligência. Falar com a pessoa como adulta, sem pressa, já ajuda desde hoje.</p>
   </div>
 </div></section>
 <section class="secao"><div class="caixa duas">
