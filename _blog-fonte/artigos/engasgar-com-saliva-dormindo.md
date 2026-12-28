@@ -5,7 +5,7 @@ descricao: Acorda engasgado com a própria saliva, tossindo ou sem conseguir pux
 palavra_chave: engasgar com a saliva dormindo
 categoria: Disfagia
 data: 2026-12-17
-atualizado: 2026-12-22
+atualizado: 2026-12-28
 resumo: Acordar engasgado com a saliva assusta. Veja o que pode estar por trás, o que fazer na hora e os sinais que pedem avaliação.
 ---
 
@@ -17,7 +17,7 @@ Acontecer uma vez, depois de um dia de gripe ou de um jantar pesado, pode aconte
 
 A lista é aberta. As causas mais comuns:
 
-- **Refluxo.** À noite, deitado, o conteúdo do estômago sobe com mais facilidade e irrita a laringe. Ela se fecha num reflexo de proteção, e a pessoa acorda sem ar. Num estudo com pessoas que tinham esses ataques noturnos, 9 em cada 10 tinham refluxo. O texto sobre [refluxo e rouquidão](/blog/refluxo-e-rouquidao/) explica essa ligação.
+- **Refluxo.** À noite, deitado, o conteúdo do estômago sobe com mais facilidade e irrita a laringe. Ela se fecha num reflexo de proteção, e a pessoa acorda sem ar. Num estudo pequeno, com só 10 pessoas que tinham esses ataques noturnos, 9 tinham refluxo. O texto sobre [refluxo e rouquidão](/blog/refluxo-e-rouquidao/) explica essa ligação.
 - **Saliva que vai para o lugar errado.** Quando a deglutição está mais fraca, pela idade, depois de um AVC ou no Parkinson, a saliva escorre para a garganta sem ser engolida a tempo.
 - **Nariz entupido e catarro descendo pela garganta**, comum em rinite e sinusite.
 - **Ronco alto com pausas na respiração**, que merecem avaliação do sono.
@@ -69,7 +69,7 @@ Pode ter ligação. Ronco alto, pausas na respiração percebidas por quem dorme
 
 ### Idoso que engasga com saliva à noite precisa de fono?
 
-Se o engasgo também aparece nas refeições ou durante o dia, sim. Vale avaliar a deglutição antes que apareça uma pneumonia.
+Se o engasgo também aparece nas refeições ou durante o dia, sim. Quem tem Parkinson ou teve AVC deve avaliar mesmo sem engasgo de dia, porque a saliva pode descer sem tosse. Vale avaliar a deglutição antes que apareça uma pneumonia.
 
 ## Fontes
 

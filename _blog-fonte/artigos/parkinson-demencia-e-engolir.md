@@ -5,6 +5,7 @@ descricao: Dificuldade para engolir com Parkinson ou demência? Veja as diferen�
 palavra_chave: dificuldade de engolir parkinson
 categoria: Disfagia
 resumo: Parkinson e demência mudam o jeito de engolir de formas diferentes. Veja o que observar, como deixar a refeição mais tranquila e quando procurar ajuda.
+atualizado: 2026-12-28
 ---
 
 Muitas famílias percebem o problema na mesa. A comida demora, a pessoa segura o alimento na boca ou engasga com a saliva que se acumula. Parkinson e demência podem causar dificuldade para engolir, e às vezes as duas condições aparecem juntas.
@@ -21,7 +22,7 @@ Engolir costuma ficar mais lento. A saliva pode acumular na boca, a [voz fica ma
 
 ### Na demência
 
-O problema costuma estar ligado à atenção e à memória. A pessoa pode esquecer de mastigar, segurar a comida na boca sem engolir ou se distrair no meio da refeição. Nesses casos, a família nota que a comida fica parada, e não que a pessoa engasga na hora. Pequenas mudanças de ambiente costumam ajudar a atenção durante a refeição: sentar de frente para a pessoa, desligar a televisão e usar pratos de cor que contraste com a comida.
+O problema costuma estar ligado à atenção e à memória. A pessoa pode esquecer de mastigar, segurar a comida na boca sem engolir ou se distrair no meio da refeição. Nesses casos, a família costuma notar a comida parada na boca. Mas o engasgo também pode acontecer. Pequenas mudanças de ambiente costumam ajudar a atenção durante a refeição: sentar de frente para a pessoa, desligar a televisão e usar pratos de cor que contraste com a comida.
 
 ### Quando as duas aparecem juntas
 
@@ -37,6 +38,7 @@ Estas mudanças costumam ajudar no dia a dia:
 4. Ofereça porções pequenas e observe a boca depois de cada uma.
 5. Se a pessoa se distrai, chame pelo nome, mostre a comida e fale com calma.
 6. Converse com o neurologista sobre o horário do remédio do Parkinson em relação às refeições. Quem decide isso é o médico.
+7. Limpe a boca e a dentadura todos os dias.
 
 Não existe uma receita pronta. O que funciona para uma pessoa pode não funcionar para outra, por isso a observação diária da família é tão valiosa quanto a orientação do profissional.
 
@@ -49,6 +51,7 @@ Procure avaliação com o médico e com o fono se aparecer:
 - Comida guardada na boca por muito tempo.
 - Perda de peso ou recusa de alimentos.
 - Febre que volta, ou pneumonia sem causa clara. Esse caso tem texto próprio em [pneumonia aspirativa](/blog/pneumonia-aspirativa/).
+- Dificuldade forte para engolir nos primeiros cinco anos do Parkinson. Conte ao neurologista.
 
 Para os sinais que aparecem na mesa, veja também [engasgo no idoso](/blog/engasgo-no-idoso/).
 
@@ -61,7 +64,7 @@ Eu avalio como a pessoa come e bebe, observo postura e ritmo, e ajusto consistê
 ## Perguntas frequentes
 
 ### Parkinson sempre causa dificuldade para engolir?
-Não é obrigatório, mas pode acontecer ao longo da doença. O grau varia de uma pessoa para outra, e só a avaliação mostra como está o caso de cada uma. Por isso, a família não precisa entrar em pânico, mas também não deve deixar a dificuldade virar rotina sem acompanhamento.
+Não é obrigatório, mas é comum não perceber. Por isso vale avaliar o engolir já no diagnóstico, mesmo sem engasgo. O grau varia de uma pessoa para outra, e só a avaliação mostra como está o caso de cada uma. A família não precisa entrar em pânico, mas também não deve deixar a dificuldade virar rotina sem acompanhamento.
 
 ### Posso combinar o remédio com a comida para ajudar a engolir?
 Essa decisão é do médico ou do farmacêutico. Antes de combinar o horário do remédio com a refeição, converse com o neurologista.
@@ -71,3 +74,8 @@ Não dá para saber pelo texto. Esquecer de mastigar ou segurar comida na boca p
 
 ### O cuidador também precisa aprender algo?
 Sim. A família e o cuidador seguram a maior parte da rotina das refeições. Por isso, a orientação inclui postura, ritmo e os sinais de alerta, para que quem está em casa saiba o que observar.
+
+## Fontes
+
+- Alves e colaboradores. Diretriz BRASPEN de nutrição nas doenças neurodegenerativas. BRASPEN Journal, 2022, suplemento 2. [Documento completo, em português (PDF)](https://www.braspen.org/_files/ugd/be04ce_c1ecf214926e4b70a5c8ff665eaaec00.pdf)
+- Brucki e colaboradores. Cuidado na demência grave, Academia Brasileira de Neurologia. Dementia & Neuropsychologia, 2022. [doi.org/10.1590/1980-5764-DN-2022-S107PT](https://doi.org/10.1590/1980-5764-DN-2022-S107PT)

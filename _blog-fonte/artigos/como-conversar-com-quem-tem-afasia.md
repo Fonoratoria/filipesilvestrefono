@@ -6,6 +6,7 @@ palavra_chave: afasia como conversar
 categoria: Fala
 data: 2026-12-22
 resumo: A palavra não vem e a conversa trava. Veja 8 atitudes que ajudam a família a voltar a conversar com quem tem afasia.
+atualizado: 2026-12-28
 ---
 
 Ela aponta para o armário, diz "aquilo, aquilo", e a família vira um jogo de adivinhação. Depois de algumas tentativas, todo mundo cansa: quem pergunta e quem tenta responder.
@@ -24,7 +25,7 @@ Por isso, voz de bebê e tom de professora machucam. Falar com calma e com respe
 
 1. **Desligue a TV e o rádio.** Sente de frente, perto, com o rosto bem iluminado.
 2. **Uma ideia por vez.** Frase curta, voz normal. Falar mais alto não ajuda, a não ser que a pessoa ouça mal.
-3. **Espere.** Conte até dez em silêncio antes de ajudar. A palavra muitas vezes vem.
+3. **Espere.** Dê tempo, em silêncio, antes de ajudar.
 4. **Pergunte de um jeito que dê para responder com sim ou não,** ou ofereça duas opções: "café ou suco?".
 5. **Use tudo além da voz.** Aponte, mostre o objeto, faça o gesto, desenhe, abra uma foto no celular.
 6. **Escreva a palavra principal** em letra grande, num papel. Para muita gente isso destrava.
@@ -56,6 +57,8 @@ Na prática, eu escolho com a família palavras que fazem falta naquela casa: no
 
 O recomendado é começar cedo, mas quem teve o AVC há mais tempo também pode ser avaliado. Se a fala saiu enrolada, e não com palavras trocadas, leia sobre [fala enrolada depois do AVC](/blog/fala-enrolada-depois-do-avc/).
 
+Tristeza que não passa, choro, isolamento ou falta de vontade de tudo também pedem o médico. Depressão é comum depois do AVC. Se a pessoa falar ou der sinal de que quer se machucar, ligue 192 ou 188 (CVV) no mesmo dia.
+
 > Se a fala mudar de repente, de uma hora para outra, ligue para o SAMU, 192. Pode ser um AVC novo.
 
 ## Perguntas frequentes
@@ -76,3 +79,4 @@ Não há motivo para esconder esses apoios. As diretrizes mandam oferecer recurs
 
 - Simmons-Mackie N. e colaboradores. Treino de quem conversa com a pessoa com afasia, revisão de estudos. Archives of Physical Medicine and Rehabilitation, 2016. [doi.org/10.1016/j.apmr.2016.03.023](https://doi.org/10.1016/j.apmr.2016.03.023)
 - Richards e colaboradores. Diretriz de reabilitação do AVC em adultos, AHA/ASA. Stroke, 2026. [doi.org/10.1161/STR.0000000000000536](https://doi.org/10.1161/STR.0000000000000536)
+- Mitchell e colaboradores. Depressão e outros transtornos de humor depois do AVC, revisão de estudos. General Hospital Psychiatry, 2017. [doi.org/10.1016/j.genhosppsych.2017.04.001](https://doi.org/10.1016/j.genhosppsych.2017.04.001)

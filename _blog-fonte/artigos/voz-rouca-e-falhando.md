@@ -1,11 +1,11 @@
 ---
 titulo: Voz rouca e falhando: o que pode ser
 titulo_seo: Voz rouca e falhando: o que pode ser e quando se preocupar
-descricao: A voz sai rouca e falha no meio da frase? Veja as causas mais comuns, o que fazer enquanto isso e os 5 sinais que pedem exame antes dos 15 dias.
+descricao: A voz sai rouca e falha no meio da frase? Veja as causas mais comuns, o que fazer enquanto isso e os 6 sinais que pedem exame antes dos 15 dias.
 palavra_chave: voz rouca e falhando
 categoria: Voz
 data: 2026-12-03
-atualizado: 2026-12-22
+atualizado: 2026-12-28
 resumo: Voz rouca que falha no meio da frase é sinal de que as pregas vocais estão com dificuldade de vibrar. Veja causas e cuidados.
 ---
 
@@ -19,11 +19,12 @@ A lista é aberta. Algumas causas frequentes:
 
 - Uso intenso da voz, comum em professor, pastor, vendedor e quem fala o dia todo.
 - Gripe, laringite e alergia.
-- Refluxo, que irrita a laringe.
+- Refluxo, que pode irritar a laringe.
 - Nódulo, pólipo ou outra alteração nas pregas vocais.
 - Mudanças da voz com a idade.
 - Cansaço, tensão no pescoço e respiração curta ao falar.
 - Cigarro.
+- [Alguns remédios](/blog/remedio-para-rouquidao/), como a bombinha de asma com corticoide. Não pare por conta própria: conte ao médico que receitou.
 
 Se a voz falha mais no fim do dia e melhora com descanso, o texto sobre [voz cansada de quem fala o dia todo](/blog/voz-cansada-de-quem-fala-o-dia-todo/) ajuda a entender.
 
@@ -34,16 +35,17 @@ Voz rouca e falhando por mais de 15 dias merece exame. Não espere esse prazo se
 - Você fuma ou fumou até pouco tempo atrás.
 - Sangue ao tossir ou ao pigarrear.
 - Dor para engolir ou caroço no pescoço.
-- Falta de ar.
+- A rouquidão começou depois de uma cirurgia no pescoço ou de ficar intubado.
+- Falta de ar. Nesse caso, vá ao pronto-socorro ou ligue para o SAMU no 192.
 - A voz some de vez. Nesse caso, leia sobre [perda de voz repentina](/blog/perda-de-voz-repentina/).
 
 > Passou de 15 dias? O otorrino examina a laringe, e a fono cuida do uso da voz. Um não substitui o outro.
 
 ## O que fazer enquanto isso
 
-- Beba água ao longo do dia.
+- Beba água ao longo do dia. Quem tem limite de líquido por causa do coração ou do rim segue o que o médico mandou.
 - Troque o pigarro por um gole de água ou por engolir a saliva.
-- Não cochiche: força a voz mais do que parece.
+- Não cochiche. Fale baixo, com a voz normal.
 - Fale menos, sem gritar, e faça pausas para respirar.
 - Evite falar em lugar com barulho.
 

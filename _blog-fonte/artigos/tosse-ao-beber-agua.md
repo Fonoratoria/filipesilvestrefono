@@ -5,13 +5,13 @@ descricao: Tossir ao beber água pode ser sinal de que o líquido vai para o cam
 palavra_chave: tosse ao beber água
 categoria: Disfagia
 data: 2026-12-03
-atualizado: 2026-12-22
+atualizado: 2026-12-28
 resumo: Tossir com água de vez em quando acontece. Tossir sempre, não. Entenda o que esse sinal mostra e o que fazer em casa.
 ---
 
 Todo mundo já se engasgou com água alguma vez. Um gole apressado, uma risada no meio, e a tosse vem forte até passar. Isso é normal.
 
-O que não é normal é tossir quase toda vez que bebe água, café ou suco. Quando isso vira rotina, a tosse está avisando que o líquido está escapando para o caminho do ar.
+O que não é normal é tossir quase toda vez que bebe água, café ou suco. Quando isso vira rotina, a tosse pode estar avisando que o líquido escapa para o caminho do ar.
 
 ## Por que a água engasga mais que a comida
 

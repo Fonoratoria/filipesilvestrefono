@@ -5,7 +5,7 @@ descricao: A voz do idoso ficou fraca, rouca ou trêmula? Veja por que ela muda 
 palavra_chave: voz do idoso
 categoria: Voz
 resumo: Voz mais fraca e trêmula com os anos é comum, mas nem tudo é normal da idade. Veja por que ela muda, o que ajuda e quando procurar avaliação.
-atualizado: 2026-12-22
+atualizado: 2026-12-28
 ---
 
 A voz do idoso costuma ficar mais fraca, trêmula ou com um som de sopro. Essa mudança é comum com o envelhecimento e tem nome: presbifonia. Ela acontece porque as pregas vocais e os músculos ligados à fala perdem firmeza ao longo dos anos.
@@ -18,15 +18,15 @@ Com os anos, o corpo muda como um todo. A respiração perde um pouco de força,
 
 Quando a voz fica soprosa, parece que o ar escapa enquanto a pessoa fala. Isso acontece porque as pregas não fecham tão bem quanto antes, e parte do ar passa sem virar som.
 
-## Falar pouco também enfraquece a voz
+## Usar a voz também conta
 
-Esse é um ponto que quase ninguém percebe. A voz funciona como um músculo: ela precisa de uso para manter a força. Quem conversa pouco, sai pouco ou passou a ficar mais em casa tende a perder ainda mais firmeza.
+Usar a voz com regularidade parece fazer bem. Idosos que cantam em coral, por exemplo, costumam ter a voz menos áspera, embora isso ainda não prove que foi o canto.
 
-O isolamento, com pouca conversa, pouca leitura em voz alta e pouco canto, pesa mais do que parece. Não é preciso virar orador. Basta voltar a usar a voz com regularidade.
+Conversar, ler em voz alta e cantar são jeitos simples de manter a voz em uso. Não é preciso virar orador.
 
 ## Exercícios com fono e o papel da família
 
-O fonoaudiólogo monta os exercícios de acordo com a voz de cada pessoa. Em geral, eles trabalham a respiração, a força do som e a firmeza das pregas. Sem esse ajuste, um exercício feito por conta própria pode forçar a voz e aumentar o cansaço.
+Primeiro o otorrino examina a laringe. Depois, o fonoaudiólogo monta os exercícios de acordo com a voz de cada pessoa. Em geral, eles trabalham a respiração, a força do som e a firmeza das pregas. Sem esse ajuste, um exercício feito por conta própria pode forçar a voz e aumentar o cansaço.
 
 Em casa, a família faz diferença. Quando a pessoa idosa ouve mal, a família tende a gritar, e ela começa a forçar a voz para se fazer ouvir. Um aparelho auditivo bem ajustado ajuda a conversa a fluir sem que ninguém precise gritar.
 
@@ -34,13 +34,14 @@ Se a voz já vinha mudando, vale a leitura sobre [rouquidão que não passa](/bl
 
 ## Quando procurar ajuda
 
-Mudança lenta e gradual costuma ser o envelhecimento. Mas alguns sinais pedem avaliação e não devem ser tratados como coisa da idade:
+Mudança lenta pode ser da idade, mas só dá para dizer isso depois de examinar a laringe. E alguns sinais não podem esperar:
 
 - Rouquidão que começa de repente ou dura mais de 15 dias.
 - Voz que some de vez, mesmo por poucos dias.
 - Engasgo ao beber ou ao comer, ou voz molhada e gargarejada depois de engolir.
 - Tosse com a comida ou com a água. O texto sobre [engasgo no idoso](/blog/engasgo-no-idoso/) explica o que observar.
-- Falta de ar ao falar ou perda de peso sem motivo claro.
+- Perda de peso sem motivo claro.
+- Falta de ar. Nesse caso, vá ao pronto-socorro ou ligue para o SAMU no 192.
 
 Esses sinais não querem dizer que é algo grave. Querem dizer que o médico precisa olhar a laringe e a forma como a pessoa engole.
 
@@ -48,7 +49,7 @@ Esses sinais não querem dizer que é algo grave. Querem dizer que o médico pre
 
 - Leia um texto em voz alta por alguns minutos, em tom confortável.
 - Converse com alguém todos os dias, mesmo que seja sobre o almoço.
-- Beba água ao longo do dia.
+- Beba água ao longo do dia. Quem tem limite de líquido por causa do coração ou do rim segue o que o médico mandou. Quem engasga com água precisa de avaliação antes de beber mais.
 - Cante uma música conhecida em casa, em volume baixo, sem forçar as notas mais altas.
 - Se a voz falhar ou houver engasgo, não espere a próxima consulta de rotina. Marque uma avaliação.
 
@@ -74,3 +75,4 @@ Sim. O atendimento domiciliar em Anápolis existe, e também atendo online. A pr
 
 - Saccente-Kennedy B. e colaboradores. Fonoaudiologia na voz do idoso, revisão de estudos. Journal of Voice, 2026. [doi.org/10.1016/j.jvoice.2023.12.010](https://doi.org/10.1016/j.jvoice.2023.12.010)
 - Sociedade Brasileira de Fonoaudiologia. Respostas para perguntas frequentes na área de voz. [sbfa.org.br](https://www.sbfa.org.br/2025/arquivos/faqs/faq_voz.pdf)
+- Galluzzi e Garavello. Voz do idoso, revisão. European Geriatric Medicine, 2018. [doi.org/10.1007/s41999-018-0095-6](https://doi.org/10.1007/s41999-018-0095-6)

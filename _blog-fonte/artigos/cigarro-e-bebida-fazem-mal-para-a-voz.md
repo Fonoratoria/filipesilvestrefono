@@ -6,6 +6,7 @@ palavra_chave: cigarro faz mal para a voz
 categoria: Voz
 data: 2026-12-22
 resumo: Aqui não é mito. Veja o que o cigarro e a bebida fazem com a voz, e o que muda quando a pessoa para.
+atualizado: 2026-12-28
 ---
 
 Muita coisa que dizem sobre a voz é mito. Esta não é. Cigarro faz mal para a voz, e bebida alcoólica em excesso também. Cada um por um caminho.
@@ -18,7 +19,7 @@ O que os estudos mostram:
 
 - **A voz fica mais grave.** Uma revisão que juntou nove estudos achou voz mais grave em quem fuma e menos tempo para segurar um som numa respiração só. Em mulheres, isso já aparecia em quem fumava havia menos de dez anos.
 - **A garganta incomoda mais.** Num estudo com homens, quem fumava relatou mais irritação, coceira, ardência e aperto na garganta.
-- **As pregas vocais podem inchar.** Esse inchaço tem nome, edema de Reinke, e o cigarro é a principal causa. A voz fica grossa e áspera.
+- **As pregas vocais podem inchar.** Esse inchaço tem nome, edema de Reinke, e é muito ligado ao cigarro. A voz fica grossa e áspera.
 - **O risco de câncer na laringe aumenta.** Somando 17 pesquisas da Europa e das Américas, quase nove em cada dez casos de câncer de laringe estavam ligados ao cigarro, à bebida ou aos dois juntos.
 
 ## A bebida tira o controle
@@ -46,7 +47,9 @@ Ainda se sabe pouco. Um estudo com 81 homens achou efeito mais leve na voz do qu
 
 ## Quando procurar ajuda
 
-Quem fuma, ou já fumou por muito tempo, não deve esperar a rouquidão passar sozinha. Passou de 15 dias, marque o otorrino. Procure logo se aparecer sangue na saliva, caroço no pescoço, dor para engolir ou falta de ar.
+Quem fuma, ou já fumou por muito tempo, não deve esperar a rouquidão passar sozinha. Ficou rouco, marque o otorrino, sem esperar os 15 dias. Se já passou de 3 semanas, peça urgência.
+
+Procure logo se aparecer sangue na saliva, caroço no pescoço, dor para engolir ou dor de ouvido de um lado só. Falta de ar é urgência: ligue 192.
 
 Depois do exame, o fono cuida do jeito de usar a voz. Veja [rouquidão que não passa](/blog/rouquidao-que-nao-passa/).
 
@@ -80,3 +83,5 @@ Faz menos mal do que fumar muito, mas não é zero. A mudança na voz já aparec
 - Hollien H. e colaboradores. Efeito do álcool na fala. Journal of the Acoustical Society of America, 2001. [doi.org/10.1121/1.1413751](https://doi.org/10.1121/1.1413751)
 - Tuhanioğlu B. e colaboradores. Cigarro eletrônico e voz, estudo com 81 homens. Journal of Voice, 2019. [doi.org/10.1016/j.jvoice.2018.03.015](https://doi.org/10.1016/j.jvoice.2018.03.015)
 - Sociedade Brasileira de Fonoaudiologia. Respostas para perguntas frequentes na área de voz. [sbfa.org.br](https://www.sbfa.org.br/2025/arquivos/faqs/faq_voz.pdf)
+- Stachler R. J. e colaboradores. Diretriz americana sobre rouquidão, com a hora de examinar a laringe. Otolaryngology–Head and Neck Surgery, 2018. [doi.org/10.1177/0194599817751030](https://doi.org/10.1177/0194599817751030)
+- Ministério da Saúde. Protocolo do câncer de cabeça e pescoço, com os sinais que pedem investigação rápida. 2026. [gov.br/conitec](https://www.gov.br/conitec/pt-br/midias/protocolos/2026/pcdt-cancer-epidermoide-de-cabeca-e-pescoco.pdf)

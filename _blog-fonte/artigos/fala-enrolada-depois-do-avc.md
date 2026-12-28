@@ -6,6 +6,7 @@ palavra_chave: fala enrolada depois do avc
 categoria: Fala
 data: 2026-12-22
 resumo: Enrolada, fraca ou com palavra trocada: cada jeito aponta para uma dificuldade diferente. Veja como perceber e o que ajuda.
+atualizado: 2026-12-28
 ---
 
 A pessoa voltou do hospital, está em casa, mas a fala não é a mesma. Sai enrolada, baixa ou arrastada, e quem telefona pergunta se ela está com sono.
@@ -17,7 +18,7 @@ A pessoa voltou do hospital, está em casa, mas a fala não é a mesma. Sai enro
 Depois do AVC, a fala pode mudar por caminhos diferentes. Saber qual é o caso muda o treino.
 
 - **Disartria.** A pessoa sabe a palavra e monta a frase certa, mas a boca, a língua e a voz não obedecem bem. A fala sai enrolada, fraca, lenta ou anasalada.
-- **Afasia.** A dificuldade está na linguagem. A palavra não vem, sai trocada, ou a pessoa não entende bem o que ouve. Leitura e escrita costumam mudar junto.
+- **Afasia.** A dificuldade está na linguagem. Explico em [afasia: o que é](/blog/afasia-o-que-e/). A palavra não vem, sai trocada, ou a pessoa não entende bem o que ouve. Leitura e escrita costumam mudar junto.
 - **Apraxia de fala.** O cérebro tem dificuldade para programar o movimento. A pessoa tenta, erra, tenta de novo, e o erro muda a cada tentativa. Às vezes a palavra sai sem querer e não sai quando ela quer.
 
 As três podem aparecer juntas. Por isso a avaliação importa mais do que o nome.
@@ -44,7 +45,7 @@ Se alguém passou uma folha só de caretas, vale perguntar ao fono como transfor
 Para quem fala:
 
 - Sentar bem, com o tronco reto, e respirar antes de começar.
-- Falar mais devagar, uma ideia de cada vez.
+- Testar falar um pouco mais devagar, uma ideia de cada vez. Ajuda algumas pessoas. Se não ajudar, conte ao fono.
 - Dizer primeiro o assunto: "é sobre o remédio".
 - Descansar. A fala piora com o cansaço, então deixe a conversa importante para a hora de mais energia.
 
@@ -59,7 +60,7 @@ Quando a dificuldade é achar palavras, veja [como conversar com quem tem afasia
 
 ## Repare também nas refeições
 
-Os músculos da fala são quase os mesmos de engolir. Depois do AVC, é comum as duas coisas mudarem. Tosse ao beber, voz molhada e comida parada na boca pedem avaliação da deglutição. Leia sobre [engolir depois do AVC](/blog/dificuldade-para-engolir-depois-do-avc/).
+Fala e deglutição usam muitos músculos em comum. Depois do AVC, é comum as duas coisas mudarem. Tosse ao beber, voz molhada e comida parada na boca pedem avaliação da deglutição. Leia sobre [engolir depois do AVC](/blog/dificuldade-para-engolir-depois-do-avc/).
 
 ## Quando procurar um fono
 

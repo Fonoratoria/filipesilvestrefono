@@ -5,7 +5,7 @@ descricao: Refluxo e rouquidão podem andar juntos, mesmo sem azia. Veja os sina
 palavra_chave: refluxo e rouquidão
 categoria: Voz
 resumo: Pigarro e voz rouca pela manhã podem vir do refluxo, mesmo sem azia. Veja quais sinais observar, quem cuida do refluxo e o que o fonoaudiólogo faz.
-atualizado: 2026-12-22
+atualizado: 2026-12-28
 ---
 
 Pigarro logo cedo, voz mais rouca de manhã e a sensação de bolo na garganta podem ter relação com o refluxo. Refluxo e rouquidão podem aparecer juntos quando o conteúdo do estômago sobe até a garganta. Pode ser uma das causas possíveis, mas só a avaliação diz se é esse o caso.
@@ -14,9 +14,9 @@ Um ponto surpreende muita gente: o refluxo que chega até a garganta às vezes n
 
 ## Como o refluxo chega até a voz
 
-O estômago tem um ácido forte para digerir a comida. Quando parte desse conteúdo sobe pelo esôfago, o tubo que liga a garganta ao estômago, e alcança a laringe, ele irrita a região das pregas vocais. A irritação causa pigarro, rouquidão e a sensação de algo preso na garganta.
+O estômago tem um ácido forte para digerir a comida. Quando parte desse conteúdo sobe pelo esôfago, o tubo que liga a garganta ao estômago, e alcança a laringe, ele pode irritar a região das pregas vocais. Isso pode dar pigarro, rouquidão e a sensação de algo preso na garganta. Mas esses sinais têm outras causas e, sozinhos, não provam refluxo.
 
-Essa irritação costuma ser mais forte ao acordar, porque a pessoa passou horas deitada e o conteúdo tem mais facilidade para subir. Por isso, a rouquidão pode ser mais forte de manhã e diminuir ao longo do dia.
+Algumas pessoas percebem isso mais ao acordar, depois de horas deitadas. A rouquidão pode diminuir ao longo do dia.
 
 ## Sinais que levantam a suspeita
 
@@ -44,18 +44,22 @@ Procure um médico (gastroenterologista ou otorrino) se:
 
 - A rouquidão dura mais de 15 dias.
 - Você tem dificuldade para engolir ou sente algo preso na garganta com frequência.
-- Aparece sangue ao tossir, caroço no pescoço, dor para engolir ou falta de ar.
+- Aparece sangue ao tossir, caroço no pescoço ou dor para engolir.
+- Você fuma ou já fumou e está rouco. Não espere os 15 dias.
 - Você perdeu peso sem um motivo claro.
+- Há falta de ar. Nesse caso, vá ao pronto-socorro ou ligue para o SAMU no 192.
 
 Esses sinais pedem exame, e a conversa com o médico define o caminho. Se a rouquidão continua, o texto sobre [rouquidão que não passa](/blog/rouquidao-que-nao-passa/) mostra o que observar.
 
 ## O que você pode fazer hoje
 
 - Jante cedo e de forma leve, sem refeições grandes à noite.
-- Evite deitar logo depois de comer. Dê tempo para a digestão antes de se deitar.
+- Espere de 2 a 3 horas entre comer e deitar.
 - Se o médico orientar, eleve um pouco a cabeceira da cama.
 - Anote, por alguns dias, quando o pigarro e a rouquidão aparecem e o que você comeu antes. Leve essa anotação à consulta.
 - Troque o pigarro por engolir a saliva ou dar um gole de água.
+
+Os cuidados com a comida e com a hora de deitar ajudam o refluxo. Na voz, a melhora ainda não foi provada.
 
 > Pigarro e rouquidão que se repetem todo dia por mais de duas semanas merecem avaliação, mesmo sem azia.
 
@@ -63,7 +67,7 @@ Esses sinais pedem exame, e a conversa com o médico define o caminho. Se a rouq
 
 ### Refluxo sem azia existe?
 
-Existe, sim. É justamente por isso que ele passa despercebido. A falta de azia não descarta o refluxo, e o pigarro ou a rouquidão podem ser os sinais que aparecem.
+Pode existir. Mas pigarro e rouquidão sem azia também têm outras causas. A diretriz brasileira orienta investigar o refluxo antes de concluir que é ele.
 
 ### Remédio para azia acaba com a rouquidão?
 

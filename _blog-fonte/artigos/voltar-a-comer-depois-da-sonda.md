@@ -5,7 +5,7 @@ descricao: A sonda saiu e a família quer voltar com a comida pela boca? Veja os
 palavra_chave: voltar a comer depois da sonda
 categoria: Disfagia
 data: 2026-12-03
-atualizado: 2026-12-22
+atualizado: 2026-12-28
 resumo: A sonda saiu e a família quer dar comida pela boca. Veja os cuidados, os sinais de alerta e por que avaliar antes faz diferença.
 ---
 
@@ -15,13 +15,13 @@ Quando ela sai, a família quer logo oferecer comida. É um desejo justo: comer 
 
 ## Se a sonda saiu sem planejamento
 
-Se ela saiu sozinha, foi puxada ou caiu, fale com a equipe médica no mesmo dia. A sonda levava água, comida e, muitas vezes, os remédios. Alguém precisa decidir como isso vai ser feito agora.
+Se ela saiu sozinha, foi puxada ou caiu, vá ao pronto-socorro logo, sem esperar o dia seguinte. Não tente colocar de volta em casa. A sonda levava água, comida e, muitas vezes, os remédios. Alguém precisa decidir como isso vai ser feito agora.
 
 ## Por que avaliar antes
 
-A pessoa pode estar com vontade de comer e, mesmo assim, engolir de forma insegura. Depois de um tempo sem usar a boca para comer, os músculos da deglutição perdem o ritmo. E algumas pessoas deixam comida ou líquido ir para o pulmão sem tossir, como explico no texto sobre [tosse ao beber água](/blog/tosse-ao-beber-agua/).
+A pessoa pode estar com vontade de comer e, mesmo assim, engolir de forma insegura. Depois de um tempo sem comer pela boca, engolir pode ficar mais difícil. E algumas pessoas deixam comida ou líquido ir para o pulmão sem tossir, como explico no texto sobre [tosse ao beber água](/blog/tosse-ao-beber-agua/).
 
-Na avaliação, eu vejo o que ela consegue engolir com segurança hoje e por onde começar.
+Na avaliação, eu vejo o que ela consegue engolir com segurança hoje e por onde começar. Se a pessoa tem traqueostomia, não ofereça nada pela boca sem a liberação da equipe.
 
 ## Os dois enganos mais comuns
 
@@ -31,6 +31,8 @@ Na avaliação, eu vejo o que ela consegue engolir com segurança hoje e por ond
 
 ## Cuidados que valem para todos
 
+Estes cuidados valem depois que a equipe liberou a comida pela boca. Antes disso, não ofereça nada.
+
 - Ofereça comida só com a pessoa acordada, atenta e sentada, com as costas retas.
 - Colheradas pequenas, uma de cada vez, sem pressa.
 - Deixe a pessoa sentada por cerca de 30 minutos depois de comer.
@@ -39,7 +41,7 @@ Na avaliação, eu vejo o que ela consegue engolir com segurança hoje e por ond
 
 ## Quando procurar ajuda
 
-- Engasgo com falta de ar ou pele arroxeada: emergência, ligue 192.
+- Engasgo com falta de ar ou pele arroxeada: emergência, ligue 192 e veja [o que fazer na hora](/blog/engasgo-no-idoso/).
 - Febre, catarro ou respiração mais cansada nos dias seguintes: médico no mesmo dia.
 - Perda de peso ou recusa de comida: fale com a equipe que acompanha.
 
@@ -61,7 +63,7 @@ Enquanto a deglutição não foi avaliada, o mais seguro é esperar, porque a á
 
 ### A gastrostomia pode ser retirada um dia?
 
-Em muitos casos, sim, quando a pessoa volta a comer o suficiente pela boca. Quem decide a retirada é a equipe médica, junto com a avaliação da fono e da nutrição.
+Em alguns casos, sim, quando a pessoa volta a comer o suficiente pela boca. Quem decide a retirada é a equipe médica, junto com a avaliação da fono e da nutrição.
 
 ## Fontes
 

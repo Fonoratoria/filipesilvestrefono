@@ -5,7 +5,7 @@ descricao: A voz treme ao falar ou cantar? Veja as causas mais comuns, de nervos
 palavra_chave: voz trêmula
 categoria: Voz
 data: 2026-12-03
-atualizado: 2026-12-22
+atualizado: 2026-12-28
 resumo: Voz que treme pode ser nervosismo, cansaço ou um sinal que pede exame. Veja as causas comuns e quem procurar.
 ---
 
@@ -30,7 +30,7 @@ Se o tremor começou depois de um remédio novo ou de uma mudança de dose, cont
 
 O tremor na voz pede um olhar médico. O otorrino examina a laringe com uma câmera fina e vê como as pregas vocais se movem. O neurologista investiga quando há tremor em outras partes do corpo ou outros sinais neurológicos.
 
-O fonoaudiólogo trabalha o uso da voz. Quando o tremor tem causa neurológica, exercício não faz ele desaparecer. Mas estratégias de respiração, de tom e de ritmo podem deixar a fala mais firme e mais fácil de entender.
+O fonoaudiólogo trabalha o uso da voz. Quando o tremor tem causa neurológica, exercício não faz ele desaparecer. Mas algumas estratégias de respiração, de tom e de ritmo podem disfarçar o tremor na conversa e diminuir o esforço. Os estudos ainda são poucos e pequenos, então a gente testa e mede o que serve para você.
 
 ## Sinais pra procurar avaliação
 

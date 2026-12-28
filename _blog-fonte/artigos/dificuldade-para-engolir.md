@@ -5,7 +5,7 @@ descricao: Engasgo, tosse ao comer ou comida que parece parar na garganta? Veja 
 palavra_chave: dificuldade para engolir
 categoria: Disfagia
 data: 2026-12-03
-atualizado: 2026-12-22
+atualizado: 2026-12-28
 resumo: Engasgo, tosse ao comer, comida parada na garganta. Veja as causas mais comuns, os sinais que não podem esperar e como a avaliação funciona.
 ---
 
@@ -35,22 +35,23 @@ A lista é aberta, e cada caso tem a sua história. Algumas causas frequentes:
 - Cirurgia ou radioterapia no câncer de cabeça e pescoço.
 - Intubação prolongada em UTI.
 - Remédios que secam a boca ou deixam a pessoa sonolenta.
-- Problemas no esôfago, quando a sensação é de comida parada no peito.
+- Problemas no esôfago, com sensação de [comida parada no peito ou na garganta](/blog/comida-parada-na-garganta/).
 
-Quando a comida parece parar no peito, e não na garganta, quem costuma investigar é o médico gastroenterologista.
+O lugar que a pessoa aponta engana. Comida que parece parar na garganta também pode ter causa no esôfago. Nos dois casos, vale o médico investigar, e quem costuma olhar o esôfago é o gastroenterologista.
 
 ## Sinais que não podem esperar
 
-- Engasgo com falta de ar ou pele arroxeada: é emergência. Ligue 192.
+- Engasgo com falta de ar ou pele arroxeada: é emergência. Ligue 192 e veja [o que fazer na hora](/blog/engasgo-no-idoso/).
+- Não consegue engolir nem a saliva depois de comer: vá ao pronto-socorro.
 - Dificuldade para engolir que apareceu de repente, junto com boca torta, fala enrolada ou fraqueza de um lado do corpo: pode ser AVC. Ligue 192.
 - Febre, cansaço e catarro em quem engasga com frequência: procure o médico no mesmo dia. Pode ser [pneumonia aspirativa](/blog/pneumonia-aspirativa/).
-- Perda de peso sem explicação.
+- Perda de peso sem explicação, [dor ao engolir](/blog/dor-ao-engolir/) ou dificuldade que só piora: marque o médico logo.
 
 > Tosse em quase toda refeição não é "jeito da pessoa". É sinal de que a deglutição precisa ser avaliada.
 
 ## Quem faz o quê
 
-O médico investiga a causa: otorrino, neurologista, gastro ou geriatra, conforme o caso. Às vezes ele pede um exame que filma a deglutição por dentro, como o videodeglutograma ou a videoendoscopia da deglutição.
+O médico investiga a causa: otorrino, neurologista, gastro ou geriatra, conforme o caso. Às vezes ele pede um [exame que filma a deglutição](/blog/videofluoroscopia-exame-da-degluticao/) por dentro, como o videodeglutograma ou a videoendoscopia da deglutição.
 
 O fonoaudiólogo avalia como a pessoa engole de verdade, com a comida da casa, e define junto com a família o que muda: postura, ritmo, consistência dos alimentos, exercícios e manobras de deglutição. Sou pós-graduado em disfagia e atendo adultos e idosos.
 
@@ -74,7 +75,7 @@ A deglutição fica um pouco mais lenta com a idade, mas engasgo frequente não 
 
 ### Posso engrossar a água por conta própria?
 
-Não é bom começar sozinho. O espessante ajuda muitas pessoas, mas a consistência certa muda de um caso para outro, e a errada pode atrapalhar. Essa escolha sai da avaliação.
+Não é bom começar sozinho. O espessante pode ajudar algumas pessoas, mas também pode fazer beber menos. A consistência certa muda de um caso para outro. Essa escolha sai da avaliação.
 
 ### Preciso de pedido médico para a avaliação?
 
@@ -87,3 +88,4 @@ Sim, em Anápolis o atendimento é em casa. Assim eu avalio com a comida, os tal
 ## Fontes
 
 - Mari A. e colaboradores. Recomendações europeias sobre dificuldade para engolir na garganta e no esôfago. United European Gastroenterology Journal, 2025. [doi.org/10.1002/ueg2.70062](https://doi.org/10.1002/ueg2.70062)
+- Nouraei e colaboradores. Causas no esôfago da dificuldade sentida só na garganta. Clinical Otolaryngology, 2018. [doi.org/10.1111/coa.13115](https://doi.org/10.1111/coa.13115)

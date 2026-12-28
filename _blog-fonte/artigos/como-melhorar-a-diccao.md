@@ -6,13 +6,14 @@ palavra_chave: como melhorar a dicção
 categoria: Voz
 data: 2026-12-03
 resumo: Quando pedem pra repetir, a dicção está pedindo atenção. Veja exercícios simples pra falar mais claro e quando vale procurar um fono.
+atualizado: 2026-12-28
 ---
 
 Dicção é a clareza com que cada som sai da boca. Quando ela falha, a voz pode até ser bonita, mas a mensagem chega pela metade. O sinal mais comum é ouvir "o quê?" com frequência, principalmente no telefone, em reunião ou em lugar com barulho.
 
 ## Por que a fala sai embolada
 
-Quase sempre, a fala embolada tem a ver com três coisas:
+Muitas vezes, a fala embolada tem a ver com três coisas:
 
 - **Velocidade.** Quem fala rápido demais come sílabas e final de palavra.
 - **Boca pouco aberta.** O som sai abafado, como se a pessoa falasse para dentro.
@@ -24,7 +25,7 @@ Nervosismo, cansaço e falar o dia inteiro pioram tudo isso. Prótese dentária 
 
 Reserve 10 minutos por dia. Pouco e todo dia rende mais do que muito de vez em quando.
 
-**1. Leitura devagar, marcando as sílabas.** Leia uma notícia em voz alta, mais devagar que o normal, abrindo bem a boca e pronunciando o fim de cada palavra. O exagero é de propósito: ele ensina o caminho para a boca.
+**1. Leitura devagar, marcando as sílabas.** Leia uma notícia em voz alta, mais devagar que o normal, abrindo bem a boca e pronunciando o fim de cada palavra. O exagero é de propósito: faz a boca se mexer mais. Se cansar ou a voz apertar, diminua.
 
 **2. Trava-língua em três velocidades.** Escolha um trava-língua, como "o rato roeu a roupa do rei de Roma". Diga primeiro bem devagar, depois no ritmo normal e só no fim mais rápido. Se embolar, volte para a velocidade anterior.
 
@@ -39,6 +40,8 @@ Reserve 10 minutos por dia. Pouco e todo dia rende mais do que muito de vez em q
 ## Quando procurar um fonoaudiólogo
 
 - Quando os exercícios não bastam e as pessoas continuam pedindo pra repetir.
+- Quando a fala vem piorando aos poucos, ou cansa junto com o engolir. Aí é médico primeiro.
+- Se a voz está rouca há mais de 15 dias, veja o otorrino antes de treinar.
 - Quando a fala é ferramenta de trabalho: professor, pastor, vendedor, quem atende telefone.
 - Depois de AVC, Parkinson ou outra condição neurológica que mudou a fala.
 - Quando a voz também fica rouca ou cansada no fim do dia. O texto sobre [voz cansada](/blog/voz-cansada-de-quem-fala-o-dia-todo/) fala disso.
@@ -63,4 +66,9 @@ Dá, em qualquer idade. Com o passar dos anos, a voz e os músculos da boca muda
 
 ### Falar rápido é problema de dicção?
 
-Nem sempre, mas é a causa mais comum de fala embolada. Diminuir um pouco a velocidade costuma ser o primeiro passo.
+Nem sempre, mas falar rápido pode embolar a fala. Diminuir um pouco a velocidade costuma ser o primeiro passo.
+
+## Fontes
+
+- Stipancic e colaboradores. Jeitos de falar mais claro, com e sem Parkinson. American Journal of Speech-Language Pathology, 2022. [doi.org/10.1044/2022_AJSLP-22-00189](https://doi.org/10.1044/2022_AJSLP-22-00189)
+- Lam e Tjaden. Fala clara no Parkinson. Journal of Speech, Language, and Hearing Research, 2016. [doi.org/10.1044/2015_JSLHR-S-15-0216](https://doi.org/10.1044/2015_JSLHR-S-15-0216)

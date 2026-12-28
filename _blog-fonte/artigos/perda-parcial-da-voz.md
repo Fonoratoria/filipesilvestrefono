@@ -5,7 +5,7 @@ descricao: A voz não sumiu, mas saiu fraca, com ar ou sem força? Veja o que po
 palavra_chave: perda parcial da voz
 categoria: Voz
 data: 2026-12-03
-atualizado: 2026-12-22
+atualizado: 2026-12-28
 resumo: Voz fraca, com ar ou sem o volume de antes: veja as causas mais comuns da perda parcial da voz e quando procurar ajuda.
 ---
 
@@ -48,7 +48,7 @@ Voz fraca ou rouca por mais de 15 dias merece exame com o otorrinolaringologista
 
 ## O que fazer enquanto isso
 
-- Beba água ao longo do dia.
+- Beba água ao longo do dia. Se você engasga com água, passe pela avaliação antes. Se o médico limita o seu líquido, siga o que ele mandou.
 - Evite gritar e falar em lugar com barulho.
 - Não cochiche: o cochicho força a garganta mais do que parece.
 - Faça pausas curtas entre uma conversa e outra.

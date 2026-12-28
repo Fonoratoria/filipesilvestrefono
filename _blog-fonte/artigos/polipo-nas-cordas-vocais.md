@@ -5,7 +5,7 @@ descricao: Pólipo na garganta, nas cordas vocais, costuma aparecer de um lado s
 palavra_chave: pólipo nas cordas vocais
 categoria: Voz
 resumo: Voz rouca e áspera que apareceu depois de um esforço pode ser pólipo. Veja as causas comuns, quando o otorrino indica cirurgia e como a fono ajuda.
-atualizado: 2026-12-22
+atualizado: 2026-12-28
 ---
 
 Uma voz que ficou rouca e áspera, às vezes depois de um dia de muito grito, que falha com facilidade e não volta ao normal, pode ter relação com um pólipo nas cordas vocais. O pólipo é uma lesão que se forma em uma das pregas vocais, as dobras da laringe que vibram para produzir o som. Ele costuma aparecer de um lado só, e essa é uma das pistas que ajudam o médico.
@@ -16,7 +16,7 @@ Saber a diferença entre pólipo e nódulo ajuda a entender o que o otorrino pro
 
 O nódulo costuma aparecer dos dois lados, porque as duas pregas batem uma na outra. O pólipo, em geral, aparece de um lado só. Ele pode ter formato de bolha, com uma base fina que o prende à prega vocal.
 
-Você não consegue sentir de que lado está a lesão: a diferença só aparece no exame, com a laringe vista de perto. Um fonoaudiólogo também percebe o padrão na fala: o som mais áspero ou com ar, o cansaço e a dificuldade de sustentar a voz por muito tempo.
+Você não consegue sentir de que lado está a lesão: a diferença só aparece no exame, com a laringe vista de perto. O fonoaudiólogo percebe como a voz está: áspera, com ar, cansada. Mas não dá para saber só ouvindo se é pólipo.
 
 ## As causas mais comuns
 
@@ -34,16 +34,18 @@ Nem todo pólipo precisa de cirurgia. Quem decide é o otorrino, depois de ver o
 
 Antes do procedimento, o fono ensina a usar a voz com menos esforço e já combina como vai ser a volta. Depois, a fono orienta o retorno da voz: quando voltar a falar, como voltar a cantar ou a dar aula sem forçar.
 
-O repouso vocal é orientado pelo otorrino. Ele não significa ficar calado o tempo todo. Na prática, a orientação costuma ser falar só o necessário, sem sussurrar nem gritar.
+Quem define o repouso da voz é o otorrino. Pode ser silêncio total por alguns dias, ou falar só o necessário, sem sussurrar nem gritar. Siga o que ele mandar.
 
 ## Quando procurar ajuda
 
 Procure o otorrino se:
 
-- A rouquidão dura mais de 15 dias.
+- A rouquidão dura mais de 15 dias. Se já passou de 3 semanas, peça urgência.
 - A voz falha ou some com frequência.
 - Você sente dor ao falar ou ao engolir.
-- Aparece sangue ao tossir, caroço no pescoço ou falta de ar.
+- Aparece sangue ao tossir ou caroço no pescoço. Não espere os 15 dias.
+
+Falta de ar é urgência. Ligue 192.
 
 > Rouquidão que passa de 15 dias pede exame com o otorrino, mesmo que pareça coisa pequena.
 
@@ -53,9 +55,9 @@ Se a rouquidão continua, o texto sobre [rouquidão que não passa](/blog/rouqui
 
 - Troque o pigarro por um gole de água ou por engolir a saliva.
 - Evite gritar em ambiente barulhento. Quando precisar falar, aproxime-se da pessoa em vez de elevar a voz.
-- Beba água ao longo do dia.
+- Beba água ao longo do dia. Se o médico limita o seu líquido, siga o que ele mandou.
 - Se você fuma, converse com o seu médico sobre formas de apoio para parar.
-- Antes de falar muito, faça de 5 a 10 minutos de aquecimento com sons suaves, como "brrr" e "mmm".
+- Espere o exame antes de fazer exercícios de voz. Se já operou, só comece com a liberação do otorrino.
 
 ## Perguntas frequentes
 
@@ -76,3 +78,4 @@ A fono ensina a usar a voz com menos esforço e prepara o pós-operatório: o re
 - Toptas G. e colaboradores. Fono depois da cirurgia de pólipo na prega vocal, estudo com 40 pessoas. Folia Phoniatrica et Logopaedica, 2025. [doi.org/10.1159/000545213](https://doi.org/10.1159/000545213)
 - Raju T. e colaboradores. Repouso da voz e volta com o fono depois da cirurgia da laringe. Journal of Voice, 2024. [doi.org/10.1016/j.jvoice.2021.12.004](https://doi.org/10.1016/j.jvoice.2021.12.004)
 - Stachler R. J. e colaboradores. Diretriz americana sobre rouquidão, com a hora de examinar a laringe. Otolaryngology–Head and Neck Surgery, 2018. [doi.org/10.1177/0194599817751030](https://doi.org/10.1177/0194599817751030)
+- Ministério da Saúde. Protocolo do câncer de cabeça e pescoço, com os sinais que pedem investigação rápida. 2026. [gov.br/conitec](https://www.gov.br/conitec/pt-br/midias/protocolos/2026/pcdt-cancer-epidermoide-de-cabeca-e-pescoco.pdf)

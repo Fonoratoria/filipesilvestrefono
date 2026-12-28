@@ -6,6 +6,7 @@ palavra_chave: ar-condicionado faz mal para a voz
 categoria: Voz
 data: 2026-12-22
 resumo: Para a maioria das pessoas, não. Mas ar seco, filtro sujo e barulho pesam, e tem gente mais sensível. Veja o que os estudos mostram.
+atualizado: 2026-12-28
 ---
 
 Você passa o dia numa sala gelada e chega em casa com a garganta seca. A culpa é do ar-condicionado?
@@ -38,7 +39,7 @@ Esses estudos mostram coisas que andam juntas, e não provam que uma causa a out
 
 - Limpe o filtro no prazo do manual. Cheiro de mofo pede manutenção.
 - Fique fora do vento direto no rosto.
-- Deixe água por perto e beba em goles, ao longo do dia.
+- Deixe água por perto e beba em goles, ao longo do dia. Se o médico limita o seu líquido, siga o que ele mandou.
 - Repare no volume. Aparelho barulhento faz a gente falar por cima dele.
 - Nariz entupido o tempo todo é assunto para o médico, porque leva a respirar pela boca.
 
@@ -50,7 +51,7 @@ Em Anápolis, o tempo seco soma com o ar da sala. Escrevi sobre isso em [tempo s
 
 - Rouquidão que passa de 15 dias, com ou sem ar-condicionado.
 - Voz que muda toda vez que você entra na sala climatizada.
-- Chiado no peito ou falta de ar: procure o médico.
+- Chiado no peito: procure o médico. Falta de ar: ligue 192.
 
 Se a voz cansa até nos dias sem ar ligado, a causa pode ser o jeito de usar. Leia sobre [voz cansada de quem fala o dia todo](/blog/voz-cansada-de-quem-fala-o-dia-todo/).
 

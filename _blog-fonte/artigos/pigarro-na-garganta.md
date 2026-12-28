@@ -5,7 +5,7 @@ descricao: Pigarro na garganta o dia todo? Veja as causas possíveis, por que pi
 palavra_chave: pigarro na garganta
 categoria: Voz
 resumo: Pigarro que volta a todo instante pode ter várias causas, de refluxo a secreção no nariz. Veja por que ele se repete e o que fazer no lugar de pigarrear.
-atualizado: 2026-12-22
+atualizado: 2026-12-28
 ---
 
 Pigarro que não para costuma ter causas comuns: secreção que desce do nariz, refluxo, uso intenso da voz ou simples hábito. Quando ele dura mais de 15 dias, vale uma avaliação com otorrinolaringologista, o médico que examina a laringe.
@@ -22,7 +22,7 @@ Na prática, o pigarro costuma ter uma ou mais destas origens, e às vezes duas 
 - **Cigarro e ar seco.** Os dois ressecam e irritam a mucosa da garganta.
 - **Hábito.** Às vezes a garganta pigarreia sozinha, por costume, mesmo quando já não há nada ali.
 
-Essa lista não é fechada. Uma pessoa pode ter secreção de manhã e falar muito à tarde, e as duas coisas se somam. Só a avaliação junta as peças e mostra o que acontece em cada caso.
+Essa lista não é fechada. Alguns remédios também secam ou irritam a garganta. Leve a lista dos seus ao médico e não pare nada por conta própria. Uma pessoa pode ter secreção de manhã e falar muito à tarde, e as duas coisas se somam. Só a avaliação junta as peças e mostra o que acontece em cada caso.
 
 ## O círculo que piora o pigarro
 
@@ -48,17 +48,19 @@ Procure um otorrinolaringologista, sem esperar, se o pigarro vier com um destes 
 - Vem junto com rouquidão que não passa.
 - Sai sangue ao pigarrear ou ao tossir.
 - Há dor para engolir ou um caroço no pescoço.
-- Você é fumante, ou há falta de ar e perda de peso sem explicação.
+- Você é fumante, ou perdeu peso sem explicação.
+
+Falta de ar é urgência. Ligue 192.
 
 ## O que fazer hoje, em casa
 
-Estes passos são simples e seguros para os próximos dias:
+Estes passos são simples. Se você engasga com água, ou tem limite de líquido por causa do coração ou do rim, pergunte antes ao médico ou ao fono.
 
 1. Quando bater a vontade de pigarrear, engula a saliva devagar, sem pressa.
 2. Se ainda incomodar, dê um gole de água em temperatura ambiente. A água não tira nada de dentro da garganta, mas acalma a sensação sem bater nas pregas vocais.
 3. Beba água ao longo do dia, em goles pequenos, e não só quando sentir sede.
 4. Evite cochichar, que força a voz mais do que a fala normal.
-5. Diminua café, álcool e cigarro nos dias de pigarro mais forte.
+5. Evite cigarro e álcool. Café, só diminua se você notar que ele piora o seu pigarro.
 6. Anote em que horário o pigarro aparece e o que você estava fazendo. Essa anotação ajuda muito na consulta.
 
 ## Perguntas frequentes
@@ -70,11 +72,12 @@ Não. O refluxo é uma das causas possíveis, mas o pigarro também aparece com 
 Pigarrear muitas vezes agride as pregas vocais, porque cada pigarro as faz bater com força. Por isso vale trocar o pigarro por engolir a saliva devagar ou dar um gole de água.
 
 ### Quando devo ir ao médico por causa do pigarro?
-Quando o pigarro dura mais de 15 dias, ou vem com rouquidão, vale procurar um otorrinolaringologista. Se houver sangue, dor para engolir ou falta de ar, não espere a data da consulta. Quanto antes a causa for investigada, mais fácil fica separar o que é hábito do que precisa de cuidado médico.
+Quando o pigarro dura mais de 15 dias, ou vem com rouquidão, vale procurar um otorrinolaringologista. Se houver sangue ou dor para engolir, não espere a data da consulta. Com falta de ar, ligue 192. Quanto antes a causa for investigada, mais fácil fica separar o que é hábito do que precisa de cuidado médico.
 
 ### A fonoaudiologia ajuda no pigarro?
-Pode ajudar bastante no dia a dia. A fono observa o jeito de usar a voz, ensina trocas que diminuem a irritação e orienta a rotina. Cada caso é diferente, e o acompanhamento junto com o médico faz parte do plano.
+Pode ajudar, embora os estudos ainda sejam poucos. A fono observa o jeito de usar a voz, ensina trocas que diminuem a irritação e orienta a rotina. Cada caso é diferente, e o acompanhamento junto com o médico faz parte do plano.
 
 ## Fontes
 
 - Yadlapati R. e colaboradores. Consenso sobre sintomas de garganta e refluxo. American Journal of Gastroenterology, 2026. [doi.org/10.14309/ajg.0000000000003482](https://doi.org/10.14309/ajg.0000000000003482)
+- Federação Brasileira de Gastroenterologia. Diretriz brasileira de refluxo. Arquivos de Gastroenterologia, 2024. [doi.org/10.1590/S0004-2803.24612023-154](https://doi.org/10.1590/S0004-2803.24612023-154)

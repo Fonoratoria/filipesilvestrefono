@@ -6,6 +6,7 @@ palavra_chave: pastilha para garganta e voz
 categoria: Voz
 data: 2026-12-22
 resumo: Ela alivia a garganta por um tempo. O cuidado é com a que tem anestésico, porque o aviso de que a voz está cansada pode sumir.
+atualizado: 2026-12-28
 ---
 
 A garganta raspa, a aula começa em dez minutos e a pastilha está na bolsa. Alivia? Muitas vezes, sim. Mas alívio na garganta não é o mesmo que voz pronta para o esforço.
@@ -31,18 +32,18 @@ O problema é outro: **com a garganta dormente, você perde o aviso**. A dor e o
 - Leia a bula e respeite a quantidade por dia.
 - Não use a que tem anestésico logo antes de dar aula, pregar ou cantar.
 - Espere a dormência passar antes de comer ou beber, porque dá para engasgar sem perceber.
-- Quem já tem dificuldade para engolir deve perguntar ao médico antes.
+- Quem já engasga, ou o idoso mais frágil, deve perguntar ao médico ou ao fono antes. A própria pastilha pode engasgar.
 - Depois do alívio, continue poupando a voz como se a dor ainda estivesse ali.
 
 ## E as naturais?
 
-Mel, gengibre, menta e própolis entram na mesma conta: conforto, não cuidado da voz. Falei disso em [gengibre, mel e a voz](/blog/gengibre-mel-e-a-voz/).
+Mel e menta entram na mesma conta: conforto, não cuidado da voz. Gengibre e própolis com álcool, um consenso brasileiro de 2004 sugere evitar. É opinião, sem estudo. Falei disso em [gengibre, mel e a voz](/blog/gengibre-mel-e-a-voz/).
 
 ## Quando procurar ajuda
 
 - Rouquidão que passa de 15 dias.
 - Você precisa de pastilha todo dia para conseguir trabalhar.
-- Dor forte, febre ou dificuldade para engolir a saliva.
+- Dor forte ou febre. Se não consegue engolir nem a saliva, vá ao pronto-socorro.
 - Sangue na saliva ou caroço no pescoço.
 
 Precisar de pastilha todo dia é um recado. Vale descobrir por que a garganta reclama. Se você dá aula, comece por [voz de professor](/blog/voz-de-professor/).
@@ -71,3 +72,4 @@ Procure o médico. Dor ou rouquidão que não passa precisa de exame, e não de 
 - Chrubasik S. e colaboradores. Pastilha de benzocaína para dor de garganta, estudo com 165 pessoas. European Archives of Oto-Rhino-Laryngology, 2012. [doi.org/10.1007/s00405-011-1802-9](https://doi.org/10.1007/s00405-011-1802-9)
 - Maxwell M. J. e colaboradores. Gargarejo com anestésico e efeito na voz. Anesthesia & Analgesia, 2012. [doi.org/10.1213/ANE.0b013e3182455b71](https://doi.org/10.1213/ANE.0b013e3182455b71)
 - Bilić M. e colaboradores. Anestésico na garganta e vibração das pregas vocais. Acta Clinica Croatica, 2024. [doi.org/10.20471/acc.2024.63.03-04.18](https://doi.org/10.20471/acc.2024.63.03-04.18)
+- ABORL-CCF, ABLV, ANAMT e outras. Consenso Nacional sobre Voz Profissional, 2004. [ablv.com.br](https://www.ablv.com.br/wp-content/uploads/2018/03/Consenso-2004-Relatorio-Final.pdf)

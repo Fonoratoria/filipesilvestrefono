@@ -5,6 +5,7 @@ descricao: De maio a agosto quase não chove em Anápolis, e a garganta sente. V
 palavra_chave: tempo seco e voz rouca
 categoria: Voz
 data: 2026-12-22
+atualizado: 2026-12-28
 resumo: Garganta raspando e voz falhando na seca? Veja o que o ar seco faz com a voz e o que ajuda no dia a dia de quem mora em Anápolis.
 ---
 
@@ -48,7 +49,7 @@ Para a maioria, o incômodo passa quando o ar melhora. Quem mais sente é quem j
 
 ## Quando não é só o tempo
 
-Procure o otorrino se a rouquidão passar de 15 dias, mesmo na seca. Vá antes se tiver falta de ar, febre que não passa, sangue ao tossir ou dor forte para engolir.
+Procure o otorrino se a rouquidão passar de 15 dias, mesmo na seca. Vá antes se você fuma ou se tiver febre que não passa, sangue ao tossir, caroço no pescoço ou dor para engolir. Com falta de ar, vá ao pronto-socorro ou ligue para o SAMU no 192.
 
 Se todo ano a sua voz falha na mesma época, vale avaliar com calma. Pode haver um jeito de falar que já força a garganta, e a seca só deixa isso mais claro. Eu atendo em Anápolis, em casa e no consultório, e também por vídeo. Veja [fonoaudiólogo de voz em Anápolis](/blog/fonoaudiologo-de-voz-em-anapolis/).
 
@@ -60,7 +61,7 @@ Respirar ar úmido pode dar conforto. Cuidado com água fervendo, que queima. Qu
 
 ### Quanta água preciso beber?
 
-Não existe um número igual para todos. Um bom sinal é a urina clara ao longo do dia.
+Não existe um número igual para todos. Beba aos poucos, ao longo do dia. Quem tem limite de líquido segue o médico.
 
 ### Bacia de água no quarto funciona?
 

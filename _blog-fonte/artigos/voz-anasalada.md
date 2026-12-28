@@ -5,6 +5,7 @@ descricao: Voz fanhosa ou com som de nariz entupido? Veja a diferença entre os 
 palavra_chave: voz anasalada
 categoria: Voz
 data: 2026-12-10
+atualizado: 2026-12-28
 resumo: Voz fanhosa e voz de nariz entupido são problemas opostos. Veja como diferenciar com um teste simples e quem procurar em cada caso.
 ---
 
@@ -49,7 +50,7 @@ O céu da boca tem uma parte mole, no fundo, que sobe e fecha a passagem para o 
 - por fissura no céu da boca operada na infância, que pode voltar a dar sinais com a idade;
 - por hábito, sem alteração na estrutura.
 
-> Voz fanhosa que apareceu de repente, ou que vem junto com engasgo, líquido voltando pelo nariz, fala embolada ou fraqueza que piora no fim do dia, pede avaliação médica logo.
+> Voz fanhosa que vem junto com engasgo, líquido voltando pelo nariz, fala embolada ou fraqueza que piora no fim do dia pede avaliação médica logo. Se começou de repente, ou se há falta de ar, é urgência: ligue para o SAMU no 192.
 
 Se a voz anasalada veio junto com dificuldade para engolir, leia também sobre [dificuldade para engolir](/blog/dificuldade-para-engolir/).
 
@@ -57,10 +58,12 @@ Se a voz anasalada veio junto com dificuldade para engolir, leia também sobre [
 
 Depois que o médico examina a causa, o fono trabalha a **ressonância**: o jeito como o som se distribui entre a boca e o nariz. O trabalho pode incluir:
 
-- exercícios para o céu da boca subir e fechar com mais força;
+- treino do céu da boca durante a fala, quando o exame mostra que serve para o seu caso;
 - treino de articulação, com a boca mais aberta, para o som sair pela frente;
-- sopro e controle do ar;
+- controle do ar na fala;
 - treino na fala do dia a dia, que é onde a mudança precisa aparecer.
+
+Em doenças como ELA e miastenia, exercício de força pode cansar demais. Nesses casos, o plano é combinado com o neurologista.
 
 Quando a causa é uma abertura grande no céu da boca, pode ser preciso cirurgia ou prótese, e o fono trabalha junto com o médico.
 
@@ -82,8 +85,13 @@ Pode deixar, do tipo nariz entupido, porque o som não passa bem pelo nariz inch
 
 ### Dá pra mudar uma voz anasalada de nascença?
 
-Depende da causa. Quando a estrutura está boa e é questão de jeito de usar, o trabalho com fono costuma ajudar bastante. Quando há abertura no céu da boca, a avaliação médica vem primeiro.
+Depende da causa. Quando a estrutura está boa e é questão de jeito de usar, o trabalho com fono pode ajudar. Quando há abertura no céu da boca, a avaliação médica vem primeiro.
 
 ### Voz anasalada depois de AVC melhora?
 
-A fala costuma ganhar clareza com exercícios para o céu da boca e para a articulação. Como o AVC também pode afetar a deglutição, vale avaliar as duas coisas juntas.
+Pode melhorar. O trabalho que faz sentido é treinar falando, com palavras, frases e conversa. Exercício de boca sem fala não mostrou benefício depois do AVC. Quando muito ar escapa pelo nariz, o médico pode avaliar uma prótese. Como o AVC também pode afetar a deglutição, vale avaliar as duas coisas juntas.
+
+## Fontes
+
+- Richards e colaboradores. Diretriz americana de reabilitação depois do AVC. Stroke, 2026. [doi.org/10.1161/STR.0000000000000536](https://doi.org/10.1161/STR.0000000000000536)
+- Associação Americana de Fala, Linguagem e Audição (ASHA). Alterações de ressonância. [asha.org](https://www.asha.org/practice-portal/clinical-topics/resonance-disorders/)

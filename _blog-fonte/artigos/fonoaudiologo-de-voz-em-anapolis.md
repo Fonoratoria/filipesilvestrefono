@@ -6,6 +6,7 @@ palavra_chave: fonoaudiólogo de voz em anápolis
 categoria: Voz
 data: 2026-12-22
 resumo: Quem procura fono de voz em Anápolis, por onde começar e como conferir o título de quem vai atender você.
+atualizado: 2026-12-28
 ---
 
 A voz some no meio da aula. Falha na hora do louvor. Chega arrastada no fim do turno. Se você mora em Anápolis e isso virou rotina, este texto mostra por onde começar.
@@ -24,11 +25,11 @@ Se você se viu em algum desses, os textos sobre [voz de professor](/blog/voz-de
 
 ## Otorrino ou fono?
 
-Os dois, na ordem certa. Rouquidão que passa de 15 dias precisa que o otorrino olhe a laringe. Ele diz o que há ali. Depois o fono cuida de como você usa a voz.
+Os dois, na ordem certa. Rouquidão que passa de 15 dias precisa que o otorrino olhe a laringe. Se já passou de 3 semanas, peça urgência. Ele diz o que há ali. Depois o fono cuida de como você usa a voz.
 
 Se a voz só cansa, sem rouquidão que fica, você pode começar pela avaliação de voz. Se eu perceber que falta exame, peço para passar no médico antes.
 
-Procure o médico sem esperar se houver falta de ar, sangue ao tossir, caroço no pescoço ou dor forte para engolir.
+Procure o médico sem esperar se você fuma, se operou o pescoço ou foi intubado há pouco tempo, ou se houver sangue ao tossir, caroço no pescoço ou dor para engolir. Falta de ar é urgência: ligue 192.
 
 ## Como é o atendimento
 
@@ -50,7 +51,7 @@ Todo fono tem registro no Conselho, e o título de especialista também é públ
 
 ## O que ajuda enquanto a consulta não chega
 
-- Beba água em goles ao longo do dia, ainda mais na [época da seca](/blog/tempo-seco-em-anapolis-e-a-voz/).
+- Beba água em goles ao longo do dia, ainda mais na [época da seca](/blog/tempo-seco-em-anapolis-e-a-voz/). Se o médico limita o seu líquido, siga o que ele mandou.
 - Fale de perto, em vez de falar alto.
 - Faça pausas curtas de silêncio entre uma conversa e outra.
 - Não cochiche para poupar a voz. Fale baixo, com a voz normal.
@@ -77,3 +78,4 @@ O atendimento é particular, com nota fiscal. Alguns contratos devolvem parte do
 
 - Stachler R. J. e colaboradores. Diretriz americana sobre rouquidão, com a hora de examinar a laringe. Otolaryngology–Head and Neck Surgery, 2018. [doi.org/10.1177/0194599817751030](https://doi.org/10.1177/0194599817751030)
 - Varma M. e colaboradores. Cuidado da voz por vídeo, revisão de 12 estudos. Indian Journal of Otolaryngology and Head & Neck Surgery, 2025. [doi.org/10.1007/s12070-025-05775-z](https://doi.org/10.1007/s12070-025-05775-z)
+- Ministério da Saúde. Protocolo do câncer de cabeça e pescoço, com os sinais que pedem investigação rápida. 2026. [gov.br/conitec](https://www.gov.br/conitec/pt-br/midias/protocolos/2026/pcdt-cancer-epidermoide-de-cabeca-e-pescoco.pdf)

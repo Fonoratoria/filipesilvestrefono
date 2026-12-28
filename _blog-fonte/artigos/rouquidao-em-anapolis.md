@@ -5,6 +5,7 @@ descricao: Rouco há dias em Anápolis? Veja quando dá para esperar, quando pro
 palavra_chave: rouquidão em anápolis
 categoria: Voz
 data: 2026-12-23
+atualizado: 2026-12-28
 resumo: Rouco há dias e sem saber quem procurar em Anápolis? Veja por onde começar, pelo SUS ou no particular, e o que não pode esperar.
 ---
 
@@ -62,7 +63,7 @@ A avaliação comigo é em casa, no consultório ou por vídeo. Como ela funcion
 
 ## Enquanto a consulta não chega
 
-- Beba água em goles ao longo do dia, ainda mais na [época da seca](/blog/tempo-seco-em-anapolis-e-a-voz/).
+- Beba água em goles ao longo do dia, ainda mais na [época da seca](/blog/tempo-seco-em-anapolis-e-a-voz/). Quem tem limite de líquido por causa do coração ou do rim segue o que o médico mandou.
 - Fale menos e de perto. Não grite de um cômodo para o outro.
 - Não cochiche para poupar a voz. Fale baixo, com a voz normal.
 - Fique longe do cigarro e da fumaça.

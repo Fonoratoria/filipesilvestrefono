@@ -5,20 +5,20 @@ descricao: Rouquidão que não passa em 15 dias pede exame. Veja quando procurar
 palavra_chave: rouquidão que não passa
 categoria: Voz
 resumo: Rouca há mais de duas semanas? Saiba quando procurar otorrino e fonoaudiólogo, quais sinais não podem esperar e o que fazer em casa enquanto isso.
-atualizado: 2026-12-22
+atualizado: 2026-12-28
 ---
 
 Se a sua voz está rouca há mais de 15 dias, o caminho é procurar um otorrinolaringologista, o médico do nariz, do ouvido e da garganta. Ele examina a laringe, a caixa da voz, e consegue dizer o que está acontecendo.
 
-Rouquidão é sinal, não doença. Ela aparece quando as pregas vocais, duas dobras dentro da laringe que vibram para formar o som, ficam inchadas ou irritadas. Uma gripe ou um dia de muito grito costuma deixar a voz rouca por pouco tempo, e ela volta sozinha.
+Rouquidão é sinal, não doença. Ela aparece quando as [pregas vocais](/blog/cordas-vocais-onde-ficam/), duas dobras dentro da laringe que vibram para formar o som, ficam inchadas ou irritadas. Uma gripe ou um dia de muito grito costuma deixar a voz rouca por pouco tempo, e ela volta sozinha.
 
 O problema é a rouquidão que fica. No atendimento, é comum ouvir a frase "achei que ia passar sozinha". Às vezes passa mesmo. Quando não passa, a voz está pedindo um olhar mais de perto.
 
 ## A regra dos 15 dias
 
-Eu uso uma regra simples como ponto de partida: rouquidão que não passa, ou seja, que dura mais de 15 dias, merece avaliação. Não é motivo de susto. É motivo para tirar a dúvida com um exame.
+Eu uso uma regra simples como ponto de partida: rouquidão que não passa, ou seja, que dura mais de 15 dias, merece avaliação. Não é motivo de susto. É motivo para tirar a dúvida com um exame. Passou de 3 semanas, peça urgência: o protocolo do Ministério da Saúde põe esse prazo entre os sinais que pedem investigação mais rápida.
 
-Isso vale mesmo quando você se sente bem e não sente dor. Muitas alterações nas pregas vocais não doem, e a rouquidão pode ser o sinal que aparece. Anote quando a voz começou a mudar, porque essa data ajuda o médico a entender o caso.
+A regra vale mesmo quando você se sente bem e não sente dor. Muitas alterações nas pregas vocais não doem, e a rouquidão pode ser o sinal que aparece. Anote quando a voz começou a mudar, porque essa data ajuda o médico a entender o caso.
 
 ## Quando procurar ajuda
 
@@ -26,9 +26,11 @@ Não espere os 15 dias se aparecer algum destes sinais:
 
 - Você fuma, ou fumou até pouco tempo atrás.
 - Sangue ao tossir ou ao pigarrear.
-- Dor para engolir.
+- Dor ou dificuldade para engolir, ou dor em um ouvido só.
 - Caroço no pescoço.
-- Falta de ar ou chiado ao respirar.
+- Rouquidão que começou depois de uma cirurgia no pescoço ou de ficar intubado.
+- Você vive da voz, como professor, pastor ou cantor.
+- Falta de ar ou barulho para puxar o ar. Nesse caso, vá ao pronto-socorro ou ligue para o SAMU no 192.
 - Perda de peso sem um motivo claro.
 - A voz some de vez e não volta em poucos dias.
 
@@ -42,7 +44,7 @@ O otorrino olha as pregas vocais por dentro, com um exame em que uma câmera fin
 
 O fonoaudiólogo cuida do uso da voz. Eu sou especialista em voz (título verificável no cadastro do Conselho) e observo como a sua voz funciona no dia a dia: a respiração, o volume, o pigarro e o jeito de falar no trabalho. Na avaliação, também faço análise acústica da voz no computador, com o programa Voxmetria.
 
-Remédio ou cirurgia, quando forem necessários, são decisões do médico. O meu papel é ajudar você a usar a voz de um jeito que não agrida as pregas. Os dois trabalhos andam juntos, e um não substitui o outro.
+[Remédio](/blog/remedio-para-rouquidao/) ou cirurgia, quando forem necessários, são decisões do médico. O meu papel é ajudar você a usar a voz de um jeito que não agrida as pregas. Os dois trabalhos andam juntos, e um não substitui o outro.
 
 Se o pigarro vem junto e a rouquidão aparece mais de manhã, vale ler sobre [refluxo e rouquidão](/blog/refluxo-e-rouquidao/). Se a voz falha mais no fim do dia, o texto sobre [nódulo nas cordas vocais](/blog/nodulo-nas-cordas-vocais/) explica uma das causas possíveis.
 
@@ -52,10 +54,10 @@ Em Anápolis, eu atendo em casa. Também atendo online, para quem prefere ou mor
 
 ## O que você pode fazer hoje
 
-- Beba água ao longo do dia. Ela ajuda a manter as pregas vocais hidratadas.
+- Beba água ao longo do dia. Ela ajuda a manter as pregas vocais hidratadas. Quem tem limite de líquido por causa do coração ou do rim segue o que o médico mandou.
 - Troque o pigarro por engolir a saliva ou dar um gole de água. Pigarrear muito irrita as pregas.
-- Evite cochichar. Parece poupar a voz, mas o cochicho força mais do que a fala normal.
-- Fale menos e sem gritar enquanto a rouquidão durar.
+- Evite cochichar. Para poupar a voz, fale menos e baixo, com a voz normal.
+- Não grite enquanto a rouquidão durar.
 - Pastilhas podem aliviar a sensação na garganta, mas não chegam às pregas vocais. O que você engole segue para o esôfago.
 
 ## Perguntas frequentes
@@ -66,7 +68,7 @@ Pode, sim, principalmente quando vem de um resfriado ou de um período de muito 
 
 ### Cochichar ajuda a descansar a voz?
 
-Não. O cochicho força a voz mais do que parece, e por isso não é descanso. Para poupar a voz de verdade, fale menos e em volume tranquilo.
+O melhor é não contar com isso. Para poupar a voz de verdade, fale menos e em volume tranquilo.
 
 ### Preciso passar pelo otorrino antes de procurar fono?
 
@@ -80,3 +82,4 @@ Sim, online, para quem mora em outra cidade. Em Anápolis, o atendimento é em c
 
 - Sociedade Brasileira de Fonoaudiologia. Respostas para perguntas frequentes na área de voz. [sbfa.org.br](https://www.sbfa.org.br/2025/arquivos/faqs/faq_voz.pdf)
 - Stachler R. J. e colaboradores. Diretriz americana sobre rouquidão, com a hora de examinar a laringe. Otolaryngology–Head and Neck Surgery, 2018. [doi.org/10.1177/0194599817751030](https://doi.org/10.1177/0194599817751030)
+- Ministério da Saúde. Protocolo do câncer de cabeça e pescoço, com os sinais que pedem investigação rápida. 2026. [gov.br/conitec](https://www.gov.br/conitec/pt-br/midias/protocolos/2026/pcdt-cancer-epidermoide-de-cabeca-e-pescoco.pdf)

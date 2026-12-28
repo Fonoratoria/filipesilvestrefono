@@ -5,7 +5,7 @@ descricao: Nódulo nas cordas vocais (pregas vocais), o chamado calo, pode apare
 palavra_chave: nódulo nas cordas vocais
 categoria: Voz
 resumo: Voz que cansa e fica rouca pode ser nódulo, o calo das cordas vocais. Entenda como ele aparece, por que se forma e quando procurar um otorrino.
-atualizado: 2026-12-22
+atualizado: 2026-12-28
 ---
 
 Voz que cansa no meio do dia, falha quando você fala por muito tempo e volta ao normal depois de um descanso pode ter relação com um nódulo nas cordas vocais. O nódulo é uma pequena lesão que se forma nas pregas vocais, geralmente por uso intenso ou inadequado da voz. As pessoas costumam chamar de calo, e o nome ajuda a entender o que acontece.
@@ -16,7 +16,7 @@ No atendimento de voz, é comum encontrar esse quadro em quem fala muito, todos 
 
 ## O calo nas cordas vocais
 
-As pregas vocais se encontram e batem uma na outra a cada vez que você fala ou canta. Quando um ponto recebe mais atrito do que aguenta, ele engrossa. É parecido com a sola do pé de quem anda descalço o dia todo: a pele fica mais grossa justamente no lugar que mais aperta.
+As [pregas vocais](/blog/cordas-vocais-onde-ficam/) se encontram e batem uma na outra a cada vez que você fala ou canta. Quando um ponto recebe mais atrito do que aguenta, ele engrossa. É parecido com a sola do pé de quem anda descalço o dia todo: a pele fica mais grossa justamente no lugar que mais aperta.
 
 Por causa desse atrito, os nódulos costumam aparecer dos dois lados das pregas. Eles costumam aparecer em quem usa a voz muito e com força, como professores, pastores, cantores, vendedores e atendentes de telefone. Quem usa a voz de forma inadequada, mesmo sem uma rotina pesada, também pode ter o problema. Se você dá aula, vale ler [voz de professor](/blog/voz-de-professor/).
 
@@ -51,18 +51,20 @@ Muitas vezes, o primeiro passo é o trabalho com o fono, que ajusta o uso da voz
 
 Marque com o otorrino se:
 
-- A rouquidão ou o cansaço de voz dura mais de 15 dias.
+- A rouquidão ou o cansaço de voz dura mais de 15 dias. Se já passou de 3 semanas, peça urgência.
 - A voz falha com frequência, mesmo depois de descansar.
 - Você sente dor ao falar ou ao engolir.
-- Aparece sangue ao tossir, caroço no pescoço ou falta de ar.
+- Aparece sangue ao tossir ou caroço no pescoço. Não espere os 15 dias.
 
-Nada disso significa, sozinho, que é grave. Significa que é hora de olhar a laringe com calma.
+Nada disso significa, sozinho, que é grave. Significa que é hora de olhar a laringe.
+
+Falta de ar é urgência. Ligue 192.
 
 ## O que você pode fazer hoje
 
-- Aqueça a voz antes de falar muito, por 5 a 10 minutos, com "brrr" de lábios fechados, "mmm" com a boca fechada e uma sirene suave do grave para o agudo.
-- Desaqueça no fim do dia, falando baixo por alguns minutos e com sons leves.
-- Beba água ao longo do dia.
+- Espere o exame antes de começar exercícios de voz. O fono mostra quais servem para o seu caso e por quanto tempo.
+- No fim do dia, dê um tempo de silêncio para a voz.
+- Beba água ao longo do dia. Se o médico limita o seu líquido, siga o que ele mandou.
 - Não cochiche nem grite para chamar atenção. Use um tom médio.
 - Troque o pigarro por um gole de água.
 
@@ -96,3 +98,4 @@ Depende do caso e do que o otorrino disser. Cantar exige técnica, e a voz cansa
 - Mansuri B. e colaboradores. Cuidado sem cirurgia nos nódulos das pregas vocais, revisão de 21 estudos. Journal of Voice, 2018. [doi.org/10.1016/j.jvoice.2017.08.023](https://doi.org/10.1016/j.jvoice.2017.08.023)
 - Stachler R. J. e colaboradores. Diretriz americana sobre rouquidão, com a hora de examinar a laringe. Otolaryngology–Head and Neck Surgery, 2018. [doi.org/10.1177/0194599817751030](https://doi.org/10.1177/0194599817751030)
 - Sociedade Brasileira de Fonoaudiologia. Respostas para perguntas frequentes na área de voz. [sbfa.org.br](https://www.sbfa.org.br/2025/arquivos/faqs/faq_voz.pdf)
+- Ministério da Saúde. Protocolo do câncer de cabeça e pescoço, com os sinais que pedem investigação rápida. 2026. [gov.br/conitec](https://www.gov.br/conitec/pt-br/midias/protocolos/2026/pcdt-cancer-epidermoide-de-cabeca-e-pescoco.pdf)

@@ -6,6 +6,7 @@ palavra_chave: avaliação acústica da voz
 categoria: Voz
 data: 2026-12-22
 resumo: A voz é gravada com microfone e o computador mede o som. Entenda o que os números dizem, o que eles não dizem e como é o exame.
+atualizado: 2026-12-28
 ---
 
 "Minha voz está diferente, mas não sei explicar." Eu ouço isso toda semana. A avaliação acústica ajuda a pôr em números e em imagem aquilo que você sente e que os outros escutam.
@@ -50,11 +51,11 @@ A gravação fica guardada como retrato daquele dia. Mais para a frente, dá par
 
 ## Dá para fazer pelo celular?
 
-Em parte. Uma revisão que juntou dez estudos comparou gravações de celular e de microfone profissional. Algumas medidas mudaram conforme o aparelho. Então a gravação do celular ajuda a acompanhar a voz no atendimento online, mas para medir com cuidado o microfone certo faz diferença.
+Em parte. Uma revisão que juntou dez estudos comparou gravações de celular e de microfone profissional. Algumas medidas mudaram conforme o aparelho. Então a gravação do celular ajuda a ouvir a voz no atendimento online, sempre com o mesmo aparelho. Para medir, eu uso o microfone profissional.
 
 ## Quando procurar ajuda
 
-Rouquidão que passa de 15 dias pede exame da laringe com o otorrino. Vá antes se houver falta de ar, sangue ao tossir, caroço no pescoço ou dor para engolir. A avaliação da voz com o fono completa esse exame, e um não substitui o outro.
+Rouquidão que passa de 15 dias pede exame da laringe com o otorrino. Vá antes se você fuma, se operou ou foi intubado há pouco tempo, ou se houver sangue ao tossir, caroço no pescoço ou dor para engolir. Falta de ar é urgência: ligue 192. A avaliação da voz com o fono completa esse exame, e um não substitui o outro.
 
 Em Anápolis, eu faço essa avaliação de forma presencial. Veja [como funciona o atendimento de voz](/voz.html).
 

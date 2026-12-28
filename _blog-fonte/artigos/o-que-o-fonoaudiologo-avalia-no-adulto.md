@@ -6,6 +6,7 @@ palavra_chave: o que o fonoaudiólogo avalia
 categoria: Voz
 data: 2026-12-22
 resumo: Voz, engolir e fala: veja o que o fono avalia no adulto, quem procurar primeiro e as dúvidas que mais aparecem no WhatsApp.
+atualizado: 2026-12-28
 ---
 
 Muita gente só ouviu falar de fono na época da escola. Aí a voz falha, o pai começa a engasgar ou a fala enrola depois de um AVC, e ninguém sabe a quem recorrer.
@@ -33,7 +34,10 @@ Eu atendo só adultos e idosos, em voz, deglutição e fala. Sou especialista em
 - **Rouquidão com mais de 15 dias:** otorrino primeiro, para olhar a laringe. O fono entra em seguida.
 - **Engasgo frequente:** pode marcar com o fono e avisar o médico que acompanha a pessoa.
 - **Fala que enrolou ou sumiu de repente:** é urgência. Ligue 192 na hora.
-- **Falta de ar ou febre depois de engasgar:** atendimento médico no mesmo dia.
+- **Falta de ar depois de engasgar:** é urgência. Ligue 192. Veja [o que fazer na hora do engasgo](/blog/engasgo-no-idoso/).
+- **Febre depois de engasgar:** atendimento médico no mesmo dia.
+- **Comida que para no caminho, dor ao engolir ou perda de peso:** médico primeiro.
+- **Não desce nem a saliva depois de comer:** pronto-socorro.
 - **Voz cansada no fim do expediente, faz meses:** dá para começar por qualquer um dos dois. Um encaminha para o outro.
 
 O fono não dá diagnóstico de doença nem receita remédio. Ele avalia como a voz, a fala e a deglutição funcionam, e cuida disso.
@@ -70,3 +74,4 @@ A idade sozinha não impede. O objetivo muda de pessoa para pessoa: comer com ma
 
 - Sociedade Brasileira de Fonoaudiologia. Respostas para perguntas frequentes na área de voz. [sbfa.org.br](https://www.sbfa.org.br/2025/arquivos/faqs/faq_voz.pdf)
 - Stachler R. J. e colaboradores. Diretriz americana sobre rouquidão, com a hora de examinar a laringe. Otolaryngology–Head and Neck Surgery, 2018. [doi.org/10.1177/0194599817751030](https://doi.org/10.1177/0194599817751030)
+- Mari e colaboradores. Dificuldade para engolir, recomendações europeias. United European Gastroenterology Journal, 2025. [doi.org/10.1002/ueg2.70062](https://doi.org/10.1002/ueg2.70062)

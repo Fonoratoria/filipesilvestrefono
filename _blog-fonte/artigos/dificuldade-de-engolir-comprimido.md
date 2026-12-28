@@ -5,14 +5,14 @@ descricao: Dificuldade de engolir comprimido? Entenda por que ele trava na garga
 palavra_chave: dificuldade de engolir comprimido
 categoria: Disfagia
 resumo: Comprimido que fica preso na garganta pode ser só pressa ou boca seca, mas também pode ser sinal de dificuldade para engolir. Veja o que fazer com segurança.
-atualizado: 2026-12-22
+atualizado: 2026-12-28
 ---
 
 Alguém engole o comprimido, sente aquele nó na garganta e começa a tossir. Muitas vezes, o problema é a pressa, a boca seca ou o tamanho do comprimido, e alguns cuidados simples ajudam. Quando o comprimido trava sempre, ou vem com tosse e engasgo, pode ser sinal de dificuldade para engolir.
 
 O que vem abaixo serve para o dia a dia. Qualquer dúvida sobre o remédio em si é para o médico ou o farmacêutico.
 
-Quem tem o comprimido travado com frequência costuma ficar tenso na hora de tomar o remédio. Essa tensão piora o problema, porque a pessoa engole com pressa e com o pescoço duro. Por isso, o primeiro passo é desacelerar. Respirar devagar antes de tomar o remédio e sentar com calma ajudam a reduzir essa pressa.
+Quem tem o comprimido travado com frequência costuma ficar tenso na hora de tomar o remédio. Essa tensão pode atrapalhar, porque a pessoa engole com pressa. Por isso, o primeiro passo é desacelerar. Respirar devagar antes de tomar o remédio e sentar com calma ajudam a reduzir essa pressa.
 
 ## Por que o comprimido trava
 
@@ -27,7 +27,7 @@ Muitas vezes, mais de um fator se soma. Um comprimido grande, com a boca seca e 
 
 ## O que costuma ajudar
 
-Tome o remédio sentado, com as costas retas, nunca deitado. Se você não tosse nem se engasga com líquido, um gole de água antes molha a boca e ajuda o comprimido a descer. Quem se engasga com água não deve tentar isso e precisa de avaliação.
+Tome o remédio sentado, com as costas retas, um comprimido por vez, e não deite logo depois. Se você não tosse nem se engasga com líquido, um gole de água antes molha a boca e ajuda o comprimido a descer. Quem se engasga com água não deve tentar isso e precisa de avaliação.
 
 Existem posições de cabeça e jeitos de engolir que ajudam algumas pessoas e atrapalham outras. Por isso eles não entram em lista de internet: quem escolhe é o fono, depois de avaliar.
 
@@ -43,7 +43,7 @@ Alguns recomendam engolir o comprimido junto com um alimento pastoso, como um po
 
 1. Sente a pessoa com as costas retas.
 2. Se não houver tosse com líquido, dê um gole de água antes.
-3. Engula devagar, sem pressa.
+3. Um comprimido por vez, devagar e sem pressa.
 4. Não triture nem abra o comprimido sem perguntar.
 5. Anote quando o comprimido travou e qual era, para levar à consulta.
 
@@ -54,6 +54,7 @@ Vale também escolher um horário tranquilo para a tomada, sem a correria da sa�
 Procure avaliação com o médico e com o fono se houver:
 
 - Travamento frequente, mesmo sentado e sem pressa.
+- Dor ao engolir ou dor no peito depois de um comprimido. Procure o médico logo.
 - Tosse, engasgo ou voz molhada ao engolir.
 - Comida que sobra na boca depois das refeições.
 - Perda de peso ou recusa de alimentos.
@@ -75,3 +76,9 @@ Depende. Um gole pequeno costuma ajudar quem não tosse com líquido. Quem se en
 
 ### Quem decide a forma de tomar o remédio?
 O médico ou o farmacêutico. Eles sabem se o remédio pode ser partido, aberto ou misturado com alimento. Leve essa dúvida para a consulta ou para a farmácia. Na farmácia, o farmacêutico pode orientar sobre a forma correta de tomar cada remédio.
+
+## Fontes
+
+- Ferreira-Neto e colaboradores. Orientações para quem tem dificuldade de engolir comprimido, revisão de estudos. Journal of Advanced Nursing, 2024. [doi.org/10.1111/jan.15910](https://doi.org/10.1111/jan.15910)
+- Blaszczyk e colaboradores. Comprimido triturado em quem tem disfagia ou usa sonda, revisão. Drugs & Aging, 2023. [doi.org/10.1007/s40266-023-01056-y](https://doi.org/10.1007/s40266-023-01056-y)
+- Abdi e colaboradores. Remédios que podem ferir o esôfago, revisão. Gastroenterology and Hepatology From Bed to Bench, 2022. [doi.org/10.22037/ghfbb.v15i3.2591](https://doi.org/10.22037/ghfbb.v15i3.2591)

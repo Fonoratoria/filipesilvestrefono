@@ -6,6 +6,7 @@ palavra_chave: disfagia em anápolis
 categoria: Disfagia
 data: 2026-12-22
 resumo: SAMU, médico, posto de saúde ou fono? Um guia curto para a família de Anápolis saber quem chamar em cada situação.
+atualizado: 2026-12-28
 ---
 
 A pessoa tosse no almoço, demora para terminar o prato e a família fica olhando, sem saber se é normal. Ligar para quem?
@@ -14,7 +15,7 @@ Este é um guia curto para quem mora em Anápolis. Salve no celular e mande para
 
 ## Ligue 192 ou vá ao pronto-socorro
 
-- Engasgo com falta de ar, ou lábios e rosto arroxeados.
+- Engasgo com falta de ar, ou lábios e rosto arroxeados. Veja [o que fazer na hora](/blog/engasgo-no-idoso/) enquanto o socorro não chega.
 - Desmaio durante a refeição ou logo depois.
 - Fala enrolada, boca torta ou fraqueza de um lado do corpo que apareceu de repente.
 - Não consegue engolir nem a própria saliva.
@@ -23,17 +24,18 @@ O número 192 é o do SAMU, e a ligação é gratuita.
 
 ## Procure o médico no mesmo dia
 
-- Febre, tosse que não passa ou falta de ar nos dias depois de um engasgo.
+- Febre ou tosse que não passa nos dias depois de um engasgo. Com falta de ar, vá ao pronto-socorro.
 - Pessoa muito sonolenta, que não acorda direito para comer.
 - Parou de comer ou de beber.
 
 ## Marque uma avaliação com o fono
 
+Emagreceu sem querer, sente dor ao engolir ou a dificuldade só piora? Marque o médico logo, e depois o fono. Nos outros casos, comece por aqui:
+
 - Tosse ou pigarro quase toda vez que bebe água.
-- Comida que parece ficar parada na garganta.
+- Comida que parece ficar parada na garganta. Procure também o médico, porque a causa pode estar no esôfago.
 - Voz molhada depois de engolir.
 - Refeição que passou a demorar muito.
-- Emagreceu sem querer, junto com algum desses sinais. Avise também o médico.
 - Teve AVC, tem Parkinson, demência, câncer de cabeça e pescoço, ou saiu da UTI. Engolir pode ficar difícil nesses casos, e em outros também.
 
 A dificuldade para engolir tem nome: disfagia. Ela é mais comum do que parece. Uma revisão que juntou dados de mais de 33 mil idosos que moram em casa achou alguma alteração para engolir em cerca de um a cada cinco.

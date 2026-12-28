@@ -5,13 +5,13 @@ descricao: Idoso acamado engasgando na hora de comer ou de tomar remédio? Veja 
 palavra_chave: engasgo idoso acamado
 categoria: Disfagia
 data: 2026-12-03
-atualizado: 2026-12-22
+atualizado: 2026-12-28
 resumo: Engasgo em quem passa o dia na cama pede cuidados especiais. Veja a posição para comer, a limpeza da boca e quando chamar ajuda.
 ---
 
 Quem passa a maior parte do dia na cama tem mais risco de engasgar. A posição deitada, a fraqueza dos músculos, o cansaço e, às vezes, a sonolência deixam a deglutição mais lenta e menos protegida.
 
-Para a família, a hora de comer vira tensão. Alguns cuidados simples costumam deixar a refeição bem mais segura.
+Para a família, a hora de comer vira tensão. Alguns cuidados simples ajudam.
 
 ## A posição faz diferença
 
@@ -28,11 +28,11 @@ Para a família, a hora de comer vira tensão. Alguns cuidados simples costumam 
 - Ambiente calmo, sem TV alta nem conversa paralela.
 - Remédio: pergunte ao médico ou ao farmacêutico se pode ser triturado ou se existe outra forma. Alguns remédios não podem ser partidos. O texto sobre [dificuldade de engolir comprimido](/blog/dificuldade-de-engolir-comprimido/) explica os cuidados.
 
-## A boca limpa também protege
+## A boca limpa também conta
 
 Quem fica muito tempo na cama costuma ter a boca mais seca e menos limpa. Quando a saliva com bactérias desce para o pulmão, ela pode causar [pneumonia aspirativa](/blog/pneumonia-aspirativa/).
 
-Escovar dentes, gengiva, língua e prótese todo dia é um cuidado de proteção, mesmo nos dias em que a pessoa não come pela boca.
+Escove dentes, gengiva, língua e prótese todo dia, mesmo nos dias em que a pessoa não come pela boca. É simples e seguro, embora os estudos ainda não provem que evita pneumonia.
 
 ## Sinais de alerta
 
@@ -40,7 +40,7 @@ Escovar dentes, gengiva, língua e prótese todo dia é um cuidado de proteção
 - Voz molhada, com som de gargarejo, depois de comer.
 - Febre, respiração mais rápida ou catarro sem gripe.
 - Recusa de comida ou perda de peso.
-- Engasgo com falta de ar ou pele arroxeada: é emergência. Ligue 192.
+- Engasgo com falta de ar ou pele arroxeada: é emergência. Ligue 192 e veja [o que fazer na hora](/blog/engasgo-no-idoso/). Combine antes com o médico como agir com a pessoa na cama.
 
 > Engasgo frequente em quem está acamado não é para ir levando. Uma avaliação mostra o que é seguro oferecer.
 
@@ -58,7 +58,7 @@ Depende. Para algumas pessoas o canudo ajuda a controlar o gole. Para outras, fa
 
 ### Engrossar a comida ajuda?
 
-Ajuda muitas pessoas, mas a consistência certa muda de um caso para outro, e a errada pode atrapalhar. Essa escolha sai da avaliação.
+Depende. Pode facilitar para algumas pessoas, mas também pode fazer comer menos e perder peso. Essa escolha sai da avaliação.
 
 ### A fono atende quem não sai da cama?
 

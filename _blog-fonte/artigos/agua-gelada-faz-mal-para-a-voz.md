@@ -6,6 +6,7 @@ palavra_chave: água gelada faz mal para a voz
 categoria: Voz
 data: 2026-12-22
 resumo: O gelado desce por outro caminho e não encosta nas cordas vocais. Ainda assim, tem gente sensível. Veja o que se sabe de verdade.
+atualizado: 2026-12-28
 ---
 
 Tem cantor que foge do gelo, professora que só toma água morna e avó que briga por causa do sorvete. Quase todo mundo cresceu ouvindo que gelado acaba com a voz.
@@ -34,7 +35,7 @@ Isso é relato, e ainda não tem estudo que explique bem. Mas, se acontece com v
 
 ## O que pesa de verdade
 
-- **Beber pouca água.** Os estudos sobre hidratação ligam a falta de líquido a mais esforço para falar.
+- **Beber pouca água.** Nos estudos, a falta de líquido piorou algumas medidas da voz.
 - **Gritar** ou falar por cima do barulho.
 - **Fumar e beber demais.** Expliquei em [cigarro, bebida e a voz](/blog/cigarro-e-bebida-fazem-mal-para-a-voz/).
 - **Falar horas sem pausa.**
@@ -58,7 +59,7 @@ Se você nunca sentiu diferença, pode. Se sente a garganta travar, deixe para d
 
 ### Estou rouco. Posso tomar água gelada?
 
-Pode, se não incomodar. O que conta é beber água ao longo do dia e dar descanso para a voz. Se a rouquidão passar de 15 dias, procure o otorrino.
+Pode, se não incomodar. O que conta é beber água ao longo do dia e dar descanso para a voz. Se o médico limita o seu líquido, siga o que ele mandou. Se a rouquidão passar de 15 dias, procure o otorrino.
 
 ### Gelado dá dor de garganta?
 

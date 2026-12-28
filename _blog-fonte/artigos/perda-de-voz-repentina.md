@@ -5,7 +5,7 @@ descricao: A voz sumiu do nada? Veja as causas mais comuns da perda de voz repen
 palavra_chave: perda de voz repentina
 categoria: Voz
 resumo: Acordou sem voz ou ela sumiu no meio de uma conversa? Veja as causas mais comuns, os sinais de urgência e os cuidados das primeiras 48 horas.
-atualizado: 2026-12-22
+atualizado: 2026-12-28
 ---
 
 Acordar sem voz, ou perdê-la no meio de uma conversa, assusta qualquer pessoa. Muitas vezes a causa é inflamação das pregas vocais ou excesso de uso da voz, e a voz volta sozinha em poucos dias, com cuidado.
@@ -30,7 +30,7 @@ Quando a perda de voz vem de uma inflamação passageira, a voz tende a melhorar
 Não espere a consulta marcada se a perda de voz vier com qualquer um destes sinais. Nesse caso, ligue para o SAMU 192:
 
 - Falta de ar, ou dificuldade para respirar.
-- Engasgo, ou sensação de que algo está preso na garganta e não sai.
+- Engasgo que não sai. Se a pessoa não tosse, não fala ou não respira, comece a ajudar enquanto alguém liga. Veja [o que fazer na hora](/blog/engasgo-no-idoso/).
 - Fraqueza no rosto, na boca ou em um lado do corpo.
 
 Esses sinais pedem atendimento imediato, mesmo que a voz pareça um detalhe naquele momento.
@@ -44,7 +44,7 @@ Se não há sinal de urgência, a orientação é cuidar da voz nos dois primeir
 1. Fale pouco, e só o necessário.
 2. Quando falar, use tom suave e sem força. Falar baixo e suave cansa menos do que cochichar.
 3. Não cochiche. O cochicho força as pregas vocais mais do que a fala normal.
-4. Beba água ao longo do dia, em goles frequentes.
+4. Beba água ao longo do dia, em goles frequentes. Se o médico limita o seu líquido, siga o que ele mandou.
 5. Evite gritar, cantar e pigarrear com força.
 
 Se você precisa falar muito, como numa aula ou numa reunião, faça pausas curtas e combinadas com quem está ouvindo. Cada pausa é um tempo para a voz descansar.
@@ -58,7 +58,9 @@ Marque uma consulta com otorrinolaringologista se:
 - A voz não volta em poucos dias.
 - A rouquidão continua depois de a voz voltar, por mais de 15 dias.
 - Há dor para engolir, sangue ao tossir ou caroço no pescoço.
-- Você é fumante e a voz não se recupera.
+- Você fuma. Nesse caso, não espere.
+- A voz sumiu depois de uma cirurgia ou de uma intubação. Procure logo.
+- Você usa remédio que afina o sangue e a voz sumiu de repente. Procure logo, e não pare o remédio por conta própria.
 
 ## Depois que a voz voltar
 
@@ -75,7 +77,7 @@ Quando a voz volta em poucos dias e não há falta de ar, costuma ser cansaço d
 Não. O cochicho exige mais força das pregas vocais do que a fala normal, então ele não funciona como descanso. Prefira falar pouco, em tom suave e sem esforço.
 
 ### Quanto tempo espero antes de procurar ajuda?
-Se a voz não voltar em poucos dias, marque uma consulta. Se houver falta de ar, engasgo ou fraqueza no rosto ou no corpo, ligue 192 na hora. Não espere para ver se melhora sozinha.
+Se a voz não voltar em poucos dias, marque uma consulta. Se você fuma, usa remédio que afina o sangue, ou operou ou foi intubado há pouco tempo, procure logo. Se houver falta de ar, engasgo que não sai ou fraqueza no rosto ou no corpo, ligue 192 na hora. Não espere para ver se melhora sozinha.
 
 ### A fonoaudiologia pode ajudar depois da perda de voz?
 Pode, principalmente depois da avaliação com o médico. A fono orienta o uso da voz, a respiração e a rotina do dia. Como Especialista em Voz, eu faço esse acompanhamento com cada pessoa, de forma individualizada.

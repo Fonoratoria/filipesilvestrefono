@@ -5,11 +5,11 @@ descricao: Saliva acumulando na boca, engasgo com a própria saliva ou saliva es
 palavra_chave: dificuldade para engolir a saliva
 categoria: Disfagia
 data: 2026-12-03
-atualizado: 2026-12-22
+atualizado: 2026-12-28
 resumo: Engasgar com a própria saliva ou sentir que ela acumula na boca tem várias causas. Veja quais são e quando procurar avaliação.
 ---
 
-A gente engole saliva centenas de vezes por dia, sem perceber. Quando isso fica difícil, a pessoa nota de várias formas:
+A gente engole saliva o dia todo, sem perceber. Quando isso fica difícil, a pessoa nota de várias formas:
 
 - Saliva que acumula na boca ou escorre pelo canto dos lábios.
 - Engasgo com a própria saliva, principalmente deitado.
@@ -23,7 +23,7 @@ A lista é aberta. Algumas causas frequentes:
 
 - Mudanças da idade e fraqueza dos músculos da garganta.
 - AVC, Parkinson e outras doenças neurológicas. No Parkinson, a pessoa engole menos vezes, e a saliva acumula.
-- Refluxo, que irrita a garganta e aumenta o pigarro. O texto sobre [refluxo e rouquidão](/blog/refluxo-e-rouquidao/) explica essa ligação.
+- Refluxo, em alguns casos. Pigarro sozinho não prova refluxo, e o médico investiga. Leia o texto sobre [refluxo e rouquidão](/blog/refluxo-e-rouquidao/).
 - Remédios que mudam a saliva: alguns aumentam, outros secam a boca.
 - Inflamação na garganta, quando a dor faz a pessoa evitar engolir.
 
@@ -32,6 +32,7 @@ A lista é aberta. Algumas causas frequentes:
 ## Sinais de urgência
 
 - Dificuldade para engolir a saliva que começou de repente, com febre alta, dor forte, voz abafada ou falta de ar: procure atendimento na hora.
+- Não consegue engolir nem a saliva depois de comer: pode ser comida presa. Vá ao pronto-socorro.
 - Junto com boca torta, fala enrolada ou fraqueza de um lado do corpo: pode ser AVC. Ligue 192.
 
 ## Quem faz o quê
@@ -59,8 +60,14 @@ De vez em quando, pode acontecer com qualquer pessoa. Quando é frequente, ou ve
 
 ### Saliva escorrendo no idoso tem jeito?
 
-Muitas vezes dá pra trabalhar, com exercício, postura e o hábito de engolir mais vezes. O que fazer depende da causa, por isso começa pela avaliação.
+Em alguns casos dá pra melhorar, treinando engolir mais vezes. Os estudos ainda são pequenos, por isso a gente mede no começo e ao longo do treino. O médico também tem opções. O que fazer depende da causa, e quem mostra o caminho é a avaliação.
 
 ### Preciso de pedido médico para a avaliação?
 
 No atendimento particular, não. Quando aparece suspeita de outra doença, eu encaminho para o médico.
+
+## Fontes
+
+- McNaney e colaboradores. Pulseira que vibra para lembrar de engolir no Parkinson, estudo com 28 pessoas. Journal of Rehabilitation and Assistive Technologies Engineering, 2019. [doi.org/10.1177/2055668319852529](https://doi.org/10.1177/2055668319852529)
+- Nicaretta e colaboradores. Produção de saliva em pessoas com Parkinson que babam. Arquivos de Gastroenterologia, 2013. [doi.org/10.1590/S0004-28032013000100009](https://doi.org/10.1590/S0004-28032013000100009)
+- Mari A. e colaboradores. Recomendações europeias sobre dificuldade para engolir na garganta e no esôfago. United European Gastroenterology Journal, 2025. [doi.org/10.1002/ueg2.70062](https://doi.org/10.1002/ueg2.70062)
