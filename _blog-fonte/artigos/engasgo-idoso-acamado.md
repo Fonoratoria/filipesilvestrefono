@@ -40,7 +40,7 @@ Escove dentes, gengiva, língua e prótese todo dia, mesmo nos dias em que a pes
 - Voz molhada, com som de gargarejo, depois de comer.
 - Febre, respiração mais rápida ou catarro sem gripe.
 - Recusa de comida ou perda de peso.
-- Engasgo com falta de ar ou pele arroxeada: é emergência. Ligue 192 e veja [o que fazer na hora](/blog/engasgo-no-idoso/). Combine antes com o médico como agir com a pessoa na cama.
+- Engasgo com falta de ar ou pele arroxeada: é emergência. Ligue 192 e veja [o que fazer na hora](/blog/engasgo-no-idoso/#socorro). Combine antes com o médico como agir com a pessoa na cama.
 
 > Engasgo frequente em quem está acamado não é para ir levando. Uma avaliação mostra o que é seguro oferecer.
 

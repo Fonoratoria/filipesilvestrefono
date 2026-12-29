@@ -15,7 +15,7 @@ Este é um guia curto para quem mora em Anápolis. Salve no celular e mande para
 
 ## Ligue 192 ou vá ao pronto-socorro
 
-- Engasgo com falta de ar, ou lábios e rosto arroxeados. Veja [o que fazer na hora](/blog/engasgo-no-idoso/) enquanto o socorro não chega.
+- Engasgo com falta de ar, ou lábios e rosto arroxeados. Veja [o que fazer na hora](/blog/engasgo-no-idoso/#socorro) enquanto o socorro não chega.
 - Desmaio durante a refeição ou logo depois.
 - Fala enrolada, boca torta ou fraqueza de um lado do corpo que apareceu de repente.
 - Não consegue engolir nem a própria saliva.

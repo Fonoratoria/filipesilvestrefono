@@ -11,7 +11,7 @@ resumo: Sem saliva, a comida gruda e custa a descer. Veja o que costuma secar a 
 
 A saliva molha a comida e ajuda ela a escorregar. Quando falta saliva, o pão vira uma massa, o arroz gruda no céu da boca e engolir cansa. Há o que fazer para aliviar, e o primeiro passo é descobrir o que está secando a boca.
 
-> Se você tosse ou engasga com água, beber mais água não é a saída para a boca seca. Passe por uma avaliação antes. Se a comida parou e a pessoa não consegue falar, tossir nem respirar, ligue 192 e veja [o que fazer](/blog/engasgo-no-idoso/).
+> Se você tosse ou engasga com água, beber mais água não é a saída para a boca seca. Passe por uma avaliação antes. Se a comida parou e a pessoa não consegue falar, tossir nem respirar, ligue 192 e veja [o que fazer](/blog/engasgo-no-idoso/#socorro).
 
 ## O que costuma secar a boca
 

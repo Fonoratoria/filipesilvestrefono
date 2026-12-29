@@ -34,7 +34,7 @@ Eu atendo só adultos e idosos, em voz, deglutição e fala. Sou especialista em
 - **Rouquidão com mais de 15 dias:** otorrino primeiro, para olhar a laringe. O fono entra em seguida.
 - **Engasgo frequente:** pode marcar com o fono e avisar o médico que acompanha a pessoa.
 - **Fala que enrolou ou sumiu de repente:** é urgência. Ligue 192 na hora.
-- **Falta de ar depois de engasgar:** é urgência. Ligue 192. Veja [o que fazer na hora do engasgo](/blog/engasgo-no-idoso/).
+- **Falta de ar depois de engasgar:** é urgência. Ligue 192. Veja [o que fazer na hora do engasgo](/blog/engasgo-no-idoso/#socorro).
 - **Febre depois de engasgar:** atendimento médico no mesmo dia.
 - **Comida que para no caminho, dor ao engolir ou perda de peso:** médico primeiro.
 - **Não desce nem a saliva depois de comer:** pronto-socorro.

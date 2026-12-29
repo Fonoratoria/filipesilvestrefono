@@ -41,7 +41,7 @@ O lugar que a pessoa aponta engana. Comida que parece parar na garganta também 
 
 ## Sinais que não podem esperar
 
-- Engasgo com falta de ar ou pele arroxeada: é emergência. Ligue 192 e veja [o que fazer na hora](/blog/engasgo-no-idoso/).
+- Engasgo com falta de ar ou pele arroxeada: é emergência. Ligue 192 e veja [o que fazer na hora](/blog/engasgo-no-idoso/#socorro).
 - Não consegue engolir nem a saliva depois de comer: vá ao pronto-socorro.
 - Dificuldade para engolir que apareceu de repente, junto com boca torta, fala enrolada ou fraqueza de um lado do corpo: pode ser AVC. Ligue 192.
 - Febre, cansaço e catarro em quem engasga com frequência: procure o médico no mesmo dia. Pode ser [pneumonia aspirativa](/blog/pneumonia-aspirativa/).

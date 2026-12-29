@@ -66,7 +66,7 @@ Algumas orientações, como abaixar o queixo para engolir, só fazem sentido qua
 
 Sou pós-graduado em disfagia. Faço a avaliação clínica em casa, em Anápolis, e oriento a família quando o exame faz falta. O exame em si é feito em clínica ou hospital. Veja a [página sobre disfagia](/disfagia.html).
 
-> Se a pessoa engasga e não consegue falar, tossir nem respirar, não espere exame. Ligue 192 e veja [o que fazer no engasgo](/blog/engasgo-no-idoso/).
+> Se a pessoa engasga e não consegue falar, tossir nem respirar, não espere exame. Ligue 192 e veja [o que fazer no engasgo](/blog/engasgo-no-idoso/#socorro).
 
 ## Perguntas frequentes
 

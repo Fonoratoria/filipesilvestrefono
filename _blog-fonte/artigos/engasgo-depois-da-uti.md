@@ -11,7 +11,7 @@ resumo: Engasgar depois de tirar o tubo é comum e precisa de avaliação. Veja 
 
 Engasgar depois de sair da UTI é comum em quem respirou por um tubo na garganta, e não é para esperar passar. Avise hoje a equipe que deu a alta e peça uma avaliação de como a pessoa está engolindo. Se não conseguir falar com ela, procure o posto de saúde ou o médico que acompanha.
 
-> Engasgou e não consegue falar, tossir nem respirar? Ligue 192 e veja [o que fazer na hora](/blog/engasgo-no-idoso/). Falta de ar, barulho novo ao puxar o ar ou lábios roxos, mesmo sem engasgo, também é 192.
+> Engasgou e não consegue falar, tossir nem respirar? Ligue 192 e veja [o que fazer na hora](/blog/engasgo-no-idoso/#socorro). Falta de ar, barulho novo ao puxar o ar ou lábios roxos, mesmo sem engasgo, também é 192.
 
 ## É comum?
 

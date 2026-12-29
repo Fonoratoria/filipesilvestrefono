@@ -11,7 +11,7 @@ resumo: Alguns remédios podem atrapalhar o engolir. Veja quais são os tipos, o
 
 Pode ser o remédio, sim. Alguns dão sono, secam a boca, deixam os movimentos mais lentos ou machucam o esôfago, e isso atrapalha na hora de engolir. Mas nem sempre a culpa é dele: por isso, não pare nem troque nada antes de falar com o médico que receitou.
 
-> **Ligue 192** se inchou o rosto, os lábios ou a língua, se há falta de ar, se veio dor no peito de repente ou se a pessoa está tão sonolenta que é difícil acordar. Nessa hora, não dê comida, bebida nem remédio. Se ela engasgou e não consegue tossir, falar nem respirar, também é 192: veja [o que fazer](/blog/engasgo-no-idoso/).
+> **Ligue 192** se inchou o rosto, os lábios ou a língua, se há falta de ar, se veio dor no peito de repente ou se a pessoa está tão sonolenta que é difícil acordar. Nessa hora, não dê comida, bebida nem remédio. Se ela engasgou e não consegue tossir, falar nem respirar, também é 192: veja [o que fazer](/blog/engasgo-no-idoso/#socorro).
 
 ## Como um remédio pode atrapalhar
 

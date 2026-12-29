@@ -11,7 +11,7 @@ resumo: Existem dois tipos de dificuldade para engolir. Veja como diferenciar, q
 
 A comida que parece parar no caminho pode estar com problema em dois lugares: na boca e na garganta, ou no esôfago, que é o tubo que leva a comida até o estômago. Isso muda o exame, o médico e o tratamento.
 
-> A comida parou e a pessoa não consegue falar, tossir nem respirar? É engasgo: ligue 192 e veja [o que fazer](/blog/engasgo-no-idoso/). Se ela respira, mas não consegue engolir nem a saliva, vá ao pronto-socorro.
+> A comida parou e a pessoa não consegue falar, tossir nem respirar? É engasgo: ligue 192 e veja [o que fazer](/blog/engasgo-no-idoso/#socorro). Se ela respira, mas não consegue engolir nem a saliva, vá ao pronto-socorro.
 
 ## Os dois tipos
 

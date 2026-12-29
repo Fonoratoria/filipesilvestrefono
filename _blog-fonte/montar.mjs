@@ -82,7 +82,13 @@ function tokens(md, art) {
       lista = null;
     }
   };
-  const fechaCit = () => { if (cit.length) { out.push({ t: 'cit', html: `<aside class="destaque"><p>${inline(cit.join(' '), art)}</p></aside>`, texto: cit.join(' ') }); cit = []; } };
+  // "> {#nome} texto" dá endereço à caixa, pra um link cair direto nela
+  const fechaCit = () => {
+    if (!cit.length) return;
+    const [, id, texto] = cit.join(' ').match(/^(?:\{#([a-z0-9-]+)\}\s*)?(.*)$/);
+    out.push({ t: 'cit', html: `<aside class="destaque"${id ? ` id="${id}"` : ''}><p>${inline(texto, art)}</p></aside>`, texto });
+    cit = [];
+  };
   const fechaTudo = () => { fechaPar(); fechaLista(); fechaCit(); };
   for (const l0 of md.split('\n')) {
     const l = l0.trimEnd();
@@ -189,8 +195,10 @@ function conferir(art, corpo, slugs) {
     if (m) avisos.push(`${art.slug}: conferir "${m[0]}" (${r.porque})`);
   }
   for (const m of art.corpoMd.matchAll(/\]\((\/blog\/[^)\s]*)\)/g)) {
-    const alvo = m[1].replace(/^\/blog\/?/, '').replace(/\/$/, '').split('#')[0];
+    const alvo = m[1].split('#')[0].replace(/^\/blog\/?/, '').replace(/\/$/, '');
     if (alvo && !slugs.has(alvo)) erros.push(`${art.slug}: link interno quebrado ${m[1]}`);
+    const caixa = m[1].split('#')[1];
+    if (caixa && !artigos.some((a) => a.slug === alvo && a.corpoMd.includes(`{#${caixa}}`))) erros.push(`${art.slug}: link pra caixa que não existe ${m[1]}`);
   }
   if (art.descricao.length < 110 || art.descricao.length > 165) avisos.push(`${art.slug}: descrição com ${art.descricao.length} caracteres (bom: 120–160)`);
   if (art.titulo_seo.length > 65) avisos.push(`${art.slug}: titulo_seo com ${art.titulo_seo.length} caracteres (o Google corta perto de 60)`);

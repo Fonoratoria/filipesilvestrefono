@@ -11,7 +11,7 @@ resumo: O passo a passo para limpar a boca de quem está acamado ou engasga, e o
 
 Dá para limpar a boca de quem está na cama com menos risco de engasgo: a pessoa sentada, escova macia, um tiquinho de pasta e quase nada de água. Isso cuida dos dentes e da gengiva e tira bactérias da boca, mas ainda não está provado que evita pneumonia.
 
-> Se a pessoa engasgar e não conseguir falar, tossir nem respirar, pare tudo, ligue 192 e veja [o que fazer](/blog/engasgo-no-idoso/).
+> Se a pessoa engasgar e não conseguir falar, tossir nem respirar, pare tudo, ligue 192 e veja [o que fazer](/blog/engasgo-no-idoso/#socorro).
 
 ## Limpar a boca evita pneumonia?
 

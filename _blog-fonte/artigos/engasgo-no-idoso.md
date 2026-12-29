@@ -53,7 +53,7 @@ Algumas mudanças simples já tornam a refeição mais segura, e você pode come
 
 Algumas famílias se perguntam se a pessoa pode comer de tudo. A resposta depende da avaliação: a consistência certa é a que a pessoa consegue engolir com segurança, e isso muda de um caso para outro. Por isso, evite testar alimentos sozinho e leve as dúvidas para a consulta.
 
-> Se a pessoa não consegue tossir, falar nem respirar, é emergência. Peça pra alguém ligar 192. Dê 5 tapas fortes no meio das costas e depois 5 compressões na barriga (a manobra de Heimlich). Repita até desengasgar. Se seus braços não abraçam a barriga, ou em grávida no fim da gestação, aperte no peito. Se a pessoa desmaiar, deite no chão, avise o 192 e comece a massagem no coração, com a orientação deles. Só tire da boca o que você consegue ver. Nunca enfie o dedo às cegas. Depois, mesmo que ela melhore, leve ao médico.
+> {#socorro} Se a pessoa não consegue tossir, falar nem respirar, é emergência. Peça pra alguém ligar 192. Dê 5 tapas fortes no meio das costas e depois 5 compressões na barriga (a manobra de Heimlich). Repita até desengasgar. Se seus braços não abraçam a barriga, ou em grávida no fim da gestação, aperte no peito. Se a pessoa desmaiar, deite no chão, avise o 192 e comece a massagem no coração, com a orientação deles. Só tire da boca o que você consegue ver. Nunca enfie o dedo às cegas. Depois, mesmo que ela melhore, leve ao médico.
 
 Para quem é acamado ou usa sonda na barriga, combine antes com o médico o que fazer num engasgo desses.
 

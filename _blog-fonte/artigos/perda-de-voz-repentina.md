@@ -30,7 +30,7 @@ Quando a perda de voz vem de uma inflamação passageira, a voz tende a melhorar
 Não espere a consulta marcada se a perda de voz vier com qualquer um destes sinais. Nesse caso, ligue para o SAMU 192:
 
 - Falta de ar, ou dificuldade para respirar.
-- Engasgo que não sai. Se a pessoa não tosse, não fala ou não respira, comece a ajudar enquanto alguém liga. Veja [o que fazer na hora](/blog/engasgo-no-idoso/).
+- Engasgo que não sai. Se a pessoa não tosse, não fala ou não respira, comece a ajudar enquanto alguém liga. Veja [o que fazer na hora](/blog/engasgo-no-idoso/#socorro).
 - Fraqueza no rosto, na boca ou em um lado do corpo.
 
 Esses sinais pedem atendimento imediato, mesmo que a voz pareça um detalhe naquele momento.

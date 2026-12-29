@@ -41,7 +41,7 @@ Estes cuidados valem depois que a equipe liberou a comida pela boca. Antes disso
 
 ## Quando procurar ajuda
 
-- Engasgo com falta de ar ou pele arroxeada: emergência, ligue 192 e veja [o que fazer na hora](/blog/engasgo-no-idoso/).
+- Engasgo com falta de ar ou pele arroxeada: emergência, ligue 192 e veja [o que fazer na hora](/blog/engasgo-no-idoso/#socorro).
 - Febre, catarro ou respiração mais cansada nos dias seguintes: médico no mesmo dia.
 - Perda de peso ou recusa de comida: fale com a equipe que acompanha.
 
